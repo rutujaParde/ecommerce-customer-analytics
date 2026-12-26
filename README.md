@@ -8,8 +8,7 @@
 An online retailer wants to know **who its best customers are, who is about to churn, and how much revenue to expect next quarter**, so marketing and inventory teams can act.
 
 ## Dataset
-[UCI Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii): about 1M transactions from a UK online gift retailer (Dec 2009 - Dec 2011).
-_(Replace this line with your real row counts after running on the real data.)_
+Synthetic E-commerce Transaction Dataset: Generated demo data used to demonstrate data cleaning, customer segmentation, cohort analysis and revenue forecasting. Results are illustrative and do not represent actual business performance.
 
 ## Tools
 Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Statsmodels, Streamlit, Jupyter
