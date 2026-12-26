@@ -2,7 +2,7 @@
 
 > End-to-end analysis of online retail transactions: data cleaning, EDA, **RFM segmentation**, **K-Means clustering**, **cohort retention** and a **3-month revenue forecast**, with an interactive Streamlit dashboard.
 
-**Live demo:** _add your Streamlit Cloud link here_
+**Run locally:** `py -m streamlit run app.py`
 
 ## Business problem
 An online retailer wants to know **who its best customers are, who is about to churn, and how much revenue to expect next quarter**, so marketing and inventory teams can act.
