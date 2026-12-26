@@ -1,0 +1,3501 @@
+CustomerID,Recency,Frequency,Monetary,R,F,M,RFM_Score,Segment,Cluster,ClusterName
+12346,14,16,7806.75,5,5,5,555,Champions,2,VIP
+12347,173,2,161.05,3,2,3,323,Promising,1,High Value
+12348,489,2,170.62,1,2,3,123,Lost,1,High Value
+12349,4,17,6300.83,5,5,5,555,Champions,2,VIP
+12350,148,3,398.24,3,3,4,334,Loyal Customers,1,High Value
+12351,271,4,229.85999999999999,2,4,3,243,Can't Lose Them,1,High Value
+12352,171,1,1.08,3,1,1,311,Promising,0,Low Value
+12353,10,5,1182.99,5,4,5,545,Champions,2,VIP
+12354,20,7,1653.68,5,5,5,555,Champions,2,VIP
+12355,358,3,646.3100000000001,1,3,4,134,At Risk,1,High Value
+12356,97,4,808.16,3,4,4,344,Loyal Customers,1,High Value
+12357,66,1,2.84,4,1,1,411,Recent Customers,0,Low Value
+12358,380,3,314.07,1,3,3,133,At Risk,1,High Value
+12359,294,2,265.88,2,2,3,223,Hibernating,1,High Value
+12360,197,4,468.33000000000004,2,4,4,244,Can't Lose Them,1,High Value
+12361,255,1,212.14999999999998,2,1,3,213,Hibernating,1,High Value
+12362,447,1,5.37,1,1,1,111,Lost,0,Low Value
+12363,7,7,355.7,5,5,4,554,Champions,2,VIP
+12364,1,5,1332.13,5,4,5,545,Champions,2,VIP
+12365,274,1,37.7,2,1,1,211,Hibernating,0,Low Value
+12366,360,4,932.36,1,4,5,145,Can't Lose Them,1,High Value
+12367,8,5,690.78,5,4,4,544,Champions,2,VIP
+12368,54,2,66.83,4,2,2,422,Recent Customers,3,Developing
+12369,175,1,82.77,3,1,2,312,Promising,0,Low Value
+12370,87,2,25.37,3,2,1,321,Promising,0,Low Value
+12371,442,1,230.17,1,1,3,113,Lost,1,High Value
+12372,78,3,176.22,3,3,3,333,Loyal Customers,1,High Value
+12373,383,3,214.36,1,3,3,133,At Risk,1,High Value
+12374,10,4,810.84,5,4,4,544,Champions,2,VIP
+12375,209,1,58.26,2,1,2,212,Hibernating,0,Low Value
+12376,216,2,54.89,2,2,2,222,Hibernating,0,Low Value
+12377,340,5,669.33,2,4,4,244,Can't Lose Them,1,High Value
+12378,76,8,1486.59,3,5,5,355,Loyal Customers,2,VIP
+12379,154,1,150.20000000000002,3,1,3,313,Promising,1,High Value
+12380,31,4,558.15,4,4,4,444,Champions,2,VIP
+12381,109,3,90.32,3,3,2,332,Loyal Customers,1,High Value
+12382,10,8,1129.42,5,5,5,555,Champions,2,VIP
+12383,399,3,335.84999999999997,1,3,3,133,At Risk,1,High Value
+12384,417,1,93.75,1,1,2,112,Lost,0,Low Value
+12385,274,3,456.3,2,3,4,234,At Risk,1,High Value
+12386,574,1,48.96,1,1,2,112,Lost,0,Low Value
+12387,270,5,1506.39,2,4,5,245,Can't Lose Them,1,High Value
+12388,503,1,10.74,1,1,1,111,Lost,0,Low Value
+12389,225,1,5.46,2,1,1,211,Hibernating,0,Low Value
+12390,130,1,930.42,3,1,5,315,Promising,1,High Value
+12391,24,2,239.98,4,2,3,423,Recent Customers,3,Developing
+12392,473,1,5.59,1,1,1,111,Lost,0,Low Value
+12393,588,2,195.78,1,2,3,123,Lost,1,High Value
+12394,652,1,9.29,1,1,1,111,Lost,0,Low Value
+12395,333,3,77.62,2,3,2,232,At Risk,1,High Value
+12396,6,10,3951.88,5,5,5,555,Champions,2,VIP
+12397,246,3,570.79,2,3,4,234,At Risk,1,High Value
+12398,186,1,198.13,3,1,3,313,Promising,1,High Value
+12399,18,2,546.58,5,2,4,524,Recent Customers,3,Developing
+12400,147,2,145.79,3,2,3,323,Promising,1,High Value
+12401,91,1,11.25,3,1,1,311,Promising,0,Low Value
+12402,14,5,658.66,5,4,4,544,Champions,2,VIP
+12403,148,1,116.61000000000001,3,1,2,312,Promising,0,Low Value
+12404,13,10,4677.16,5,5,5,555,Champions,2,VIP
+12405,62,3,256.24,4,3,3,433,Loyal Customers,1,High Value
+12406,235,4,268.53000000000003,2,4,3,243,Can't Lose Them,1,High Value
+12407,7,3,268.54,5,3,3,533,Loyal Customers,3,Developing
+12408,424,1,16.029999999999998,1,1,1,111,Lost,0,Low Value
+12409,3,11,2360.94,5,5,5,555,Champions,2,VIP
+12410,388,2,235.15,1,2,3,123,Lost,1,High Value
+12411,7,3,552.45,5,3,4,534,Loyal Customers,3,Developing
+12412,54,1,12.82,4,1,1,411,Recent Customers,0,Low Value
+12413,33,6,689.49,4,5,4,454,Champions,2,VIP
+12414,194,6,1188.57,2,5,5,255,Can't Lose Them,1,High Value
+12415,101,4,339.51,3,4,4,344,Loyal Customers,1,High Value
+12416,417,1,2.0999999999999996,1,1,1,111,Lost,0,Low Value
+12417,175,2,867.1,3,2,5,325,Promising,1,High Value
+12418,103,7,611.8,3,5,4,354,Loyal Customers,2,VIP
+12419,364,1,2.08,1,1,1,111,Lost,0,Low Value
+12420,364,1,2.55,1,1,1,111,Lost,0,Low Value
+12421,351,2,91.78999999999999,2,2,2,222,Hibernating,1,High Value
+12422,34,2,486.61,4,2,4,424,Recent Customers,3,Developing
+12423,316,3,61.19,2,3,2,232,At Risk,1,High Value
+12424,411,3,86.28999999999999,1,3,2,132,At Risk,1,High Value
+12425,41,3,448.98,4,3,4,434,Loyal Customers,3,Developing
+12426,370,2,71.23,1,2,2,122,Lost,0,Low Value
+12427,389,3,252.1,1,3,3,133,At Risk,1,High Value
+12428,231,5,613.65,2,4,4,244,Can't Lose Them,1,High Value
+12429,59,15,4360.71,4,5,5,455,Champions,2,VIP
+12430,97,1,20.45,3,1,1,311,Promising,0,Low Value
+12431,4,6,869.89,5,5,5,555,Champions,2,VIP
+12432,7,4,2071.18,5,4,5,545,Champions,2,VIP
+12433,355,1,135.34,1,1,2,112,Lost,0,Low Value
+12434,545,1,6081.63,1,1,5,115,Lost,1,High Value
+12435,2,11,1548.65,5,5,5,555,Champions,2,VIP
+12436,139,3,805.87,3,3,4,334,Loyal Customers,1,High Value
+12437,66,1,17.7,4,1,1,411,Recent Customers,0,Low Value
+12438,22,1,124.75,5,1,2,512,Recent Customers,3,Developing
+12439,4,1,53.9,5,1,2,512,Recent Customers,3,Developing
+12440,267,1,2.35,2,1,1,211,Hibernating,0,Low Value
+12441,274,1,2.68,2,1,1,211,Hibernating,0,Low Value
+12442,201,3,163.67000000000002,2,3,3,233,At Risk,1,High Value
+12443,68,6,1591.78,4,5,5,455,Champions,2,VIP
+12444,515,1,26.910000000000004,1,1,1,111,Lost,0,Low Value
+12445,134,3,127.44,3,3,2,332,Loyal Customers,1,High Value
+12446,114,6,685.49,3,5,4,354,Loyal Customers,2,VIP
+12447,135,3,411.94,3,3,4,334,Loyal Customers,1,High Value
+12448,27,1,15.48,4,1,1,411,Recent Customers,3,Developing
+12449,50,10,4190.74,4,5,5,455,Champions,2,VIP
+12450,380,3,991.87,1,3,5,135,At Risk,1,High Value
+12451,13,8,776.34,5,5,4,554,Champions,2,VIP
+12452,425,1,84.25999999999999,1,1,2,112,Lost,0,Low Value
+12453,239,1,346.85999999999996,2,1,4,214,Hibernating,1,High Value
+12454,428,1,57.349999999999994,1,1,2,112,Lost,0,Low Value
+12455,193,2,102.83000000000001,2,2,2,222,Hibernating,1,High Value
+12456,7,5,638.08,5,4,4,544,Champions,2,VIP
+12457,162,1,11.04,3,1,1,311,Promising,0,Low Value
+12458,33,1,35.0,4,1,1,411,Recent Customers,3,Developing
+12459,5,1,23.529999999999998,5,1,1,511,Recent Customers,3,Developing
+12460,15,7,1126.96,5,5,5,555,Champions,2,VIP
+12461,39,13,5833.22,4,5,5,455,Champions,2,VIP
+12462,231,9,2456.35,2,5,5,255,Can't Lose Them,2,VIP
+12463,238,1,275.63,2,1,3,213,Hibernating,1,High Value
+12464,344,1,4.1,2,1,1,211,Hibernating,0,Low Value
+12465,200,5,486.8,2,4,4,244,Can't Lose Them,1,High Value
+12466,0,5,491.61,5,4,4,544,Champions,2,VIP
+12467,85,1,25.25,3,1,1,311,Promising,0,Low Value
+12468,13,3,181.84,5,3,3,533,Loyal Customers,3,Developing
+12469,39,9,2168.45,4,5,5,455,Champions,2,VIP
+12470,338,1,16.38,2,1,1,211,Hibernating,0,Low Value
+12471,185,3,904.6999999999999,3,3,5,335,Loyal Customers,1,High Value
+12472,286,2,42.010000000000005,2,2,1,221,Hibernating,0,Low Value
+12473,22,3,886.91,5,3,5,535,Loyal Customers,3,Developing
+12474,393,3,234.57999999999998,1,3,3,133,At Risk,1,High Value
+12475,503,1,45.08,1,1,1,111,Lost,0,Low Value
+12476,28,6,2600.22,4,5,5,455,Champions,2,VIP
+12477,346,2,215.55,2,2,3,223,Hibernating,1,High Value
+12478,505,2,678.3,1,2,4,124,Lost,1,High Value
+12479,45,2,267.02,4,2,3,423,Recent Customers,3,Developing
+12480,319,2,106.46000000000001,2,2,2,222,Hibernating,1,High Value
+12481,49,1,4.29,4,1,1,411,Recent Customers,0,Low Value
+12482,476,1,21.31,1,1,1,111,Lost,0,Low Value
+12483,616,1,9.899999999999999,1,1,1,111,Lost,0,Low Value
+12484,20,14,5779.95,5,5,5,555,Champions,2,VIP
+12485,68,2,14.010000000000002,4,2,1,421,Recent Customers,0,Low Value
+12486,230,1,7.66,2,1,1,211,Hibernating,0,Low Value
+12487,213,4,648.48,2,4,4,244,Can't Lose Them,1,High Value
+12488,91,3,244.54000000000002,3,3,3,333,Loyal Customers,1,High Value
+12489,468,3,82.06,1,3,2,132,At Risk,1,High Value
+12490,84,11,2374.32,3,5,5,355,Loyal Customers,2,VIP
+12491,352,1,116.59,2,1,2,212,Hibernating,0,Low Value
+12492,452,6,890.08,1,5,5,155,Can't Lose Them,1,High Value
+12493,7,5,975.0,5,4,5,545,Champions,2,VIP
+12494,266,2,226.4,2,2,3,223,Hibernating,1,High Value
+12495,353,1,1.9,2,1,1,211,Hibernating,0,Low Value
+12496,137,2,52.68,3,2,2,322,Promising,0,Low Value
+12497,11,9,790.85,5,5,4,554,Champions,2,VIP
+12498,68,19,5835.6900000000005,4,5,5,455,Champions,2,VIP
+12499,199,2,153.84,2,2,3,223,Hibernating,1,High Value
+12500,96,8,1469.37,3,5,5,355,Loyal Customers,2,VIP
+12501,241,1,7.36,2,1,1,211,Hibernating,0,Low Value
+12502,4,17,6631.06,5,5,5,555,Champions,2,VIP
+12503,31,6,397.55,4,5,4,454,Champions,2,VIP
+12504,200,2,194.46,2,2,3,223,Hibernating,1,High Value
+12505,139,1,116.08,3,1,2,312,Promising,0,Low Value
+12506,434,1,27.93,1,1,1,111,Lost,0,Low Value
+12507,29,4,1244.53,4,4,5,445,Champions,2,VIP
+12508,385,1,12.120000000000001,1,1,1,111,Lost,0,Low Value
+12509,313,2,8.66,2,2,1,221,Hibernating,0,Low Value
+12510,122,1,13.82,3,1,1,311,Promising,0,Low Value
+12511,32,3,309.26,4,3,3,433,Loyal Customers,3,Developing
+12512,221,1,28.650000000000002,2,1,1,211,Hibernating,0,Low Value
+12513,496,1,9.18,1,1,1,111,Lost,0,Low Value
+12514,31,2,255.72,4,2,3,423,Recent Customers,3,Developing
+12515,214,1,146.29000000000002,2,1,3,213,Hibernating,1,High Value
+12516,209,1,216.42,2,1,3,213,Hibernating,1,High Value
+12517,117,1,40.72,3,1,1,311,Promising,0,Low Value
+12518,26,9,3141.87,4,5,5,455,Champions,2,VIP
+12519,247,1,236.07,2,1,3,213,Hibernating,1,High Value
+12520,69,4,857.72,4,4,4,444,Champions,1,High Value
+12521,81,1,199.59,3,1,3,313,Promising,1,High Value
+12522,14,3,269.82,5,3,3,533,Loyal Customers,3,Developing
+12523,84,4,364.53,3,4,4,344,Loyal Customers,1,High Value
+12524,34,1,41.0,4,1,1,411,Recent Customers,3,Developing
+12525,164,4,389.63,3,4,4,344,Loyal Customers,1,High Value
+12526,55,3,1159.4,4,3,5,435,Loyal Customers,1,High Value
+12527,169,6,504.12,3,5,4,354,Loyal Customers,1,High Value
+12528,392,3,94.49,1,3,2,132,At Risk,1,High Value
+12529,207,3,154.0,2,3,3,233,At Risk,1,High Value
+12530,325,1,175.14,2,1,3,213,Hibernating,1,High Value
+12531,312,2,386.37,2,2,4,224,Hibernating,1,High Value
+12532,69,5,465.27000000000004,4,4,4,444,Champions,2,VIP
+12533,219,1,18.990000000000002,2,1,1,211,Hibernating,0,Low Value
+12534,78,6,226.41,3,5,3,353,Loyal Customers,1,High Value
+12535,17,21,6779.53,5,5,5,555,Champions,2,VIP
+12536,431,1,1.88,1,1,1,111,Lost,0,Low Value
+12537,20,3,419.11,5,3,4,534,Loyal Customers,3,Developing
+12538,18,1,73.78,5,1,2,512,Recent Customers,3,Developing
+12539,253,2,286.83,2,2,3,223,Hibernating,1,High Value
+12540,29,4,173.53,4,4,3,443,Champions,3,Developing
+12541,372,4,987.14,1,4,5,145,Can't Lose Them,1,High Value
+12542,625,1,93.35,1,1,2,112,Lost,0,Low Value
+12543,24,3,12598.43,4,3,5,435,Loyal Customers,2,VIP
+12544,393,3,290.64,1,3,3,133,At Risk,1,High Value
+12545,422,1,194.29,1,1,3,113,Lost,1,High Value
+12546,336,1,55.05,2,1,2,212,Hibernating,0,Low Value
+12547,0,4,728.5899999999999,5,4,4,544,Champions,3,Developing
+12548,76,2,384.6,3,2,4,324,Promising,1,High Value
+12549,7,1,5.82,5,1,1,511,Recent Customers,3,Developing
+12550,1,1,71.17,5,1,2,512,Recent Customers,3,Developing
+12551,23,4,814.1,4,4,4,444,Champions,2,VIP
+12552,53,1,147.81,4,1,3,413,Recent Customers,3,Developing
+12553,8,17,4443.82,5,5,5,555,Champions,2,VIP
+12554,592,2,265.17,1,2,3,123,Lost,1,High Value
+12555,8,4,362.18,5,4,4,544,Champions,3,Developing
+12556,3,21,5675.33,5,5,5,555,Champions,2,VIP
+12557,79,3,384.6,3,3,4,334,Loyal Customers,1,High Value
+12558,80,5,1183.58,3,4,5,345,Loyal Customers,2,VIP
+12559,26,5,309.89,4,4,3,443,Champions,2,VIP
+12560,96,11,5730.82,3,5,5,355,Loyal Customers,2,VIP
+12561,57,5,808.1800000000001,4,4,4,444,Champions,2,VIP
+12562,154,12,2907.2599999999998,3,5,5,355,Loyal Customers,2,VIP
+12563,229,2,45.67,2,2,2,222,Hibernating,0,Low Value
+12564,172,3,111.9,3,3,2,332,Loyal Customers,1,High Value
+12565,28,5,513.05,4,4,4,444,Champions,2,VIP
+12566,383,2,288.07,1,2,3,123,Lost,1,High Value
+12567,50,10,3493.79,4,5,5,455,Champions,2,VIP
+12568,22,13,5129.79,5,5,5,555,Champions,2,VIP
+12569,13,4,742.34,5,4,4,544,Champions,2,VIP
+12570,217,2,447.99,2,2,4,224,Hibernating,1,High Value
+12571,187,1,3.99,2,1,1,211,Hibernating,0,Low Value
+12572,545,1,2.02,1,1,1,111,Lost,0,Low Value
+12573,97,3,251.55,3,3,3,333,Loyal Customers,1,High Value
+12574,224,1,38.31,2,1,1,211,Hibernating,0,Low Value
+12575,73,9,44248.76,4,5,5,455,Champions,2,VIP
+12576,486,3,721.12,1,3,4,134,At Risk,1,High Value
+12577,378,6,1089.6000000000001,1,5,5,155,Can't Lose Them,1,High Value
+12578,360,1,87.58,1,1,2,112,Lost,0,Low Value
+12579,412,1,56.53,1,1,2,112,Lost,0,Low Value
+12580,374,1,2.36,1,1,1,111,Lost,0,Low Value
+12581,444,1,150.53,1,1,3,113,Lost,0,Low Value
+12582,369,2,80.81,1,2,2,122,Lost,1,High Value
+12583,267,1,72.56,2,1,2,212,Hibernating,0,Low Value
+12584,144,2,66.63,3,2,2,322,Promising,1,High Value
+12585,118,7,2757.27,3,5,5,355,Loyal Customers,2,VIP
+12586,265,3,298.03999999999996,2,3,3,233,At Risk,1,High Value
+12587,671,2,516.05,1,2,4,124,Lost,1,High Value
+12588,1,9,3768.77,5,5,5,555,Champions,2,VIP
+12589,164,3,563.37,3,3,4,334,Loyal Customers,1,High Value
+12590,36,16,5310.45,4,5,5,455,Champions,2,VIP
+12591,636,1,22.86,1,1,1,111,Lost,0,Low Value
+12592,348,1,208.45999999999998,2,1,3,213,Hibernating,1,High Value
+12593,4,2,176.74999999999997,5,2,3,523,Recent Customers,3,Developing
+12594,422,1,70.10000000000001,1,1,2,112,Lost,0,Low Value
+12595,12,13,3262.79,5,5,5,555,Champions,2,VIP
+12596,28,7,1218.25,4,5,5,455,Champions,2,VIP
+12597,43,1,200.82999999999998,4,1,3,413,Recent Customers,3,Developing
+12598,4,6,2069.46,5,5,5,555,Champions,2,VIP
+12599,343,1,35.61,2,1,1,211,Hibernating,0,Low Value
+12600,14,6,1610.39,5,5,5,555,Champions,2,VIP
+12601,280,1,89.78,2,1,2,212,Hibernating,0,Low Value
+12602,142,1,4.68,3,1,1,311,Promising,0,Low Value
+12603,428,1,50.69,1,1,2,112,Lost,0,Low Value
+12604,125,4,1040.25,3,4,5,345,Loyal Customers,1,High Value
+12605,446,2,124.43,1,2,2,122,Lost,1,High Value
+12606,137,2,52.00999999999999,3,2,2,322,Promising,0,Low Value
+12607,6,1,118.12,5,1,2,512,Recent Customers,3,Developing
+12608,12,1,41.19,5,1,1,511,Recent Customers,3,Developing
+12609,300,1,146.55,2,1,3,213,Hibernating,0,Low Value
+12610,24,3,539.29,4,3,4,434,Loyal Customers,3,Developing
+12611,164,3,353.56,3,3,4,334,Loyal Customers,1,High Value
+12612,231,1,49.050000000000004,2,1,2,212,Hibernating,0,Low Value
+12613,391,1,106.07000000000001,1,1,2,112,Lost,0,Low Value
+12614,216,1,3.84,2,1,1,211,Hibernating,0,Low Value
+12615,186,1,29.43,3,1,1,311,Promising,0,Low Value
+12616,393,5,469.4,1,4,4,144,Can't Lose Them,1,High Value
+12617,5,2,197.68,5,2,3,523,Recent Customers,3,Developing
+12618,348,1,13.100000000000001,2,1,1,211,Hibernating,0,Low Value
+12619,129,5,547.89,3,4,4,344,Loyal Customers,1,High Value
+12620,476,1,14.48,1,1,1,111,Lost,0,Low Value
+12621,536,3,247.61,1,3,3,133,At Risk,1,High Value
+12622,28,9,936.37,4,5,5,455,Champions,2,VIP
+12623,40,2,204.8,4,2,3,423,Recent Customers,3,Developing
+12624,7,7,1590.34,5,5,5,555,Champions,2,VIP
+12625,5,1,32.15,5,1,1,511,Recent Customers,3,Developing
+12626,1,3,224.78,5,3,3,533,Loyal Customers,3,Developing
+12627,110,2,44.29,3,2,1,321,Promising,0,Low Value
+12628,469,1,70.47999999999999,1,1,2,112,Lost,0,Low Value
+12629,49,10,1013.6,4,5,5,455,Champions,2,VIP
+12630,116,1,119.58,3,1,2,312,Promising,0,Low Value
+12631,363,5,728.4499999999999,1,4,4,144,Can't Lose Them,1,High Value
+12632,6,9,2159.92,5,5,5,555,Champions,2,VIP
+12633,124,2,547.91,3,2,4,324,Promising,1,High Value
+12634,597,1,122.83,1,1,2,112,Lost,0,Low Value
+12635,18,14,5270.86,5,5,5,555,Champions,2,VIP
+12636,24,1,342.26,4,1,4,414,Recent Customers,3,Developing
+12637,75,3,180.62,3,3,3,333,Loyal Customers,1,High Value
+12638,653,1,269.46,1,1,3,113,Lost,1,High Value
+12639,230,4,391.13,2,4,4,244,Can't Lose Them,1,High Value
+12640,420,1,4.04,1,1,1,111,Lost,0,Low Value
+12641,108,1,27.84,3,1,1,311,Promising,0,Low Value
+12642,22,3,616.89,5,3,4,534,Loyal Customers,3,Developing
+12643,129,2,382.21999999999997,3,2,4,324,Promising,1,High Value
+12644,127,1,10.2,3,1,1,311,Promising,0,Low Value
+12645,6,3,198.92,5,3,3,533,Loyal Customers,3,Developing
+12646,211,3,82.06,2,3,2,232,At Risk,1,High Value
+12647,17,9,1135.53,5,5,5,555,Champions,2,VIP
+12648,132,1,469.96000000000004,3,1,4,314,Promising,1,High Value
+12649,584,1,27.58,1,1,1,111,Lost,0,Low Value
+12650,151,1,6.03,3,1,1,311,Promising,0,Low Value
+12651,441,1,46.33,1,1,2,112,Lost,0,Low Value
+12652,55,1,46.93,4,1,2,412,Recent Customers,0,Low Value
+12653,714,1,6.57,1,1,1,111,Lost,0,Low Value
+12654,61,17,5615.49,4,5,5,455,Champions,2,VIP
+12655,1,4,322.99,5,4,3,543,Champions,3,Developing
+12656,627,2,42.61,1,2,1,121,Lost,0,Low Value
+12657,118,1,61.559999999999995,3,1,2,312,Promising,0,Low Value
+12658,14,2,173.69,5,2,3,523,Recent Customers,3,Developing
+12659,264,3,30.009999999999998,2,3,1,231,At Risk,0,Low Value
+12660,89,1,92.78999999999999,3,1,2,312,Promising,0,Low Value
+12661,255,1,188.08,2,1,3,213,Hibernating,1,High Value
+12662,6,2,323.05,5,2,3,523,Recent Customers,3,Developing
+12663,645,1,272.42,1,1,3,113,Lost,1,High Value
+12664,49,4,245.33,4,4,3,443,Champions,3,Developing
+12665,388,1,249.11,1,1,3,113,Lost,1,High Value
+12666,38,12,2409.5,4,5,5,455,Champions,2,VIP
+12667,74,4,808.5,4,4,4,444,Champions,1,High Value
+12668,152,2,47.55,3,2,2,322,Promising,0,Low Value
+12669,19,7,760.39,5,5,4,554,Champions,2,VIP
+12670,153,1,50.660000000000004,3,1,2,312,Promising,0,Low Value
+12671,63,11,2622.59,4,5,5,455,Champions,2,VIP
+12672,386,1,24.96,1,1,1,111,Lost,0,Low Value
+12673,389,3,554.97,1,3,4,134,At Risk,1,High Value
+12674,490,1,168.11,1,1,3,113,Lost,1,High Value
+12675,328,1,202.56,2,1,3,213,Hibernating,1,High Value
+12676,76,4,524.55,3,4,4,344,Loyal Customers,1,High Value
+12677,74,1,150.67000000000002,4,1,3,413,Recent Customers,1,High Value
+12678,0,3,427.99,5,3,4,534,Loyal Customers,3,Developing
+12679,15,5,1110.57,5,4,5,545,Champions,2,VIP
+12680,15,10,5407.55,5,5,5,555,Champions,2,VIP
+12681,41,1,33.97,4,1,1,411,Recent Customers,0,Low Value
+12682,138,5,1542.6399999999999,3,4,5,345,Loyal Customers,2,VIP
+12683,365,2,101.6,1,2,2,122,Lost,1,High Value
+12684,39,5,733.02,4,4,4,444,Champions,2,VIP
+12685,472,3,1023.28,1,3,5,135,At Risk,1,High Value
+12686,271,1,65.0,2,1,2,212,Hibernating,0,Low Value
+12687,87,3,123.97,3,3,2,332,Loyal Customers,1,High Value
+12688,347,1,6.950000000000001,2,1,1,211,Hibernating,0,Low Value
+12689,108,1,1.47,3,1,1,311,Promising,0,Low Value
+12690,63,2,135.51,4,2,2,422,Recent Customers,3,Developing
+12691,270,2,100.38,2,2,2,222,Hibernating,1,High Value
+12692,111,2,40.94,3,2,1,321,Promising,0,Low Value
+12693,281,2,170.58,2,2,3,223,Hibernating,1,High Value
+12694,406,1,19.56,1,1,1,111,Lost,0,Low Value
+12695,307,1,11.200000000000001,2,1,1,211,Hibernating,0,Low Value
+12696,390,1,209.3,1,1,3,113,Lost,1,High Value
+12697,19,4,1627.16,5,4,5,545,Champions,2,VIP
+12698,311,1,218.94,2,1,3,213,Hibernating,1,High Value
+12699,19,4,187.81,5,4,3,543,Champions,3,Developing
+12700,244,1,10.959999999999999,2,1,1,211,Hibernating,0,Low Value
+12701,161,1,399.41,3,1,4,314,Promising,1,High Value
+12702,21,3,91.22,5,3,2,532,Loyal Customers,3,Developing
+12703,478,1,41.9,1,1,1,111,Lost,0,Low Value
+12704,218,2,92.28999999999999,2,2,2,222,Hibernating,1,High Value
+12705,413,1,1.32,1,1,1,111,Lost,0,Low Value
+12706,191,1,44.06,2,1,1,211,Hibernating,0,Low Value
+12707,468,1,17.77,1,1,1,111,Lost,0,Low Value
+12708,266,1,1.78,2,1,1,211,Hibernating,0,Low Value
+12709,217,1,4.84,2,1,1,211,Hibernating,0,Low Value
+12710,42,5,397.95,4,4,4,444,Champions,2,VIP
+12711,47,3,239.20999999999998,4,3,3,433,Loyal Customers,3,Developing
+12712,335,3,463.21000000000004,2,3,4,234,At Risk,1,High Value
+12713,237,1,86.58000000000001,2,1,2,212,Hibernating,0,Low Value
+12714,62,11,5981.76,4,5,5,455,Champions,2,VIP
+12715,29,1,10.11,4,1,1,411,Recent Customers,0,Low Value
+12716,15,9,732.05,5,5,4,554,Champions,2,VIP
+12717,426,2,277.39,1,2,3,123,Lost,1,High Value
+12718,113,2,158.09,3,2,3,323,Promising,1,High Value
+12719,269,2,208.85999999999999,2,2,3,223,Hibernating,1,High Value
+12720,153,1,164.76,3,1,3,313,Promising,1,High Value
+12721,151,2,196.77,3,2,3,323,Promising,1,High Value
+12722,318,4,291.76,2,4,3,243,Can't Lose Them,1,High Value
+12723,39,5,590.52,4,4,4,444,Champions,2,VIP
+12724,102,9,2462.96,3,5,5,355,Loyal Customers,2,VIP
+12725,269,1,4.029999999999999,2,1,1,211,Hibernating,0,Low Value
+12726,141,3,212.12,3,3,3,333,Loyal Customers,1,High Value
+12727,209,9,1404.83,2,5,5,255,Can't Lose Them,2,VIP
+12728,309,6,224.78,2,5,3,253,Can't Lose Them,1,High Value
+12729,455,1,31.769999999999996,1,1,1,111,Lost,0,Low Value
+12730,154,3,464.45,3,3,4,334,Loyal Customers,1,High Value
+12731,105,1,102.95,3,1,2,312,Promising,0,Low Value
+12732,17,7,1164.96,5,5,5,555,Champions,2,VIP
+12733,75,8,1043.53,3,5,5,355,Loyal Customers,2,VIP
+12734,35,16,5840.2,4,5,5,455,Champions,2,VIP
+12735,325,2,120.3,2,2,2,222,Hibernating,1,High Value
+12736,124,9,3748.43,3,5,5,355,Loyal Customers,2,VIP
+12737,10,10,2079.8,5,5,5,555,Champions,2,VIP
+12738,446,2,243.72,1,2,3,123,Lost,1,High Value
+12739,602,2,50.15,1,2,2,122,Lost,0,Low Value
+12740,32,3,116.76,4,3,2,432,Loyal Customers,3,Developing
+12741,187,1,53.269999999999996,2,1,2,212,Hibernating,0,Low Value
+12742,51,2,297.96,4,2,3,423,Recent Customers,3,Developing
+12743,54,3,465.65000000000003,4,3,4,434,Loyal Customers,1,High Value
+12744,27,3,876.4599999999999,4,3,5,435,Loyal Customers,3,Developing
+12745,279,3,108.88,2,3,2,232,At Risk,1,High Value
+12746,281,1,40.86,2,1,1,211,Hibernating,0,Low Value
+12747,168,1,41.19,3,1,1,311,Promising,0,Low Value
+12748,623,1,299.59000000000003,1,1,3,113,Lost,1,High Value
+12749,501,2,87.63000000000001,1,2,2,122,Lost,1,High Value
+12750,13,13,3940.9500000000003,5,5,5,555,Champions,2,VIP
+12751,327,1,135.32,2,1,2,212,Hibernating,0,Low Value
+12752,54,5,1083.6499999999999,4,4,5,445,Champions,2,VIP
+12753,14,3,37.97,5,3,1,531,Loyal Customers,3,Developing
+12754,235,1,53.86,2,1,2,212,Hibernating,0,Low Value
+12755,158,3,184.10000000000002,3,3,3,333,Loyal Customers,1,High Value
+12756,98,4,449.85,3,4,4,344,Loyal Customers,1,High Value
+12757,106,1,100.8,3,1,2,312,Promising,0,Low Value
+12758,129,1,3.51,3,1,1,311,Promising,0,Low Value
+12759,108,7,2620.88,3,5,5,355,Loyal Customers,2,VIP
+12760,80,14,5545.92,3,5,5,355,Loyal Customers,2,VIP
+12761,192,3,254.75,2,3,3,233,At Risk,1,High Value
+12762,22,14,5913.45,5,5,5,555,Champions,2,VIP
+12763,4,2,68.61,5,2,2,522,Recent Customers,3,Developing
+12764,633,1,2.04,1,1,1,111,Lost,0,Low Value
+12765,7,6,1607.8999999999999,5,5,5,555,Champions,2,VIP
+12766,42,4,1299.41,4,4,5,445,Champions,2,VIP
+12767,117,1,43.77,3,1,1,311,Promising,0,Low Value
+12768,8,2,452.37,5,2,4,524,Recent Customers,3,Developing
+12769,399,1,1.21,1,1,1,111,Lost,0,Low Value
+12770,88,2,204.09,3,2,3,323,Promising,1,High Value
+12771,258,2,420.26,2,2,4,224,Hibernating,1,High Value
+12772,49,5,816.39,4,4,4,444,Champions,2,VIP
+12773,278,1,39.71,2,1,1,211,Hibernating,0,Low Value
+12774,33,3,247.75,4,3,3,433,Loyal Customers,3,Developing
+12775,118,3,294.05,3,3,3,333,Loyal Customers,1,High Value
+12776,312,1,273.11,2,1,3,213,Hibernating,1,High Value
+12777,35,6,620.5,4,5,4,454,Champions,2,VIP
+12778,5,17,26284.550000000003,5,5,5,555,Champions,2,VIP
+12779,20,2,272.14,5,2,3,523,Recent Customers,3,Developing
+12780,28,17,5667.24,4,5,5,455,Champions,2,VIP
+12781,482,4,271.83,1,4,3,143,Can't Lose Them,1,High Value
+12782,16,6,1018.21,5,5,5,555,Champions,2,VIP
+12783,78,2,182.45000000000002,3,2,3,323,Promising,1,High Value
+12784,167,1,2.09,3,1,1,311,Promising,0,Low Value
+12785,363,1,151.02,1,1,3,113,Lost,0,Low Value
+12786,430,2,81.43,1,2,2,122,Lost,1,High Value
+12787,48,5,1707.29,4,4,5,445,Champions,2,VIP
+12788,27,5,1240.9,4,4,5,445,Champions,2,VIP
+12789,249,2,1038.52,2,2,5,225,Hibernating,1,High Value
+12790,406,3,278.09000000000003,1,3,3,133,At Risk,1,High Value
+12791,118,6,880.97,3,5,5,355,Loyal Customers,2,VIP
+12792,213,1,47.400000000000006,2,1,2,212,Hibernating,0,Low Value
+12793,140,1,132.85,3,1,2,312,Promising,0,Low Value
+12794,185,6,794.23,3,5,4,354,Loyal Customers,1,High Value
+12795,403,1,9.450000000000001,1,1,1,111,Lost,0,Low Value
+12796,64,2,154.62,4,2,3,423,Recent Customers,3,Developing
+12797,312,2,140.84,2,2,2,222,Hibernating,1,High Value
+12798,57,1,25.08,4,1,1,411,Recent Customers,0,Low Value
+12799,367,3,296.40999999999997,1,3,3,133,At Risk,1,High Value
+12800,25,6,1426.25,4,5,5,455,Champions,2,VIP
+12801,137,1,155.28,3,1,3,313,Promising,1,High Value
+12802,262,1,11.92,2,1,1,211,Hibernating,0,Low Value
+12803,23,3,452.39,4,3,4,434,Loyal Customers,3,Developing
+12804,195,1,105.97000000000001,2,1,2,212,Hibernating,0,Low Value
+12805,28,1,41.980000000000004,4,1,1,411,Recent Customers,3,Developing
+12806,352,1,122.24000000000001,2,1,2,212,Hibernating,0,Low Value
+12807,157,1,30.4,3,1,1,311,Promising,0,Low Value
+12808,120,1,100.49,3,1,2,312,Promising,0,Low Value
+12809,515,1,2.46,1,1,1,111,Lost,0,Low Value
+12810,90,1,161.91,3,1,3,313,Promising,1,High Value
+12811,26,5,581.66,4,4,4,444,Champions,2,VIP
+12812,0,5,907.7,5,4,5,545,Champions,2,VIP
+12813,38,4,385.11,4,4,4,444,Champions,3,Developing
+12814,31,3,436.18,4,3,4,434,Loyal Customers,3,Developing
+12815,207,2,196.01,2,2,3,223,Hibernating,1,High Value
+12816,370,2,404.64,1,2,4,124,Lost,1,High Value
+12817,119,5,853.47,3,4,4,344,Loyal Customers,1,High Value
+12818,49,3,169.37,4,3,3,433,Loyal Customers,3,Developing
+12819,348,3,254.0,2,3,3,233,At Risk,1,High Value
+12820,224,1,338.86,2,1,4,214,Hibernating,1,High Value
+12821,8,1,23.590000000000003,5,1,1,511,Recent Customers,3,Developing
+12822,8,15,4273.81,5,5,5,555,Champions,2,VIP
+12823,8,13,2811.04,5,5,5,555,Champions,2,VIP
+12824,425,3,305.18,1,3,3,133,At Risk,1,High Value
+12825,454,1,8.73,1,1,1,111,Lost,0,Low Value
+12826,6,14,4559.17,5,5,5,555,Champions,2,VIP
+12827,27,2,327.71,4,2,3,423,Recent Customers,3,Developing
+12828,11,7,1914.98,5,5,5,555,Champions,2,VIP
+12829,3,1,25.53,5,1,1,511,Recent Customers,3,Developing
+12830,227,2,59.379999999999995,2,2,2,222,Hibernating,0,Low Value
+12831,117,1,71.94000000000001,3,1,2,312,Promising,0,Low Value
+12832,3,11,8716.31,5,5,5,555,Champions,2,VIP
+12833,313,3,835.93,2,3,4,234,At Risk,1,High Value
+12834,676,1,34.2,1,1,1,111,Lost,0,Low Value
+12835,77,5,937.56,3,4,5,345,Loyal Customers,2,VIP
+12836,41,6,656.27,4,5,4,454,Champions,2,VIP
+12837,20,5,791.55,5,4,4,544,Champions,2,VIP
+12838,5,3,39.37,5,3,1,531,Loyal Customers,3,Developing
+12839,67,4,265.63,4,4,3,443,Champions,1,High Value
+12840,502,2,461.04,1,2,4,124,Lost,1,High Value
+12841,349,2,52.74,2,2,2,222,Hibernating,0,Low Value
+12842,348,1,3.96,2,1,1,211,Hibernating,0,Low Value
+12843,642,3,125.52000000000001,1,3,2,132,At Risk,1,High Value
+12844,35,5,204.04999999999998,4,4,3,443,Champions,3,Developing
+12845,336,1,3.54,2,1,1,211,Hibernating,0,Low Value
+12846,3,9,890.96,5,5,5,555,Champions,2,VIP
+12847,8,3,276.43,5,3,3,533,Loyal Customers,3,Developing
+12848,564,2,292.3,1,2,3,123,Lost,1,High Value
+12849,225,2,12.39,2,2,1,221,Hibernating,0,Low Value
+12850,440,1,59.04,1,1,2,112,Lost,0,Low Value
+12851,153,1,35.769999999999996,3,1,1,311,Promising,0,Low Value
+12852,182,3,482.06,3,3,4,334,Loyal Customers,1,High Value
+12853,74,3,582.76,4,3,4,434,Loyal Customers,1,High Value
+12854,55,2,631.44,4,2,4,424,Recent Customers,1,High Value
+12855,28,5,447.27,4,4,4,444,Champions,2,VIP
+12856,32,3,101.63000000000001,4,3,2,432,Loyal Customers,3,Developing
+12857,6,14,5832.18,5,5,5,555,Champions,2,VIP
+12858,221,3,61.81,2,3,2,232,At Risk,1,High Value
+12859,140,4,176.51,3,4,3,343,Loyal Customers,1,High Value
+12860,48,5,697.78,4,4,4,444,Champions,2,VIP
+12861,298,2,393.14,2,2,4,224,Hibernating,1,High Value
+12862,4,10,2970.27,5,5,5,555,Champions,2,VIP
+12863,290,1,161.97,2,1,3,213,Hibernating,1,High Value
+12864,138,7,391.92,3,5,4,354,Loyal Customers,2,VIP
+12865,3,9,4251.13,5,5,5,555,Champions,2,VIP
+12866,140,1,1.68,3,1,1,311,Promising,0,Low Value
+12867,112,2,563.68,3,2,4,324,Promising,1,High Value
+12868,281,4,647.17,2,4,4,244,Can't Lose Them,1,High Value
+12869,336,3,482.72999999999996,2,3,4,234,At Risk,1,High Value
+12870,369,6,1394.44,1,5,5,155,Can't Lose Them,1,High Value
+12871,38,2,238.06,4,2,3,423,Recent Customers,3,Developing
+12872,130,6,603.22,3,5,4,354,Loyal Customers,1,High Value
+12873,4,1,187.2,5,1,3,513,Recent Customers,3,Developing
+12874,273,1,1.18,2,1,1,211,Hibernating,0,Low Value
+12875,84,1,24.72,3,1,1,311,Promising,0,Low Value
+12876,49,3,177.09,4,3,3,433,Loyal Customers,3,Developing
+12877,444,1,192.70000000000002,1,1,3,113,Lost,1,High Value
+12878,559,2,295.96,1,2,3,123,Lost,1,High Value
+12879,287,1,10.66,2,1,1,211,Hibernating,0,Low Value
+12880,180,2,434.17,3,2,4,324,Promising,1,High Value
+12881,13,5,895.36,5,4,5,545,Champions,2,VIP
+12882,39,1,125.29,4,1,2,412,Recent Customers,3,Developing
+12883,48,3,78.0,4,3,2,432,Loyal Customers,3,Developing
+12884,221,3,152.73,2,3,3,233,At Risk,1,High Value
+12885,21,10,4193.55,5,5,5,555,Champions,2,VIP
+12886,42,1,40.22,4,1,1,411,Recent Customers,3,Developing
+12887,166,1,182.46,3,1,3,313,Promising,1,High Value
+12888,334,1,8.47,2,1,1,211,Hibernating,0,Low Value
+12889,376,1,58.230000000000004,1,1,2,112,Lost,0,Low Value
+12890,197,2,257.62,2,2,3,223,Hibernating,1,High Value
+12891,119,5,515.5,3,4,4,344,Loyal Customers,1,High Value
+12892,478,3,231.8,1,3,3,133,At Risk,1,High Value
+12893,47,1,207.7,4,1,3,413,Recent Customers,3,Developing
+12894,401,1,8.82,1,1,1,111,Lost,0,Low Value
+12895,86,3,186.65,3,3,3,333,Loyal Customers,1,High Value
+12896,69,1,25.3,4,1,1,411,Recent Customers,0,Low Value
+12897,162,3,74.98,3,3,2,332,Loyal Customers,1,High Value
+12898,47,1,35.28,4,1,1,411,Recent Customers,0,Low Value
+12899,353,1,8.94,2,1,1,211,Hibernating,0,Low Value
+12900,70,1,8.86,4,1,1,411,Recent Customers,0,Low Value
+12901,33,11,4589.74,4,5,5,455,Champions,2,VIP
+12902,344,2,354.19,2,2,4,224,Hibernating,1,High Value
+12903,56,4,929.59,4,4,5,445,Champions,2,VIP
+12904,438,3,413.76,1,3,4,134,At Risk,1,High Value
+12905,146,1,78.9,3,1,2,312,Promising,0,Low Value
+12906,188,1,1.64,2,1,1,211,Hibernating,0,Low Value
+12907,56,1,7.199999999999999,4,1,1,411,Recent Customers,0,Low Value
+12908,48,3,1043.83,4,3,5,435,Loyal Customers,1,High Value
+12909,46,3,203.5,4,3,3,433,Loyal Customers,3,Developing
+12910,232,1,1.64,2,1,1,211,Hibernating,0,Low Value
+12911,288,1,114.38000000000001,2,1,2,212,Hibernating,0,Low Value
+12912,357,2,34.01,1,2,1,121,Lost,0,Low Value
+12913,20,2,417.92,5,2,4,524,Recent Customers,3,Developing
+12914,4,12,2006.99,5,5,5,555,Champions,2,VIP
+12915,409,5,601.63,1,4,4,144,Can't Lose Them,1,High Value
+12916,62,6,1234.96,4,5,5,455,Champions,2,VIP
+12917,80,4,142.62,3,4,2,342,Loyal Customers,1,High Value
+12918,106,2,23.82,3,2,1,321,Promising,0,Low Value
+12919,169,1,30.79,3,1,1,311,Promising,0,Low Value
+12920,197,1,18.48,2,1,1,211,Hibernating,0,Low Value
+12921,12,5,215.60999999999999,5,4,3,543,Champions,3,Developing
+12922,34,9,1503.45,4,5,5,455,Champions,2,VIP
+12923,463,3,240.48,1,3,3,133,At Risk,1,High Value
+12924,24,2,216.07999999999998,4,2,3,423,Recent Customers,3,Developing
+12925,272,2,124.55,2,2,2,222,Hibernating,1,High Value
+12926,197,2,172.21,2,2,3,223,Hibernating,1,High Value
+12927,4,6,1044.33,5,5,5,555,Champions,2,VIP
+12928,188,3,296.21999999999997,2,3,3,233,At Risk,1,High Value
+12929,234,1,14.82,2,1,1,211,Hibernating,0,Low Value
+12930,426,1,9.76,1,1,1,111,Lost,0,Low Value
+12931,27,10,2611.13,4,5,5,455,Champions,2,VIP
+12932,581,1,178.8,1,1,3,113,Lost,1,High Value
+12933,316,4,56.97,2,4,2,242,Can't Lose Them,1,High Value
+12934,49,3,171.69,4,3,3,433,Loyal Customers,3,Developing
+12935,440,1,143.98,1,1,3,113,Lost,0,Low Value
+12936,71,1,138.37,4,1,2,412,Recent Customers,3,Developing
+12937,113,1,193.02,3,1,3,313,Promising,1,High Value
+12938,34,5,453.15999999999997,4,4,4,444,Champions,2,VIP
+12939,0,17,4536.64,5,5,5,555,Champions,2,VIP
+12940,340,1,21.58,2,1,1,211,Hibernating,0,Low Value
+12941,567,1,2.33,1,1,1,111,Lost,0,Low Value
+12942,498,1,72.46,1,1,2,112,Lost,0,Low Value
+12943,74,5,794.76,4,4,4,444,Champions,2,VIP
+12944,1,9,3239.5,5,5,5,555,Champions,2,VIP
+12945,390,2,180.07,1,2,3,123,Lost,1,High Value
+12946,306,3,632.69,2,3,4,234,At Risk,1,High Value
+12947,386,1,71.59,1,1,2,112,Lost,0,Low Value
+12948,416,1,368.15,1,1,4,114,Lost,1,High Value
+12949,353,1,81.42,2,1,2,212,Hibernating,0,Low Value
+12950,256,4,111.39,2,4,2,242,Can't Lose Them,1,High Value
+12951,58,9,1614.77,4,5,5,455,Champions,2,VIP
+12952,14,10,2754.26,5,5,5,555,Champions,2,VIP
+12953,80,6,414.96000000000004,3,5,4,354,Loyal Customers,2,VIP
+12954,331,4,536.17,2,4,4,244,Can't Lose Them,1,High Value
+12955,228,2,298.87,2,2,3,223,Hibernating,1,High Value
+12956,27,2,13.29,4,2,1,421,Recent Customers,3,Developing
+12957,19,1,122.35,5,1,2,512,Recent Customers,3,Developing
+12958,10,4,267.2,5,4,3,543,Champions,3,Developing
+12959,129,3,119.72,3,3,2,332,Loyal Customers,1,High Value
+12960,317,1,2.55,2,1,1,211,Hibernating,0,Low Value
+12961,21,6,692.34,5,5,4,554,Champions,2,VIP
+12962,129,2,31.0,3,2,1,321,Promising,0,Low Value
+12963,518,1,175.57999999999998,1,1,3,113,Lost,1,High Value
+12964,193,2,109.4,2,2,2,222,Hibernating,1,High Value
+12965,210,1,5.1,2,1,1,211,Hibernating,0,Low Value
+12966,230,1,210.24,2,1,3,213,Hibernating,1,High Value
+12967,65,2,485.33,4,2,4,424,Recent Customers,1,High Value
+12968,410,1,351.74,1,1,4,114,Lost,1,High Value
+12969,23,1,63.35999999999999,4,1,2,412,Recent Customers,3,Developing
+12970,254,2,326.94,2,2,3,223,Hibernating,1,High Value
+12971,142,2,145.52,3,2,3,323,Promising,1,High Value
+12972,74,4,1186.2,4,4,5,445,Champions,2,VIP
+12973,297,2,121.67999999999999,2,2,2,222,Hibernating,1,High Value
+12974,60,1,42.0,4,1,1,411,Recent Customers,0,Low Value
+12975,444,3,120.25999999999999,1,3,2,132,At Risk,1,High Value
+12976,21,1,0.95,5,1,1,511,Recent Customers,0,Low Value
+12977,25,4,552.2,4,4,4,444,Champions,2,VIP
+12978,10,1,8.459999999999999,5,1,1,511,Recent Customers,3,Developing
+12979,239,1,13.04,2,1,1,211,Hibernating,0,Low Value
+12980,172,3,146.66,3,3,3,333,Loyal Customers,1,High Value
+12981,41,4,360.58,4,4,4,444,Champions,3,Developing
+12982,143,9,1178.26,3,5,5,355,Loyal Customers,2,VIP
+12983,194,1,430.1,2,1,4,214,Hibernating,1,High Value
+12984,52,1,157.34,4,1,3,413,Recent Customers,3,Developing
+12985,263,1,59.2,2,1,2,212,Hibernating,0,Low Value
+12986,132,7,887.57,3,5,5,355,Loyal Customers,2,VIP
+12987,50,8,1198.77,4,5,5,455,Champions,2,VIP
+12988,257,7,458.98,2,5,4,254,Can't Lose Them,1,High Value
+12989,18,1,12.48,5,1,1,511,Recent Customers,3,Developing
+12990,249,1,11.190000000000001,2,1,1,211,Hibernating,0,Low Value
+12991,370,2,89.75,1,2,2,122,Lost,1,High Value
+12992,670,1,129.5,1,1,2,112,Lost,0,Low Value
+12993,131,5,802.68,3,4,4,344,Loyal Customers,1,High Value
+12994,267,1,54.91,2,1,2,212,Hibernating,0,Low Value
+12995,63,3,839.91,4,3,4,434,Loyal Customers,1,High Value
+12996,16,6,898.47,5,5,5,555,Champions,2,VIP
+12997,52,1,180.44,4,1,3,413,Recent Customers,3,Developing
+12998,5,6,3291.4,5,5,5,555,Champions,2,VIP
+12999,389,1,109.03999999999999,1,1,2,112,Lost,0,Low Value
+13000,276,1,6.1899999999999995,2,1,1,211,Hibernating,0,Low Value
+13001,230,2,95.2,2,2,2,222,Hibernating,1,High Value
+13002,7,1,50.65,5,1,2,512,Recent Customers,3,Developing
+13003,0,1,46.45,5,1,2,512,Recent Customers,3,Developing
+13004,83,4,617.62,3,4,4,344,Loyal Customers,1,High Value
+13005,5,6,1832.08,5,5,5,555,Champions,2,VIP
+13006,8,8,1947.54,5,5,5,555,Champions,2,VIP
+13007,378,4,178.28,1,4,3,143,Can't Lose Them,1,High Value
+13008,480,1,10.969999999999999,1,1,1,111,Lost,0,Low Value
+13009,5,18,6704.93,5,5,5,555,Champions,2,VIP
+13010,74,2,105.3,4,2,2,422,Recent Customers,1,High Value
+13011,410,3,425.69,1,3,4,134,At Risk,1,High Value
+13012,220,1,12.23,2,1,1,211,Hibernating,0,Low Value
+13013,27,3,302.35,4,3,3,433,Loyal Customers,3,Developing
+13014,13,2,20.24,5,2,1,521,Recent Customers,3,Developing
+13015,125,1,141.5,3,1,2,312,Promising,1,High Value
+13016,174,1,10.62,3,1,1,311,Promising,0,Low Value
+13017,0,3,373.28000000000003,5,3,4,534,Loyal Customers,3,Developing
+13018,524,1,8.34,1,1,1,111,Lost,0,Low Value
+13019,52,13,3545.61,4,5,5,455,Champions,2,VIP
+13020,289,1,100.61999999999999,2,1,2,212,Hibernating,0,Low Value
+13021,15,14,7543.95,5,5,5,555,Champions,2,VIP
+13022,48,10,1701.86,4,5,5,455,Champions,2,VIP
+13023,27,8,4034.72,4,5,5,455,Champions,2,VIP
+13024,257,2,68.13,2,2,2,222,Hibernating,0,Low Value
+13025,197,7,479.52,2,5,4,254,Can't Lose Them,1,High Value
+13026,15,10,1075.6200000000001,5,5,5,555,Champions,2,VIP
+13027,40,3,428.81,4,3,4,434,Loyal Customers,3,Developing
+13028,56,1,58.099999999999994,4,1,2,412,Recent Customers,0,Low Value
+13029,250,1,490.1,2,1,4,214,Hibernating,1,High Value
+13030,182,2,151.54,3,2,3,323,Promising,1,High Value
+13031,140,2,129.23999999999998,3,2,2,322,Promising,1,High Value
+13032,14,5,389.68,5,4,4,544,Champions,2,VIP
+13033,22,5,411.86,5,4,4,544,Champions,2,VIP
+13034,654,1,16.08,1,1,1,111,Lost,0,Low Value
+13035,21,13,5745.45,5,5,5,555,Champions,2,VIP
+13036,24,2,545.34,4,2,4,424,Recent Customers,3,Developing
+13037,327,1,5.03,2,1,1,211,Hibernating,0,Low Value
+13038,513,1,13.6,1,1,1,111,Lost,0,Low Value
+13039,367,3,214.71,1,3,3,133,At Risk,1,High Value
+13040,15,1,2.69,5,1,1,511,Recent Customers,0,Low Value
+13041,266,1,104.36,2,1,2,212,Hibernating,0,Low Value
+13042,405,2,70.57,1,2,2,122,Lost,0,Low Value
+13043,59,8,3626.2200000000003,4,5,5,455,Champions,2,VIP
+13044,411,2,172.97,1,2,3,123,Lost,1,High Value
+13045,288,1,191.60999999999999,2,1,3,213,Hibernating,1,High Value
+13046,75,4,505.94,3,4,4,344,Loyal Customers,1,High Value
+13047,34,2,9.36,4,2,1,421,Recent Customers,0,Low Value
+13048,92,1,10.83,3,1,1,311,Promising,0,Low Value
+13049,645,1,81.47,1,1,2,112,Lost,0,Low Value
+13050,147,2,19.419999999999998,3,2,1,321,Promising,0,Low Value
+13051,169,1,22.47,3,1,1,311,Promising,0,Low Value
+13052,490,5,211.10999999999999,1,4,3,143,Can't Lose Them,1,High Value
+13053,0,7,1036.64,5,5,5,555,Champions,2,VIP
+13054,31,2,315.34,4,2,3,423,Recent Customers,3,Developing
+13055,67,7,769.4300000000001,4,5,4,454,Champions,2,VIP
+13056,477,2,243.95,1,2,3,123,Lost,1,High Value
+13057,389,2,401.40999999999997,1,2,4,124,Lost,1,High Value
+13058,119,3,191.62,3,3,3,333,Loyal Customers,1,High Value
+13059,402,1,22.3,1,1,1,111,Lost,0,Low Value
+13060,627,1,45.56,1,1,1,111,Lost,0,Low Value
+13061,7,6,1005.17,5,5,5,555,Champions,2,VIP
+13062,302,1,5.36,2,1,1,211,Hibernating,0,Low Value
+13063,28,1,429.88,4,1,4,414,Recent Customers,3,Developing
+13064,168,1,4.04,3,1,1,311,Promising,0,Low Value
+13065,29,2,428.27,4,2,4,424,Recent Customers,3,Developing
+13066,60,4,1005.08,4,4,5,445,Champions,2,VIP
+13067,8,2,224.68,5,2,3,523,Recent Customers,3,Developing
+13068,31,4,892.09,4,4,5,445,Champions,2,VIP
+13069,18,14,6064.43,5,5,5,555,Champions,2,VIP
+13070,145,1,134.06,3,1,2,312,Promising,0,Low Value
+13071,502,1,40.739999999999995,1,1,1,111,Lost,0,Low Value
+13072,138,1,63.37,3,1,2,312,Promising,0,Low Value
+13073,18,6,674.1899999999999,5,5,4,554,Champions,2,VIP
+13074,279,3,115.85,2,3,2,232,At Risk,1,High Value
+13075,31,3,110.36,4,3,2,432,Loyal Customers,3,Developing
+13076,74,2,25.83,4,2,1,421,Recent Customers,0,Low Value
+13077,281,2,58.91,2,2,2,222,Hibernating,0,Low Value
+13078,367,2,831.33,1,2,4,124,Lost,1,High Value
+13079,247,1,331.59,2,1,3,213,Hibernating,1,High Value
+13080,213,4,302.52,2,4,3,243,Can't Lose Them,1,High Value
+13081,98,3,128.51,3,3,2,332,Loyal Customers,1,High Value
+13082,149,1,26.84,3,1,1,311,Promising,0,Low Value
+13083,192,4,739.85,2,4,4,244,Can't Lose Them,1,High Value
+13084,353,1,39.55,2,1,1,211,Hibernating,0,Low Value
+13085,336,6,543.84,2,5,4,254,Can't Lose Them,1,High Value
+13086,293,6,686.82,2,5,4,254,Can't Lose Them,1,High Value
+13087,81,4,715.93,3,4,4,344,Loyal Customers,1,High Value
+13088,397,3,857.66,1,3,4,134,At Risk,1,High Value
+13089,582,3,142.32,1,3,2,132,At Risk,1,High Value
+13090,118,1,14.16,3,1,1,311,Promising,0,Low Value
+13091,216,3,340.04,2,3,4,234,At Risk,1,High Value
+13092,206,2,175.3,2,2,3,223,Hibernating,1,High Value
+13093,469,1,22.55,1,1,1,111,Lost,0,Low Value
+13094,208,4,138.64,2,4,2,242,Can't Lose Them,1,High Value
+13095,5,1,169.25,5,1,3,513,Recent Customers,3,Developing
+13096,82,2,146.20000000000002,3,2,3,323,Promising,1,High Value
+13097,76,9,2012.12,3,5,5,355,Loyal Customers,2,VIP
+13098,96,1,434.81,3,1,4,314,Promising,1,High Value
+13099,137,3,90.24000000000001,3,3,2,332,Loyal Customers,1,High Value
+13100,31,1,46.29,4,1,2,412,Recent Customers,3,Developing
+13101,531,1,34.02,1,1,1,111,Lost,0,Low Value
+13102,142,3,289.90999999999997,3,3,3,333,Loyal Customers,1,High Value
+13103,269,1,17.93,2,1,1,211,Hibernating,0,Low Value
+13104,692,1,143.59,1,1,3,113,Lost,0,Low Value
+13105,628,3,243.38,1,3,3,133,At Risk,1,High Value
+13106,29,5,1317.85,4,4,5,445,Champions,2,VIP
+13107,582,1,204.32,1,1,3,113,Lost,1,High Value
+13108,0,5,327.32,5,4,3,543,Champions,3,Developing
+13109,63,1,123.25,4,1,2,412,Recent Customers,3,Developing
+13110,176,1,17.849999999999998,3,1,1,311,Promising,0,Low Value
+13111,118,1,68.0,3,1,2,312,Promising,0,Low Value
+13112,203,2,189.19,2,2,3,223,Hibernating,1,High Value
+13113,160,1,137.61,3,1,2,312,Promising,0,Low Value
+13114,510,1,84.07000000000001,1,1,2,112,Lost,0,Low Value
+13115,197,2,205.32,2,2,3,223,Hibernating,1,High Value
+13116,424,1,174.23000000000002,1,1,3,113,Lost,1,High Value
+13117,295,1,73.39,2,1,2,212,Hibernating,0,Low Value
+13118,19,8,581.09,5,5,4,554,Champions,2,VIP
+13119,152,2,245.36,3,2,3,323,Promising,1,High Value
+13120,707,1,179.55,1,1,3,113,Lost,1,High Value
+13121,28,2,131.05,4,2,2,422,Recent Customers,3,Developing
+13122,104,6,402.34000000000003,3,5,4,354,Loyal Customers,1,High Value
+13123,42,4,795.26,4,4,4,444,Champions,2,VIP
+13124,234,1,352.42,2,1,4,214,Hibernating,1,High Value
+13125,134,7,1346.12,3,5,5,355,Loyal Customers,2,VIP
+13126,28,4,404.21,4,4,4,444,Champions,3,Developing
+13127,187,2,306.8,2,2,3,223,Hibernating,1,High Value
+13128,570,1,245.41,1,1,3,113,Lost,1,High Value
+13129,624,2,79.14,1,2,2,122,Lost,1,High Value
+13130,147,3,220.4,3,3,3,333,Loyal Customers,1,High Value
+13131,362,1,49.11,1,1,2,112,Lost,0,Low Value
+13132,360,2,567.55,1,2,4,124,Lost,1,High Value
+13133,500,2,152.58,1,2,3,123,Lost,1,High Value
+13134,234,3,352.88,2,3,4,234,At Risk,1,High Value
+13135,19,3,709.59,5,3,4,534,Loyal Customers,3,Developing
+13136,19,7,1229.01,5,5,5,555,Champions,2,VIP
+13137,220,2,180.98,2,2,3,223,Hibernating,1,High Value
+13138,659,1,39.11,1,1,1,111,Lost,0,Low Value
+13139,4,3,293.94,5,3,3,533,Loyal Customers,3,Developing
+13140,446,1,7.84,1,1,1,111,Lost,0,Low Value
+13141,74,1,47.050000000000004,4,1,2,412,Recent Customers,0,Low Value
+13142,370,5,588.04,1,4,4,144,Can't Lose Them,1,High Value
+13143,347,3,196.1,2,3,3,233,At Risk,1,High Value
+13144,180,3,84.87,3,3,2,332,Loyal Customers,1,High Value
+13145,366,1,98.47,1,1,2,112,Lost,0,Low Value
+13146,51,6,666.92,4,5,4,454,Champions,2,VIP
+13147,13,4,565.42,5,4,4,544,Champions,2,VIP
+13148,179,1,31.380000000000003,3,1,1,311,Promising,0,Low Value
+13149,229,3,54.84,2,3,2,232,At Risk,1,High Value
+13150,12,3,1079.57,5,3,5,535,Loyal Customers,3,Developing
+13151,5,3,284.63,5,3,3,533,Loyal Customers,3,Developing
+13152,32,2,649.28,4,2,4,424,Recent Customers,3,Developing
+13153,631,1,74.7,1,1,2,112,Lost,0,Low Value
+13154,21,7,455.26,5,5,4,554,Champions,2,VIP
+13155,122,2,208.36,3,2,3,323,Promising,1,High Value
+13156,458,2,88.22,1,2,2,122,Lost,1,High Value
+13157,4,11,4927.37,5,5,5,555,Champions,2,VIP
+13158,361,1,42.06999999999999,1,1,1,111,Lost,0,Low Value
+13159,3,8,515.21,5,5,4,554,Champions,2,VIP
+13160,195,6,543.03,2,5,4,254,Can't Lose Them,1,High Value
+13161,19,1,96.53,5,1,2,512,Recent Customers,3,Developing
+13162,127,2,212.29000000000002,3,2,3,323,Promising,1,High Value
+13163,84,3,634.58,3,3,4,334,Loyal Customers,1,High Value
+13164,88,2,204.26,3,2,3,323,Promising,1,High Value
+13165,42,7,735.3100000000001,4,5,4,454,Champions,2,VIP
+13166,13,2,420.84999999999997,5,2,4,524,Recent Customers,3,Developing
+13167,8,1,71.52000000000001,5,1,2,512,Recent Customers,3,Developing
+13168,651,2,67.98,1,2,2,122,Lost,0,Low Value
+13169,28,14,5223.07,4,5,5,455,Champions,2,VIP
+13170,22,6,826.44,5,5,4,554,Champions,2,VIP
+13171,185,4,344.27,3,4,4,344,Loyal Customers,1,High Value
+13172,35,8,1087.2,4,5,5,455,Champions,2,VIP
+13173,38,5,970.0,4,4,5,445,Champions,2,VIP
+13174,155,1,100.4,3,1,2,312,Promising,0,Low Value
+13175,174,1,449.09000000000003,3,1,4,314,Promising,1,High Value
+13176,26,1,9.61,4,1,1,411,Recent Customers,0,Low Value
+13177,211,4,833.85,2,4,4,244,Can't Lose Them,1,High Value
+13178,164,1,3.35,3,1,1,311,Promising,0,Low Value
+13179,34,6,1280.45,4,5,5,455,Champions,2,VIP
+13180,192,2,94.18,2,3,2,232,At Risk,1,High Value
+13181,39,6,1138.51,4,5,5,455,Champions,2,VIP
+13182,20,1,60.61,5,1,2,512,Recent Customers,3,Developing
+13183,125,2,81.10000000000001,3,3,2,332,Loyal Customers,1,High Value
+13184,385,2,58.33,1,3,2,132,At Risk,0,Low Value
+13185,186,3,255.95999999999998,3,3,3,333,Loyal Customers,1,High Value
+13186,241,4,223.3,2,4,3,243,Can't Lose Them,1,High Value
+13187,181,4,657.51,3,4,4,344,Loyal Customers,1,High Value
+13188,17,6,2350.8,5,5,5,555,Champions,2,VIP
+13189,41,5,199.22,4,4,3,443,Champions,3,Developing
+13190,487,3,456.3,1,3,4,134,At Risk,1,High Value
+13191,340,4,746.71,2,4,4,244,Can't Lose Them,1,High Value
+13192,57,5,818.1899999999999,4,4,4,444,Champions,2,VIP
+13193,385,1,71.27,1,1,2,112,Lost,0,Low Value
+13194,200,3,175.3,2,3,3,233,At Risk,1,High Value
+13195,355,2,274.76,1,3,3,133,At Risk,1,High Value
+13196,24,1,183.38,4,1,3,413,Recent Customers,3,Developing
+13197,281,1,2.7,2,1,1,211,Hibernating,0,Low Value
+13198,85,1,103.31,3,1,2,312,Promising,0,Low Value
+13199,20,3,89.86,5,3,2,532,Loyal Customers,3,Developing
+13200,313,1,53.550000000000004,2,1,2,212,Hibernating,0,Low Value
+13201,19,5,1355.72,5,4,5,545,Champions,2,VIP
+13202,200,4,422.64,2,4,4,244,Can't Lose Them,1,High Value
+13203,15,6,1076.67,5,5,5,555,Champions,2,VIP
+13204,456,1,84.12,1,1,2,112,Lost,0,Low Value
+13205,108,1,38.71,3,1,1,311,Promising,0,Low Value
+13206,298,2,111.66999999999999,2,3,2,232,At Risk,1,High Value
+13207,126,3,342.69,3,3,4,334,Loyal Customers,1,High Value
+13208,230,1,90.95,2,1,2,212,Hibernating,0,Low Value
+13209,160,1,513.34,3,1,4,314,Promising,1,High Value
+13210,20,4,706.55,5,4,4,544,Champions,2,VIP
+13211,385,2,17.19,1,3,1,131,At Risk,0,Low Value
+13212,19,24,11959.59,5,5,5,555,Champions,2,VIP
+13213,1,1,141.34,5,1,2,512,Recent Customers,3,Developing
+13214,36,2,321.65,4,3,3,433,Loyal Customers,3,Developing
+13215,335,2,265.3,2,3,3,233,At Risk,1,High Value
+13216,35,2,31.54,4,3,1,431,Loyal Customers,3,Developing
+13217,40,4,777.5,4,4,4,444,Champions,2,VIP
+13218,45,6,661.97,4,5,4,454,Champions,2,VIP
+13219,19,6,1434.3799999999999,5,5,5,555,Champions,2,VIP
+13220,179,8,614.58,3,5,4,354,Loyal Customers,2,VIP
+13221,190,2,262.88,2,3,3,233,At Risk,1,High Value
+13222,358,1,286.68,1,1,3,113,Lost,1,High Value
+13223,201,3,273.67,2,3,3,233,At Risk,1,High Value
+13224,15,2,434.14,5,3,4,534,Loyal Customers,3,Developing
+13225,151,3,25.45,3,3,1,331,Loyal Customers,0,Low Value
+13226,29,1,77.39,4,1,2,412,Recent Customers,3,Developing
+13227,610,1,340.40000000000003,1,1,4,114,Lost,1,High Value
+13228,215,2,19.32,2,3,1,231,At Risk,0,Low Value
+13229,22,5,465.46999999999997,5,4,4,544,Champions,2,VIP
+13230,7,10,3544.0099999999998,5,5,5,555,Champions,2,VIP
+13231,308,3,209.82999999999998,2,3,3,233,At Risk,1,High Value
+13232,362,1,3.21,1,1,1,111,Lost,0,Low Value
+13233,29,3,377.18,4,3,4,434,Loyal Customers,3,Developing
+13234,74,2,19.98,4,3,1,431,Loyal Customers,0,Low Value
+13235,212,3,570.5,2,3,4,234,At Risk,1,High Value
+13236,71,1,219.15,4,1,3,413,Recent Customers,1,High Value
+13237,70,2,170.81,4,3,3,433,Loyal Customers,1,High Value
+13238,320,2,291.36,2,3,3,233,At Risk,1,High Value
+13239,374,1,24.93,1,1,1,111,Lost,0,Low Value
+13240,356,1,6.6499999999999995,1,1,1,111,Lost,0,Low Value
+13241,4,17,6672.36,5,5,5,555,Champions,2,VIP
+13242,218,1,64.54,2,1,2,212,Hibernating,0,Low Value
+13243,144,3,1016.7,3,3,5,335,Loyal Customers,1,High Value
+13244,36,3,1884.24,4,3,5,435,Loyal Customers,2,VIP
+13245,92,4,1180.83,3,4,5,345,Loyal Customers,1,High Value
+13246,328,2,350.19,2,3,4,234,At Risk,1,High Value
+13247,266,4,98.80000000000001,2,4,2,242,Can't Lose Them,1,High Value
+13248,81,4,449.71999999999997,3,4,4,344,Loyal Customers,1,High Value
+13249,17,4,760.97,5,4,4,544,Champions,2,VIP
+13250,456,1,14.0,1,1,1,111,Lost,0,Low Value
+13251,52,4,569.49,4,4,4,444,Champions,2,VIP
+13252,57,2,675.28,4,3,4,434,Loyal Customers,1,High Value
+13253,84,8,2390.38,3,5,5,355,Loyal Customers,2,VIP
+13254,334,2,202.43,2,3,3,233,At Risk,1,High Value
+13255,166,1,16.63,3,1,1,311,Promising,0,Low Value
+13256,322,1,119.19,2,1,2,212,Hibernating,0,Low Value
+13257,11,2,47.25,5,3,2,532,Loyal Customers,3,Developing
+13258,158,2,64.85,3,3,2,332,Loyal Customers,0,Low Value
+13259,11,4,165.74,5,4,3,543,Champions,3,Developing
+13260,10,1,5.36,5,1,1,511,Recent Customers,3,Developing
+13261,8,8,3999.61,5,5,5,555,Champions,2,VIP
+13262,710,1,235.31,1,1,3,113,Lost,1,High Value
+13263,574,1,48.47,1,1,2,112,Lost,0,Low Value
+13264,388,1,128.21,1,1,2,112,Lost,0,Low Value
+13265,317,1,4.0,2,1,1,211,Hibernating,0,Low Value
+13266,98,8,1781.22,3,5,5,355,Loyal Customers,2,VIP
+13267,218,4,635.8100000000001,2,4,4,244,Can't Lose Them,1,High Value
+13268,390,5,337.01,1,4,3,143,Can't Lose Them,1,High Value
+13269,11,5,1367.2,5,4,5,545,Champions,2,VIP
+13270,1,2,284.24,5,3,3,533,Loyal Customers,3,Developing
+13271,321,2,114.8,2,3,2,232,At Risk,1,High Value
+13272,399,4,740.07,1,4,4,144,Can't Lose Them,1,High Value
+13273,0,2,93.61,5,3,2,532,Loyal Customers,3,Developing
+13274,27,2,362.75,4,3,4,434,Loyal Customers,3,Developing
+13275,256,1,9.930000000000001,2,1,1,211,Hibernating,0,Low Value
+13276,64,5,1457.53,4,4,5,445,Champions,2,VIP
+13277,368,1,82.92999999999999,1,1,2,112,Lost,0,Low Value
+13278,109,1,352.52,3,1,4,314,Promising,1,High Value
+13279,371,2,280.33,1,3,3,133,At Risk,1,High Value
+13280,7,4,426.6,5,4,4,544,Champions,3,Developing
+13281,73,2,104.84,4,3,2,432,Loyal Customers,1,High Value
+13282,23,14,2007.5,4,5,5,455,Champions,2,VIP
+13283,55,5,723.48,4,4,4,444,Champions,2,VIP
+13284,72,3,684.96,4,3,4,434,Loyal Customers,1,High Value
+13285,3,7,961.15,5,5,5,555,Champions,2,VIP
+13286,63,12,6112.59,4,5,5,455,Champions,2,VIP
+13287,441,2,239.14,1,3,3,133,At Risk,1,High Value
+13288,21,3,241.5,5,3,3,533,Loyal Customers,3,Developing
+13289,449,1,38.76,1,1,1,111,Lost,0,Low Value
+13290,43,1,172.79999999999998,4,1,3,413,Recent Customers,3,Developing
+13291,262,4,371.35,2,4,4,244,Can't Lose Them,1,High Value
+13292,69,3,275.48,4,3,3,433,Loyal Customers,1,High Value
+13293,318,2,211.17000000000002,2,3,3,233,At Risk,1,High Value
+13294,301,1,8.790000000000001,2,1,1,211,Hibernating,0,Low Value
+13295,50,1,12.04,4,1,1,411,Recent Customers,0,Low Value
+13296,101,3,44.59,3,3,1,331,Loyal Customers,1,High Value
+13297,381,4,865.91,1,4,4,144,Can't Lose Them,1,High Value
+13298,458,1,30.419999999999998,1,1,1,111,Lost,0,Low Value
+13299,230,2,207.53,2,3,3,233,At Risk,1,High Value
+13300,18,4,173.76999999999998,5,4,3,543,Champions,3,Developing
+13301,11,5,763.1,5,4,4,544,Champions,2,VIP
+13302,0,5,1255.41,5,4,5,545,Champions,2,VIP
+13303,35,2,54.47,4,3,2,432,Loyal Customers,3,Developing
+13304,134,3,316.61,3,3,3,333,Loyal Customers,1,High Value
+13305,78,1,47.88,3,1,2,312,Promising,0,Low Value
+13306,137,1,68.39,3,1,2,312,Promising,0,Low Value
+13307,280,1,169.25,2,1,3,213,Hibernating,1,High Value
+13308,38,11,5823.16,4,5,5,455,Champions,2,VIP
+13309,16,3,482.8,5,3,4,534,Loyal Customers,3,Developing
+13310,43,4,425.49,4,4,4,444,Champions,3,Developing
+13311,17,6,2626.66,5,5,5,555,Champions,2,VIP
+13312,8,5,651.87,5,4,4,544,Champions,2,VIP
+13313,19,5,1531.3799999999999,5,4,5,545,Champions,2,VIP
+13314,47,1,516.36,4,1,4,414,Recent Customers,3,Developing
+13315,17,6,279.45,5,5,3,553,Champions,2,VIP
+13316,113,4,130.67,3,4,2,342,Loyal Customers,1,High Value
+13317,224,1,86.24000000000001,2,1,2,212,Hibernating,0,Low Value
+13318,19,13,4035.74,5,5,5,555,Champions,2,VIP
+13319,214,1,123.11,2,1,2,212,Hibernating,0,Low Value
+13320,1,7,2289.47,5,5,5,555,Champions,2,VIP
+13321,36,2,105.94,4,3,2,432,Loyal Customers,3,Developing
+13322,33,4,989.85,4,4,5,445,Champions,2,VIP
+13323,26,1,22.85,4,1,1,411,Recent Customers,3,Developing
+13324,1,5,355.75,5,4,4,544,Champions,3,Developing
+13325,55,13,3166.7400000000002,4,5,5,455,Champions,2,VIP
+13326,496,2,272.46,1,3,3,133,At Risk,1,High Value
+13327,0,4,980.49,5,4,5,545,Champions,2,VIP
+13328,22,2,56.22,5,3,2,532,Loyal Customers,3,Developing
+13329,35,9,2365.87,4,5,5,455,Champions,2,VIP
+13330,198,1,43.0,2,1,1,211,Hibernating,0,Low Value
+13331,117,1,209.75,3,1,3,313,Promising,1,High Value
+13332,425,1,6.38,1,1,1,111,Lost,0,Low Value
+13333,342,1,23.8,2,1,1,211,Hibernating,0,Low Value
+13334,12,16,4436.89,5,5,5,555,Champions,2,VIP
+13335,453,1,4.26,1,1,1,111,Lost,0,Low Value
+13336,27,4,279.21,4,4,3,443,Champions,3,Developing
+13337,47,1,317.3,4,1,3,413,Recent Customers,3,Developing
+13338,241,1,17.46,2,1,1,211,Hibernating,0,Low Value
+13339,531,1,1.93,1,1,1,111,Lost,0,Low Value
+13340,574,1,4.05,1,1,1,111,Lost,0,Low Value
+13341,7,12,2729.17,5,5,5,555,Champions,2,VIP
+13342,607,1,2.55,1,1,1,111,Lost,0,Low Value
+13343,193,1,66.44,2,1,2,212,Hibernating,0,Low Value
+13344,250,1,11.399999999999999,2,1,1,211,Hibernating,0,Low Value
+13345,185,3,95.83,3,3,2,332,Loyal Customers,1,High Value
+13346,41,6,1730.31,4,5,5,455,Champions,2,VIP
+13347,357,1,229.35,1,1,3,113,Lost,1,High Value
+13348,34,2,327.18,4,3,3,433,Loyal Customers,3,Developing
+13349,139,1,78.39,3,1,2,312,Promising,0,Low Value
+13350,13,6,985.67,5,5,5,555,Champions,2,VIP
+13351,3,2,139.43,5,3,2,532,Loyal Customers,3,Developing
+13352,0,1,45.56,5,1,1,511,Recent Customers,3,Developing
+13353,78,2,27.53,3,3,1,331,Loyal Customers,0,Low Value
+13354,53,10,884.24,4,5,5,455,Champions,2,VIP
+13355,43,5,1052.9,4,4,5,445,Champions,2,VIP
+13356,231,1,3.8,2,1,1,211,Hibernating,0,Low Value
+13357,8,7,2089.0099999999998,5,5,5,555,Champions,2,VIP
+13358,116,2,165.52,3,3,3,333,Loyal Customers,1,High Value
+13359,206,1,47.32,2,1,2,212,Hibernating,0,Low Value
+13360,21,13,3253.09,5,5,5,555,Champions,2,VIP
+13361,38,1,670.6,4,1,4,414,Recent Customers,3,Developing
+13362,479,1,28.630000000000003,1,1,1,111,Lost,0,Low Value
+13363,13,15,3837.69,5,5,5,555,Champions,2,VIP
+13364,183,1,220.26999999999998,3,1,3,313,Promising,1,High Value
+13365,538,1,51.51,1,1,2,112,Lost,0,Low Value
+13366,147,1,24.78,3,1,1,311,Promising,0,Low Value
+13367,220,1,24.3,2,1,1,211,Hibernating,0,Low Value
+13368,68,1,60.05,4,1,2,412,Recent Customers,0,Low Value
+13369,47,1,19.009999999999998,4,1,1,411,Recent Customers,0,Low Value
+13370,435,2,787.29,1,3,4,134,At Risk,1,High Value
+13371,406,2,100.2,1,3,2,132,At Risk,1,High Value
+13372,400,1,38.46,1,1,1,111,Lost,0,Low Value
+13373,377,3,97.57000000000001,1,3,2,132,At Risk,1,High Value
+13374,398,1,65.88,1,1,2,112,Lost,0,Low Value
+13375,10,7,1322.29,5,5,5,555,Champions,2,VIP
+13376,5,12,4052.7,5,5,5,555,Champions,2,VIP
+13377,220,6,986.34,2,5,5,255,Can't Lose Them,1,High Value
+13378,47,4,1951.69,4,4,5,445,Champions,2,VIP
+13379,210,1,17.73,2,1,1,211,Hibernating,0,Low Value
+13380,143,5,1384.36,3,4,5,345,Loyal Customers,1,High Value
+13381,279,4,597.05,2,4,4,244,Can't Lose Them,1,High Value
+13382,110,2,644.81,3,3,4,334,Loyal Customers,1,High Value
+13383,127,1,421.53000000000003,3,1,4,314,Promising,1,High Value
+13384,334,1,143.34,2,1,2,212,Hibernating,0,Low Value
+13385,19,7,1080.59,5,5,5,555,Champions,2,VIP
+13386,317,2,366.65,2,3,4,234,At Risk,1,High Value
+13387,594,1,55.900000000000006,1,1,2,112,Lost,0,Low Value
+13388,598,1,53.01,1,1,2,112,Lost,0,Low Value
+13389,27,5,311.43,4,4,3,443,Champions,2,VIP
+13390,459,4,366.56,1,4,4,144,Can't Lose Them,1,High Value
+13391,6,7,434.76,5,5,4,554,Champions,2,VIP
+13392,300,1,111.15,2,1,2,212,Hibernating,0,Low Value
+13393,16,2,751.22,5,3,4,534,Loyal Customers,3,Developing
+13394,34,5,321.5,4,4,3,443,Champions,2,VIP
+13395,82,6,666.03,3,5,4,354,Loyal Customers,2,VIP
+13396,3,3,295.67,5,3,3,533,Loyal Customers,3,Developing
+13397,87,8,803.54,3,5,4,354,Loyal Customers,2,VIP
+13398,495,1,0.67,1,1,1,111,Lost,0,Low Value
+13399,495,1,46.56,1,1,2,112,Lost,0,Low Value
+13400,441,1,67.89,1,1,2,112,Lost,0,Low Value
+13401,42,6,1097.1399999999999,4,5,5,455,Champions,2,VIP
+13402,394,1,19.28,1,1,1,111,Lost,0,Low Value
+13403,30,12,895.37,4,5,5,455,Champions,2,VIP
+13404,543,1,14.41,1,1,1,111,Lost,0,Low Value
+13405,28,6,1374.06,4,5,5,455,Champions,2,VIP
+13406,18,6,1085.57,5,5,5,555,Champions,2,VIP
+13407,57,1,99.08999999999999,4,1,2,412,Recent Customers,3,Developing
+13408,6,2,285.82,5,3,3,533,Loyal Customers,3,Developing
+13409,148,1,124.36999999999999,3,1,2,312,Promising,0,Low Value
+13410,179,1,77.93,3,1,2,312,Promising,0,Low Value
+13411,55,3,992.63,4,3,5,435,Loyal Customers,1,High Value
+13412,692,1,49.620000000000005,1,1,2,112,Lost,0,Low Value
+13413,1,5,150.92,5,4,3,543,Champions,3,Developing
+13414,203,4,245.20999999999998,2,4,3,243,Can't Lose Them,1,High Value
+13415,30,4,322.18,4,4,3,443,Champions,3,Developing
+13416,56,4,98.57000000000001,4,4,2,442,Champions,3,Developing
+13417,599,1,44.839999999999996,1,1,1,111,Lost,0,Low Value
+13418,500,2,323.02,1,3,3,133,At Risk,1,High Value
+13419,193,3,496.75,2,3,4,234,At Risk,1,High Value
+13420,171,1,132.82000000000002,3,1,2,312,Promising,0,Low Value
+13421,15,11,3156.65,5,5,5,555,Champions,2,VIP
+13422,155,1,38.79,3,1,1,311,Promising,0,Low Value
+13423,3,16,4928.41,5,5,5,555,Champions,2,VIP
+13424,70,6,570.3,4,5,4,454,Champions,2,VIP
+13425,5,5,1168.04,5,4,5,545,Champions,2,VIP
+13426,475,1,7.08,1,1,1,111,Lost,0,Low Value
+13427,56,3,651.3,4,3,4,434,Loyal Customers,1,High Value
+13428,306,1,91.97999999999999,2,1,2,212,Hibernating,0,Low Value
+13429,451,3,29.24,1,3,1,131,At Risk,0,Low Value
+13430,307,1,40.71,2,1,1,211,Hibernating,0,Low Value
+13431,118,7,468.96000000000004,3,5,4,354,Loyal Customers,2,VIP
+13432,36,2,37.11,4,3,1,431,Loyal Customers,3,Developing
+13433,71,3,263.38,4,3,3,433,Loyal Customers,1,High Value
+13434,93,3,111.19,3,3,2,332,Loyal Customers,1,High Value
+13435,11,1,48.94,5,1,2,512,Recent Customers,3,Developing
+13436,8,7,2475.4900000000002,5,5,5,555,Champions,2,VIP
+13437,582,1,3.71,1,1,1,111,Lost,0,Low Value
+13438,6,7,3289.81,5,5,5,555,Champions,2,VIP
+13439,449,1,26.86,1,1,1,111,Lost,0,Low Value
+13440,213,1,12.94,2,1,1,211,Hibernating,0,Low Value
+13441,105,9,1047.72,3,5,5,355,Loyal Customers,2,VIP
+13442,170,5,1416.44,3,4,5,345,Loyal Customers,1,High Value
+13443,7,2,563.29,5,3,4,534,Loyal Customers,3,Developing
+13444,288,6,957.69,2,5,5,255,Can't Lose Them,1,High Value
+13445,493,1,228.26,1,1,3,113,Lost,1,High Value
+13446,143,2,1046.1,3,3,5,335,Loyal Customers,1,High Value
+13447,15,8,3475.85,5,5,5,555,Champions,2,VIP
+13448,378,4,901.86,1,4,5,145,Can't Lose Them,1,High Value
+13449,82,6,839.36,3,5,4,354,Loyal Customers,2,VIP
+13450,227,1,8.71,2,1,1,211,Hibernating,0,Low Value
+13451,480,1,36.78,1,1,1,111,Lost,0,Low Value
+13452,124,3,297.75,3,3,3,333,Loyal Customers,1,High Value
+13453,210,2,1245.1100000000001,2,3,5,235,At Risk,1,High Value
+13454,99,3,655.27,3,3,4,334,Loyal Customers,1,High Value
+13455,399,2,75.57,1,3,2,132,At Risk,1,High Value
+13456,11,4,1446.17,5,4,5,545,Champions,2,VIP
+13457,10,8,1399.38,5,5,5,555,Champions,2,VIP
+13458,336,5,499.05,2,4,4,244,Can't Lose Them,1,High Value
+13459,119,1,68.89,3,1,2,312,Promising,0,Low Value
+13460,315,2,121.08,2,3,2,232,At Risk,1,High Value
+13461,0,2,110.65,5,3,2,532,Loyal Customers,3,Developing
+13462,103,1,133.62,3,1,2,312,Promising,0,Low Value
+13463,90,1,31.619999999999994,3,1,1,311,Promising,0,Low Value
+13464,21,4,782.27,5,4,4,544,Champions,2,VIP
+13465,22,8,1063.06,5,5,5,555,Champions,2,VIP
+13466,194,1,196.18,2,1,3,213,Hibernating,1,High Value
+13467,22,2,679.35,5,3,4,534,Loyal Customers,3,Developing
+13468,61,1,3.66,4,1,1,411,Recent Customers,0,Low Value
+13469,469,2,283.07,1,3,3,133,At Risk,1,High Value
+13470,111,4,954.42,3,4,5,345,Loyal Customers,1,High Value
+13471,11,2,230.7,5,3,3,533,Loyal Customers,3,Developing
+13472,66,1,126.47,4,1,2,412,Recent Customers,3,Developing
+13473,542,1,71.25,1,1,2,112,Lost,0,Low Value
+13474,333,4,404.30999999999995,2,4,4,244,Can't Lose Them,1,High Value
+13475,339,1,68.2,2,1,2,212,Hibernating,0,Low Value
+13476,93,9,2590.56,3,5,5,355,Loyal Customers,2,VIP
+13477,55,2,372.21,4,3,4,434,Loyal Customers,3,Developing
+13478,75,1,4.04,3,1,1,311,Promising,0,Low Value
+13479,69,1,6.0600000000000005,4,1,1,411,Recent Customers,0,Low Value
+13480,435,3,101.71000000000001,1,3,2,132,At Risk,1,High Value
+13481,234,3,667.04,2,3,4,234,At Risk,1,High Value
+13482,168,3,42.370000000000005,3,3,1,331,Loyal Customers,1,High Value
+13483,300,2,113.68,2,3,2,232,At Risk,1,High Value
+13484,259,1,175.11999999999998,2,1,3,213,Hibernating,1,High Value
+13485,371,1,133.60000000000002,1,1,2,112,Lost,0,Low Value
+13486,15,1,194.85,5,1,3,513,Recent Customers,3,Developing
+13487,473,3,182.54,1,3,3,133,At Risk,1,High Value
+13488,120,9,2508.09,3,5,5,355,Loyal Customers,2,VIP
+13489,319,1,52.769999999999996,2,1,2,212,Hibernating,0,Low Value
+13490,15,12,3306.0,5,5,5,555,Champions,2,VIP
+13491,47,3,206.91,4,3,3,433,Loyal Customers,3,Developing
+13492,589,2,61.11,1,3,2,132,At Risk,0,Low Value
+13493,158,1,79.49000000000001,3,1,2,312,Promising,0,Low Value
+13494,341,1,2.55,2,1,1,211,Hibernating,0,Low Value
+13495,59,2,94.25999999999999,4,3,2,432,Loyal Customers,3,Developing
+13496,7,6,814.45,5,5,4,554,Champions,2,VIP
+13497,2,4,321.1,5,4,3,543,Champions,3,Developing
+13498,186,1,234.21,3,1,3,313,Promising,1,High Value
+13499,233,1,85.16,2,1,2,212,Hibernating,0,Low Value
+13500,9,1,5.03,5,1,1,511,Recent Customers,3,Developing
+13501,42,5,926.21,4,4,5,445,Champions,2,VIP
+13502,542,1,54.27,1,1,2,112,Lost,0,Low Value
+13503,27,5,92.17,4,4,2,442,Champions,3,Developing
+13504,54,3,409.7,4,3,4,434,Loyal Customers,1,High Value
+13505,151,1,11.88,3,1,1,311,Promising,0,Low Value
+13506,25,5,1067.03,4,4,5,445,Champions,2,VIP
+13507,164,5,186.74,3,4,3,343,Loyal Customers,1,High Value
+13508,376,2,35.59,1,3,1,131,At Risk,0,Low Value
+13509,41,9,4195.48,4,5,5,455,Champions,2,VIP
+13510,395,1,27.479999999999997,1,1,1,111,Lost,0,Low Value
+13511,202,3,418.31,2,3,4,234,At Risk,1,High Value
+13512,460,1,421.13,1,1,4,114,Lost,1,High Value
+13513,563,1,70.27,1,1,2,112,Lost,0,Low Value
+13514,366,1,139.06,1,1,2,112,Lost,0,Low Value
+13515,59,2,776.24,4,3,4,434,Loyal Customers,1,High Value
+13516,23,2,237.35,4,3,3,433,Loyal Customers,3,Developing
+13517,273,1,77.83,2,1,2,212,Hibernating,0,Low Value
+13518,9,1,14.120000000000001,5,1,1,511,Recent Customers,3,Developing
+13519,22,2,489.84000000000003,5,3,4,534,Loyal Customers,3,Developing
+13520,138,4,1218.55,3,4,5,345,Loyal Customers,1,High Value
+13521,179,1,390.66999999999996,3,1,4,314,Promising,1,High Value
+13522,556,1,249.39,1,1,3,113,Lost,1,High Value
+13523,88,4,280.85,3,4,3,343,Loyal Customers,1,High Value
+13524,56,7,1067.97,4,5,5,455,Champions,2,VIP
+13525,29,7,2068.55,4,5,5,455,Champions,2,VIP
+13526,3,3,530.3,5,3,4,534,Loyal Customers,3,Developing
+13527,10,3,774.52,5,3,4,534,Loyal Customers,3,Developing
+13528,533,2,65.44,1,3,2,132,At Risk,0,Low Value
+13529,525,1,183.69,1,1,3,113,Lost,1,High Value
+13530,181,1,114.01,3,1,2,312,Promising,0,Low Value
+13531,378,1,14.0,1,1,1,111,Lost,0,Low Value
+13532,395,1,61.63,1,1,2,112,Lost,0,Low Value
+13533,208,1,10.57,2,1,1,211,Hibernating,0,Low Value
+13534,1,11,5380.23,5,5,5,555,Champions,2,VIP
+13535,41,5,1559.05,4,4,5,445,Champions,2,VIP
+13536,407,1,194.45999999999998,1,1,3,113,Lost,1,High Value
+13537,3,3,344.69,5,3,4,534,Loyal Customers,3,Developing
+13538,22,2,20.88,5,3,1,531,Loyal Customers,3,Developing
+13539,295,1,231.06,2,1,3,213,Hibernating,1,High Value
+13540,192,11,2064.7200000000003,2,5,5,255,Can't Lose Them,2,VIP
+13541,158,2,34.18,3,3,1,331,Loyal Customers,0,Low Value
+13542,194,2,431.57,2,3,4,234,At Risk,1,High Value
+13543,44,2,490.71,4,3,4,434,Loyal Customers,3,Developing
+13544,364,1,18.1,1,1,1,111,Lost,0,Low Value
+13545,25,2,297.95,4,3,3,433,Loyal Customers,3,Developing
+13546,267,3,310.28999999999996,2,3,3,233,At Risk,1,High Value
+13547,6,2,900.18,5,3,5,535,Loyal Customers,3,Developing
+13548,610,3,299.22,1,3,3,133,At Risk,1,High Value
+13549,25,9,798.0699999999999,4,5,4,454,Champions,2,VIP
+13550,20,4,1014.23,5,4,5,545,Champions,2,VIP
+13551,354,3,311.48,2,3,3,233,At Risk,1,High Value
+13552,250,1,88.59,2,1,2,212,Hibernating,0,Low Value
+13553,190,1,6.37,2,1,1,211,Hibernating,0,Low Value
+13554,155,1,109.31000000000002,3,1,2,312,Promising,0,Low Value
+13555,4,4,1407.18,5,4,5,545,Champions,2,VIP
+13556,313,1,2.04,2,1,1,211,Hibernating,0,Low Value
+13557,18,7,1005.09,5,5,5,555,Champions,2,VIP
+13558,18,2,561.41,5,3,4,534,Loyal Customers,3,Developing
+13559,89,7,1486.89,3,5,5,355,Loyal Customers,2,VIP
+13560,48,6,956.59,4,5,5,455,Champions,2,VIP
+13561,5,3,1147.43,5,3,5,535,Loyal Customers,3,Developing
+13562,114,2,133.51,3,3,2,332,Loyal Customers,1,High Value
+13563,4,1,21.47,5,1,1,511,Recent Customers,3,Developing
+13564,14,3,172.96,5,3,3,533,Loyal Customers,3,Developing
+13565,383,1,8.64,1,1,1,111,Lost,0,Low Value
+13566,50,6,1278.03,4,5,5,455,Champions,2,VIP
+13567,10,3,116.73,5,3,2,532,Loyal Customers,3,Developing
+13568,406,2,165.1,1,3,3,133,At Risk,1,High Value
+13569,232,1,2.06,2,1,1,211,Hibernating,0,Low Value
+13570,393,1,5.1,1,1,1,111,Lost,0,Low Value
+13571,26,10,3810.52,4,5,5,455,Champions,2,VIP
+13572,7,7,3747.61,5,5,5,555,Champions,2,VIP
+13573,388,4,489.57,1,4,4,144,Can't Lose Them,1,High Value
+13574,196,3,107.77000000000001,2,3,2,232,At Risk,1,High Value
+13575,364,5,530.67,1,4,4,144,Can't Lose Them,1,High Value
+13576,2,6,2143.85,5,5,5,555,Champions,2,VIP
+13577,217,1,175.72000000000003,2,1,3,213,Hibernating,1,High Value
+13578,49,1,25.32,4,1,1,411,Recent Customers,0,Low Value
+13579,52,4,662.75,4,4,4,444,Champions,2,VIP
+13580,74,8,1350.02,4,5,5,455,Champions,2,VIP
+13581,198,1,40.56,2,1,1,211,Hibernating,0,Low Value
+13582,229,8,2877.75,2,5,5,255,Can't Lose Them,2,VIP
+13583,427,5,432.85,1,4,4,144,Can't Lose Them,1,High Value
+13584,46,2,115.09,4,3,2,432,Loyal Customers,3,Developing
+13585,372,2,202.17999999999998,1,3,3,133,At Risk,1,High Value
+13586,119,3,659.15,3,3,4,334,Loyal Customers,1,High Value
+13587,514,2,94.69,1,3,2,132,At Risk,1,High Value
+13588,29,6,626.6,4,5,4,454,Champions,2,VIP
+13589,11,15,5860.3,5,5,5,555,Champions,2,VIP
+13590,12,1,61.5,5,1,2,512,Recent Customers,3,Developing
+13591,139,7,611.1899999999999,3,5,4,354,Loyal Customers,2,VIP
+13592,45,6,831.79,4,5,4,454,Champions,2,VIP
+13593,8,8,1631.93,5,5,5,555,Champions,2,VIP
+13594,125,5,589.75,3,4,4,344,Loyal Customers,1,High Value
+13595,101,7,3998.02,3,5,5,355,Loyal Customers,2,VIP
+13596,4,14,5131.41,5,5,5,555,Champions,2,VIP
+13597,263,1,80.5,2,1,2,212,Hibernating,0,Low Value
+13598,68,6,765.41,4,5,4,454,Champions,2,VIP
+13599,433,3,184.33,1,3,3,133,At Risk,1,High Value
+13600,402,1,109.73,1,1,2,112,Lost,0,Low Value
+13601,7,4,402.36,5,4,4,544,Champions,3,Developing
+13602,434,4,485.33,1,4,4,144,Can't Lose Them,1,High Value
+13603,278,1,128.4,2,1,2,212,Hibernating,0,Low Value
+13604,431,1,2.55,1,1,1,111,Lost,0,Low Value
+13605,68,7,787.52,4,5,4,454,Champions,2,VIP
+13606,7,3,726.78,5,3,4,534,Loyal Customers,3,Developing
+13607,50,8,1291.62,4,5,5,455,Champions,2,VIP
+13608,20,2,199.84,5,3,3,533,Loyal Customers,3,Developing
+13609,578,2,47.59,1,3,2,132,At Risk,0,Low Value
+13610,7,2,198.11,5,3,3,533,Loyal Customers,3,Developing
+13611,340,3,445.82,2,3,4,234,At Risk,1,High Value
+13612,155,1,25.66,3,1,1,311,Promising,0,Low Value
+13613,166,1,187.67000000000002,3,1,3,313,Promising,1,High Value
+13614,164,8,2073.51,3,5,5,355,Loyal Customers,2,VIP
+13615,194,2,210.82999999999998,2,3,3,233,At Risk,1,High Value
+13616,55,1,22.220000000000002,4,1,1,411,Recent Customers,0,Low Value
+13617,0,10,4702.13,5,5,5,555,Champions,2,VIP
+13618,87,1,18.48,3,1,1,311,Promising,0,Low Value
+13619,418,2,28.430000000000003,1,3,1,131,At Risk,0,Low Value
+13620,43,2,27.779999999999998,4,3,1,431,Loyal Customers,3,Developing
+13621,207,1,261.06,2,1,3,213,Hibernating,1,High Value
+13622,80,4,699.09,3,4,4,344,Loyal Customers,1,High Value
+13623,45,13,4431.17,4,5,5,455,Champions,2,VIP
+13624,22,6,1870.66,5,5,5,555,Champions,2,VIP
+13625,69,1,157.14999999999998,4,1,3,413,Recent Customers,3,Developing
+13626,505,1,256.57,1,1,3,113,Lost,1,High Value
+13627,90,6,649.64,3,5,4,354,Loyal Customers,2,VIP
+13628,29,9,2198.99,4,5,5,455,Champions,2,VIP
+13629,59,4,1521.5299999999997,4,4,5,445,Champions,2,VIP
+13630,119,10,2895.22,3,5,5,355,Loyal Customers,2,VIP
+13631,45,4,354.69,4,4,4,444,Champions,3,Developing
+13632,340,1,34.47,2,1,1,211,Hibernating,0,Low Value
+13633,41,1,63.660000000000004,4,1,2,412,Recent Customers,3,Developing
+13634,105,2,70.72,3,3,2,332,Loyal Customers,1,High Value
+13635,407,1,30.98,1,1,1,111,Lost,0,Low Value
+13636,99,3,1658.53,3,3,5,335,Loyal Customers,1,High Value
+13637,116,6,1530.21,3,5,5,355,Loyal Customers,2,VIP
+13638,505,2,176.02,1,3,3,133,At Risk,1,High Value
+13639,534,1,80.51,1,1,2,112,Lost,0,Low Value
+13640,514,1,56.89,1,1,2,112,Lost,0,Low Value
+13641,521,1,10.86,1,1,1,111,Lost,0,Low Value
+13642,78,1,725.14,3,1,4,314,Promising,1,High Value
+13643,362,1,2.55,1,1,1,111,Lost,0,Low Value
+13644,13,1,37.91,5,1,1,511,Recent Customers,3,Developing
+13645,10,6,1664.74,5,5,5,555,Champions,2,VIP
+13646,56,5,1214.73,4,4,5,445,Champions,2,VIP
+13647,1,8,543.13,5,5,4,554,Champions,2,VIP
+13648,89,7,934.98,3,5,5,355,Loyal Customers,2,VIP
+13649,98,1,60.03,3,1,2,312,Promising,0,Low Value
+13650,264,3,308.39,2,3,3,233,At Risk,1,High Value
+13651,172,4,805.1800000000001,3,4,4,344,Loyal Customers,1,High Value
+13652,69,2,81.82,4,3,2,432,Loyal Customers,3,Developing
+13653,32,5,369.16999999999996,4,4,4,444,Champions,2,VIP
+13654,341,1,4.72,2,1,1,211,Hibernating,0,Low Value
+13655,371,1,66.99,1,1,2,112,Lost,0,Low Value
+13656,5,11,3415.23,5,5,5,555,Champions,2,VIP
+13657,111,5,717.82,3,4,4,344,Loyal Customers,1,High Value
+13658,1,10,1222.77,5,5,5,555,Champions,2,VIP
+13659,32,4,549.72,4,4,4,444,Champions,2,VIP
+13660,374,3,24.200000000000003,1,3,1,131,At Risk,0,Low Value
+13661,207,2,475.54,2,3,4,234,At Risk,1,High Value
+13662,58,1,1.82,4,1,1,411,Recent Customers,0,Low Value
+13663,51,6,886.12,4,5,5,455,Champions,2,VIP
+13664,367,4,706.26,1,4,4,144,Can't Lose Them,1,High Value
+13665,4,1,4.89,5,1,1,511,Recent Customers,3,Developing
+13666,24,11,1271.48,4,5,5,455,Champions,2,VIP
+13667,355,1,16.83,1,1,1,111,Lost,0,Low Value
+13668,90,3,189.82,3,3,3,333,Loyal Customers,1,High Value
+13669,89,1,18.73,3,1,1,311,Promising,0,Low Value
+13670,147,8,1814.36,3,5,5,355,Loyal Customers,2,VIP
+13671,7,7,128.35,5,5,2,552,Champions,2,VIP
+13672,43,16,4208.73,4,5,5,455,Champions,2,VIP
+13673,32,4,293.57,4,4,3,443,Champions,3,Developing
+13674,167,15,2384.19,3,5,5,355,Loyal Customers,2,VIP
+13675,704,1,33.89,1,1,1,111,Lost,0,Low Value
+13676,1,11,1930.51,5,5,5,555,Champions,2,VIP
+13677,18,4,261.76,5,4,3,543,Champions,3,Developing
+13678,38,6,658.39,4,5,4,454,Champions,2,VIP
+13679,385,2,230.67000000000002,1,3,3,133,At Risk,1,High Value
+13680,202,1,10.92,2,1,1,211,Hibernating,0,Low Value
+13681,613,1,55.16,1,1,2,112,Lost,0,Low Value
+13682,14,3,102.85,5,3,2,532,Loyal Customers,3,Developing
+13683,82,6,651.85,3,5,4,354,Loyal Customers,2,VIP
+13684,225,1,251.86,2,1,3,213,Hibernating,1,High Value
+13685,236,3,423.87,2,3,4,234,At Risk,1,High Value
+13686,474,3,307.29,1,3,3,133,At Risk,1,High Value
+13687,502,3,177.82,1,3,3,133,At Risk,1,High Value
+13688,25,1,30.599999999999998,4,1,1,411,Recent Customers,3,Developing
+13689,536,1,7.08,1,1,1,111,Lost,0,Low Value
+13690,330,1,133.76,2,1,2,212,Hibernating,0,Low Value
+13691,5,5,1050.76,5,4,5,545,Champions,2,VIP
+13692,45,1,100.98,4,1,2,412,Recent Customers,3,Developing
+13693,59,8,3189.84,4,5,5,455,Champions,2,VIP
+13694,380,3,943.84,1,3,5,135,At Risk,1,High Value
+13695,293,2,268.64,2,3,3,233,At Risk,1,High Value
+13696,53,4,599.8199999999999,4,4,4,444,Champions,2,VIP
+13697,1,3,406.01,5,3,4,534,Loyal Customers,3,Developing
+13698,13,6,2706.16,5,5,5,555,Champions,2,VIP
+13699,25,3,1889.3999999999999,4,3,5,435,Loyal Customers,2,VIP
+13700,266,1,114.38,2,1,2,212,Hibernating,0,Low Value
+13701,11,5,1611.97,5,4,5,545,Champions,2,VIP
+13702,375,1,26.08,1,1,1,111,Lost,0,Low Value
+13703,4,7,866.35,5,5,4,554,Champions,2,VIP
+13704,8,7,2337.32,5,5,5,555,Champions,2,VIP
+13705,3,8,1342.85,5,5,5,555,Champions,2,VIP
+13706,428,2,79.67,1,3,2,132,At Risk,1,High Value
+13707,434,2,113.91,1,3,2,132,At Risk,1,High Value
+13708,27,5,536.79,4,4,4,444,Champions,2,VIP
+13709,256,2,52.84,2,3,2,232,At Risk,0,Low Value
+13710,410,1,13.25,1,1,1,111,Lost,0,Low Value
+13711,0,1,55.519999999999996,5,1,2,512,Recent Customers,3,Developing
+13712,190,1,182.15,2,1,3,213,Hibernating,1,High Value
+13713,418,1,408.43,1,1,4,114,Lost,1,High Value
+13714,444,5,588.76,1,4,4,144,Can't Lose Them,1,High Value
+13715,189,3,220.45,2,3,3,233,At Risk,1,High Value
+13716,167,1,30.82,3,1,1,311,Promising,0,Low Value
+13717,1,3,291.87,5,3,3,533,Loyal Customers,3,Developing
+13718,85,6,379.93,3,5,4,354,Loyal Customers,2,VIP
+13719,104,2,7.43,3,3,1,331,Loyal Customers,0,Low Value
+13720,65,12,3707.11,4,5,5,455,Champions,2,VIP
+13721,112,6,1375.63,3,5,5,355,Loyal Customers,2,VIP
+13722,10,13,4103.01,5,5,5,555,Champions,2,VIP
+13723,104,8,1182.67,3,5,5,355,Loyal Customers,2,VIP
+13724,137,1,11.899999999999999,3,1,1,311,Promising,0,Low Value
+13725,140,1,419.83,3,1,4,314,Promising,1,High Value
+13726,127,1,180.16,3,1,3,313,Promising,1,High Value
+13727,7,8,4199.55,5,5,5,555,Champions,2,VIP
+13728,13,4,792.4100000000001,5,4,4,544,Champions,2,VIP
+13729,322,1,4.04,2,1,1,211,Hibernating,0,Low Value
+13730,468,2,231.46,1,3,3,133,At Risk,1,High Value
+13731,278,3,124.39,2,3,2,232,At Risk,1,High Value
+13732,211,1,169.97,2,1,3,213,Hibernating,1,High Value
+13733,198,1,128.2,2,1,2,212,Hibernating,0,Low Value
+13734,584,1,6.89,1,1,1,111,Lost,0,Low Value
+13735,487,2,90.59,1,3,2,132,At Risk,1,High Value
+13736,288,2,76.31,2,3,2,232,At Risk,1,High Value
+13737,7,1,1.39,5,1,1,511,Recent Customers,3,Developing
+13738,22,8,4303.2,5,5,5,555,Champions,2,VIP
+13739,491,2,7.209999999999999,1,3,1,131,At Risk,0,Low Value
+13740,78,3,250.73,3,3,3,333,Loyal Customers,1,High Value
+13741,2,7,790.08,5,5,4,554,Champions,2,VIP
+13742,624,1,17.16,1,1,1,111,Lost,0,Low Value
+13743,533,4,567.41,1,4,4,144,Can't Lose Them,1,High Value
+13744,16,13,3351.61,5,5,5,555,Champions,2,VIP
+13745,27,9,4290.9,4,5,5,455,Champions,2,VIP
+13746,34,12,4363.26,4,5,5,455,Champions,2,VIP
+13747,27,3,210.31,4,3,3,433,Loyal Customers,3,Developing
+13748,101,2,1027.24,3,3,5,335,Loyal Customers,1,High Value
+13749,166,1,4.53,3,1,1,311,Promising,0,Low Value
+13750,173,1,130.56,3,1,2,312,Promising,0,Low Value
+13751,406,1,59.3,1,1,2,112,Lost,0,Low Value
+13752,111,1,6.52,3,1,1,311,Promising,0,Low Value
+13753,11,7,768.46,5,5,4,554,Champions,2,VIP
+13754,5,11,3199.13,5,5,5,555,Champions,2,VIP
+13755,382,2,277.03999999999996,1,3,3,133,At Risk,1,High Value
+13756,31,3,573.4200000000001,4,3,4,434,Loyal Customers,3,Developing
+13757,18,9,1593.44,5,5,5,555,Champions,2,VIP
+13758,37,6,918.4,4,5,5,455,Champions,2,VIP
+13759,25,16,7956.81,4,5,5,455,Champions,2,VIP
+13760,188,3,203.18,2,3,3,233,At Risk,1,High Value
+13761,356,2,371.89,1,3,4,134,At Risk,1,High Value
+13762,217,4,238.35999999999999,2,4,3,243,Can't Lose Them,1,High Value
+13763,164,2,73.78,3,3,2,332,Loyal Customers,1,High Value
+13764,181,3,359.26,3,3,4,334,Loyal Customers,1,High Value
+13765,121,3,499.72,3,3,4,334,Loyal Customers,1,High Value
+13766,244,1,191.53,2,1,3,213,Hibernating,1,High Value
+13767,181,1,43.809999999999995,3,1,1,311,Promising,0,Low Value
+13768,10,10,2169.69,5,5,5,555,Champions,2,VIP
+13769,447,1,80.94,1,1,2,112,Lost,0,Low Value
+13770,153,2,176.55,3,3,3,333,Loyal Customers,1,High Value
+13771,60,1,874.5799999999999,4,1,5,415,Recent Customers,1,High Value
+13772,18,5,972.62,5,4,5,545,Champions,2,VIP
+13773,212,1,97.72,2,1,2,212,Hibernating,0,Low Value
+13774,1,4,176.96,5,4,3,543,Champions,3,Developing
+13775,24,3,333.21999999999997,4,3,3,433,Loyal Customers,3,Developing
+13776,185,1,22.95,3,1,1,311,Promising,0,Low Value
+13777,10,3,541.84,5,3,4,534,Loyal Customers,3,Developing
+13778,8,5,639.63,5,4,4,544,Champions,2,VIP
+13779,17,3,104.03999999999999,5,3,2,532,Loyal Customers,3,Developing
+13780,32,2,160.75,4,3,3,433,Loyal Customers,3,Developing
+13781,40,3,511.59000000000003,4,3,4,434,Loyal Customers,3,Developing
+13782,82,1,228.92,3,1,3,313,Promising,1,High Value
+13783,180,2,262.61,3,3,3,333,Loyal Customers,1,High Value
+13784,666,1,207.1,1,1,3,113,Lost,1,High Value
+13785,251,1,5.36,2,1,1,211,Hibernating,0,Low Value
+13786,508,1,73.27000000000001,1,1,2,112,Lost,0,Low Value
+13787,295,2,267.82,2,3,3,233,At Risk,1,High Value
+13788,355,1,12.740000000000002,1,1,1,111,Lost,0,Low Value
+13789,5,12,5127.1,5,5,5,555,Champions,2,VIP
+13790,27,6,1470.18,4,5,5,455,Champions,2,VIP
+13791,78,10,3705.57,3,5,5,355,Loyal Customers,2,VIP
+13792,25,7,1004.75,4,5,5,455,Champions,2,VIP
+13793,354,2,154.25,2,3,3,233,At Risk,1,High Value
+13794,154,1,26.009999999999998,3,1,1,311,Promising,0,Low Value
+13795,217,3,195.61,2,3,3,233,At Risk,1,High Value
+13796,188,2,143.11,2,3,2,232,At Risk,1,High Value
+13797,110,2,18.46,3,3,1,331,Loyal Customers,0,Low Value
+13798,206,1,53.83,2,1,2,212,Hibernating,0,Low Value
+13799,4,6,1113.29,5,5,5,555,Champions,2,VIP
+13800,26,10,2018.14,4,5,5,455,Champions,2,VIP
+13801,196,1,263.84,2,1,3,213,Hibernating,1,High Value
+13802,276,1,1.46,2,1,1,211,Hibernating,0,Low Value
+13803,1,5,553.42,5,4,4,544,Champions,2,VIP
+13804,69,6,2362.32,4,5,5,455,Champions,2,VIP
+13805,102,1,8.83,3,1,1,311,Promising,0,Low Value
+13806,61,2,166.71,4,3,3,433,Loyal Customers,3,Developing
+13807,203,3,455.21,2,3,4,234,At Risk,1,High Value
+13808,372,3,112.80000000000001,1,3,2,132,At Risk,1,High Value
+13809,522,2,18.28,1,3,1,131,At Risk,0,Low Value
+13810,54,11,5221.12,4,5,5,455,Champions,2,VIP
+13811,562,1,114.5,1,1,2,112,Lost,0,Low Value
+13812,24,1,211.44000000000003,4,1,3,413,Recent Customers,3,Developing
+13813,14,2,83.42,5,3,2,532,Loyal Customers,3,Developing
+13814,108,2,79.23,3,3,2,332,Loyal Customers,1,High Value
+13815,7,22,9657.71,5,5,5,555,Champions,2,VIP
+13816,252,1,13.08,2,1,1,211,Hibernating,0,Low Value
+13817,130,2,326.44,3,3,3,333,Loyal Customers,1,High Value
+13818,160,2,74.65,3,3,2,332,Loyal Customers,1,High Value
+13819,14,12,1595.65,5,5,5,555,Champions,2,VIP
+13820,400,1,4.92,1,1,1,111,Lost,0,Low Value
+13821,182,1,50.050000000000004,3,1,2,312,Promising,0,Low Value
+13822,110,1,4.86,3,1,1,311,Promising,0,Low Value
+13823,152,5,904.33,3,4,5,345,Loyal Customers,1,High Value
+13824,342,1,15.08,2,1,1,211,Hibernating,0,Low Value
+13825,384,1,18.81,1,1,1,111,Lost,0,Low Value
+13826,552,1,70.33,1,1,2,112,Lost,0,Low Value
+13827,8,3,386.99,5,3,4,534,Loyal Customers,3,Developing
+13828,7,1,99.75999999999999,5,1,2,512,Recent Customers,3,Developing
+13829,98,3,43.13,3,3,1,331,Loyal Customers,1,High Value
+13830,33,1,23.34,4,1,1,411,Recent Customers,0,Low Value
+13831,608,2,50.38,1,3,2,132,At Risk,0,Low Value
+13832,8,6,3610.61,5,5,5,555,Champions,2,VIP
+13833,315,3,115.41999999999999,2,3,2,232,At Risk,1,High Value
+13834,251,1,30.119999999999997,2,1,1,211,Hibernating,0,Low Value
+13835,26,9,2109.6,4,5,5,455,Champions,2,VIP
+13836,62,2,438.63,4,3,4,434,Loyal Customers,1,High Value
+13837,452,1,31.58,1,1,1,111,Lost,0,Low Value
+13838,0,1,38.2,5,1,1,511,Recent Customers,3,Developing
+13839,17,7,3248.05,5,5,5,555,Champions,2,VIP
+13840,496,1,23.36,1,1,1,111,Lost,0,Low Value
+13841,5,1,20.4,5,1,1,511,Recent Customers,3,Developing
+13842,552,1,77.53,1,1,2,112,Lost,0,Low Value
+13843,507,1,66.8,1,1,2,112,Lost,0,Low Value
+13844,528,1,27.48,1,1,1,111,Lost,0,Low Value
+13845,193,3,91.04,2,3,2,232,At Risk,1,High Value
+13846,1,5,575.28,5,4,4,544,Champions,2,VIP
+13847,546,1,8.100000000000001,1,1,1,111,Lost,0,Low Value
+13848,27,8,2171.68,4,5,5,455,Champions,2,VIP
+13849,341,1,33.0,2,1,1,211,Hibernating,0,Low Value
+13850,21,7,658.25,5,5,4,554,Champions,2,VIP
+13851,131,3,203.73,3,3,3,333,Loyal Customers,1,High Value
+13852,7,6,2982.37,5,5,5,555,Champions,2,VIP
+13853,61,6,1281.98,4,5,5,455,Champions,2,VIP
+13854,323,2,555.3000000000001,2,3,4,234,At Risk,1,High Value
+13855,45,1,41.7,4,1,1,411,Recent Customers,0,Low Value
+13856,124,3,83.95,3,3,2,332,Loyal Customers,1,High Value
+13857,13,9,2563.28,5,5,5,555,Champions,2,VIP
+13858,596,1,105.98,1,1,2,112,Lost,0,Low Value
+13859,291,1,432.64,2,1,4,214,Hibernating,1,High Value
+13860,189,4,362.57,2,4,4,244,Can't Lose Them,1,High Value
+13861,92,1,73.94,3,1,2,312,Promising,0,Low Value
+13862,119,2,246.24,3,3,3,333,Loyal Customers,1,High Value
+13863,19,1,242.2,5,1,3,513,Recent Customers,3,Developing
+13864,218,3,135.45999999999998,2,3,2,232,At Risk,1,High Value
+13865,25,9,4450.41,4,5,5,455,Champions,2,VIP
+13866,453,1,34.97,1,1,1,111,Lost,0,Low Value
+13867,169,2,45.81,3,3,2,332,Loyal Customers,0,Low Value
+13868,18,2,126.0,5,3,2,532,Loyal Customers,3,Developing
+13869,29,3,358.3,4,3,4,434,Loyal Customers,3,Developing
+13870,273,1,0.95,2,1,1,211,Hibernating,0,Low Value
+13871,630,1,20.02,1,1,1,111,Lost,0,Low Value
+13872,1,2,94.03999999999999,5,3,2,532,Loyal Customers,3,Developing
+13873,69,9,4084.7799999999997,4,5,5,455,Champions,2,VIP
+13874,234,1,58.98,2,1,2,212,Hibernating,0,Low Value
+13875,7,8,1023.15,5,5,5,555,Champions,2,VIP
+13876,32,7,455.03,4,5,4,454,Champions,2,VIP
+13877,1,5,2638.72,5,4,5,545,Champions,2,VIP
+13878,8,3,521.1,5,3,4,534,Loyal Customers,3,Developing
+13879,90,2,191.95,3,3,3,333,Loyal Customers,1,High Value
+13880,3,8,730.88,5,5,4,554,Champions,2,VIP
+13881,37,3,1321.83,4,3,5,435,Loyal Customers,2,VIP
+13882,383,2,106.61,1,3,2,132,At Risk,1,High Value
+13883,432,1,46.22,1,1,2,112,Lost,0,Low Value
+13884,80,5,963.79,3,4,5,345,Loyal Customers,2,VIP
+13885,124,4,123.49,3,4,2,342,Loyal Customers,1,High Value
+13886,392,4,274.92,1,4,3,143,Can't Lose Them,1,High Value
+13887,109,3,906.06,3,3,5,335,Loyal Customers,1,High Value
+13888,209,2,216.73,2,3,3,233,At Risk,1,High Value
+13889,257,1,18.03,2,1,1,211,Hibernating,0,Low Value
+13890,211,1,53.839999999999996,2,1,2,212,Hibernating,0,Low Value
+13891,87,3,644.02,3,3,4,334,Loyal Customers,1,High Value
+13892,1,12,4587.54,5,5,5,555,Champions,2,VIP
+13893,484,2,45.019999999999996,1,3,1,131,At Risk,0,Low Value
+13894,88,1,15.72,3,1,1,311,Promising,0,Low Value
+13895,382,2,26.509999999999998,1,3,1,131,At Risk,0,Low Value
+13896,381,2,89.88,1,3,2,132,At Risk,1,High Value
+13897,6,6,1894.51,5,5,5,555,Champions,2,VIP
+13898,556,3,52.239999999999995,1,3,2,132,At Risk,1,High Value
+13899,263,2,56.4,2,3,2,232,At Risk,0,Low Value
+13900,442,5,194.77,1,4,3,143,Can't Lose Them,1,High Value
+13901,14,9,4251.15,5,5,5,555,Champions,2,VIP
+13902,4,5,943.16,5,4,5,545,Champions,2,VIP
+13903,279,2,95.08,2,3,2,232,At Risk,1,High Value
+13904,449,3,313.2,1,3,3,133,At Risk,1,High Value
+13905,276,1,63.36,2,1,2,212,Hibernating,0,Low Value
+13906,45,6,698.25,4,5,4,454,Champions,2,VIP
+13907,12,9,1168.1,5,5,5,555,Champions,2,VIP
+13908,603,1,55.269999999999996,1,1,2,112,Lost,0,Low Value
+13909,70,3,32.07,4,3,1,431,Loyal Customers,3,Developing
+13910,147,2,150.70000000000002,3,3,3,333,Loyal Customers,1,High Value
+13911,202,3,72.49000000000001,2,3,2,232,At Risk,1,High Value
+13912,348,2,269.42,2,3,3,233,At Risk,1,High Value
+13913,8,4,108.53,5,4,2,542,Champions,3,Developing
+13914,358,1,0.67,1,1,1,111,Lost,0,Low Value
+13915,514,1,34.92,1,1,1,111,Lost,0,Low Value
+13916,590,1,8.26,1,1,1,111,Lost,0,Low Value
+13917,679,1,246.44,1,1,3,113,Lost,1,High Value
+13918,78,2,114.28999999999999,3,3,2,332,Loyal Customers,1,High Value
+13919,194,5,94.84,2,4,2,242,Can't Lose Them,1,High Value
+13920,31,1,122.38000000000001,4,1,2,412,Recent Customers,3,Developing
+13921,444,1,7.08,1,1,1,111,Lost,0,Low Value
+13922,181,1,16.45,3,1,1,311,Promising,0,Low Value
+13923,371,2,124.54,1,3,2,132,At Risk,1,High Value
+13924,137,3,117.38,3,3,2,332,Loyal Customers,1,High Value
+13925,71,4,738.18,4,4,4,444,Champions,1,High Value
+13926,188,5,666.1,2,4,4,244,Can't Lose Them,1,High Value
+13927,367,3,221.92999999999998,1,3,3,133,At Risk,1,High Value
+13928,30,1,59.379999999999995,4,1,2,412,Recent Customers,3,Developing
+13929,135,1,60.8,3,1,2,312,Promising,0,Low Value
+13930,42,5,1764.3700000000001,4,4,5,445,Champions,2,VIP
+13931,190,2,315.01,2,3,3,233,At Risk,1,High Value
+13932,328,1,120.29,2,1,2,212,Hibernating,0,Low Value
+13933,98,5,448.40999999999997,3,4,4,344,Loyal Customers,1,High Value
+13934,407,1,34.949999999999996,1,1,1,111,Lost,0,Low Value
+13935,121,3,297.68,3,3,3,333,Loyal Customers,1,High Value
+13936,300,1,229.71,2,1,3,213,Hibernating,1,High Value
+13937,288,1,18.55,2,1,1,211,Hibernating,0,Low Value
+13938,592,1,147.0,1,1,3,113,Lost,0,Low Value
+13939,57,2,94.14,4,3,2,432,Loyal Customers,3,Developing
+13940,27,3,518.5,4,3,4,434,Loyal Customers,3,Developing
+13941,112,13,3668.89,3,5,5,355,Loyal Customers,2,VIP
+13942,304,1,15.09,2,1,1,211,Hibernating,0,Low Value
+13943,219,2,449.9,2,3,4,234,At Risk,1,High Value
+13944,9,8,456.26,5,5,4,554,Champions,2,VIP
+13945,456,1,4.69,1,1,1,111,Lost,0,Low Value
+13946,167,6,862.87,3,5,4,354,Loyal Customers,1,High Value
+13947,360,1,83.21000000000001,1,1,2,112,Lost,0,Low Value
+13948,28,3,49.81,4,3,2,432,Loyal Customers,3,Developing
+13949,431,2,92.00999999999999,1,3,2,132,At Risk,1,High Value
+13950,218,1,24.04,2,1,1,211,Hibernating,0,Low Value
+13951,157,4,302.69,3,4,3,343,Loyal Customers,1,High Value
+13952,210,1,182.67000000000002,2,1,3,213,Hibernating,1,High Value
+13953,531,1,236.26999999999998,1,1,3,113,Lost,1,High Value
+13954,217,3,807.0600000000001,2,3,4,234,At Risk,1,High Value
+13955,299,1,85.66,2,1,2,212,Hibernating,0,Low Value
+13956,26,5,541.57,4,4,4,444,Champions,2,VIP
+13957,4,3,40.46,5,3,1,531,Loyal Customers,3,Developing
+13958,432,3,501.74,1,3,4,134,At Risk,1,High Value
+13959,3,1,48.470000000000006,5,1,2,512,Recent Customers,3,Developing
+13960,542,1,9.72,1,1,1,111,Lost,0,Low Value
+13961,117,3,286.74,3,3,3,333,Loyal Customers,1,High Value
+13962,98,3,253.15,3,3,3,333,Loyal Customers,1,High Value
+13963,52,1,99.61,4,1,2,412,Recent Customers,3,Developing
+13964,274,4,45.41,2,4,1,241,Can't Lose Them,1,High Value
+13965,40,6,534.54,4,5,4,454,Champions,2,VIP
+13966,1,2,430.02,5,3,4,534,Loyal Customers,3,Developing
+13967,87,1,364.8,3,1,4,314,Promising,1,High Value
+13968,192,1,7.08,2,1,1,211,Hibernating,0,Low Value
+13969,0,10,1722.53,5,5,5,555,Champions,2,VIP
+13970,8,11,6373.84,5,5,5,555,Champions,2,VIP
+13971,334,1,33.78,2,1,1,211,Hibernating,0,Low Value
+13972,124,10,2120.59,3,5,5,355,Loyal Customers,2,VIP
+13973,385,2,170.94,1,3,3,133,At Risk,1,High Value
+13974,26,2,231.81,4,3,3,433,Loyal Customers,3,Developing
+13975,8,9,1848.59,5,5,5,555,Champions,2,VIP
+13976,39,1,168.37,4,1,3,413,Recent Customers,3,Developing
+13977,27,7,910.46,4,5,5,455,Champions,2,VIP
+13978,57,3,804.11,4,3,4,434,Loyal Customers,1,High Value
+13979,621,1,30.78,1,1,1,111,Lost,0,Low Value
+13980,164,1,73.79,3,1,2,312,Promising,0,Low Value
+13981,663,1,3.41,1,1,1,111,Lost,0,Low Value
+13982,9,4,505.5,5,4,4,544,Champions,3,Developing
+13983,98,2,470.23,3,3,4,334,Loyal Customers,1,High Value
+13984,4,1,346.3,5,1,4,514,Recent Customers,3,Developing
+13985,77,2,59.879999999999995,3,3,2,332,Loyal Customers,0,Low Value
+13986,652,1,56.61,1,1,2,112,Lost,0,Low Value
+13987,61,9,1013.89,4,5,5,455,Champions,2,VIP
+13988,560,1,107.7,1,1,2,112,Lost,0,Low Value
+13989,229,1,95.75999999999999,2,1,2,212,Hibernating,0,Low Value
+13990,0,2,436.58,5,3,4,534,Loyal Customers,3,Developing
+13991,118,3,857.1,3,3,4,334,Loyal Customers,1,High Value
+13992,164,2,246.23,3,3,3,333,Loyal Customers,1,High Value
+13993,3,2,292.0,5,3,3,533,Loyal Customers,3,Developing
+13994,423,4,284.83,1,4,3,143,Can't Lose Them,1,High Value
+13995,20,1,8.809999999999999,5,1,1,511,Recent Customers,3,Developing
+13996,491,1,101.24,1,1,2,112,Lost,0,Low Value
+13997,31,1,14.51,4,1,1,411,Recent Customers,0,Low Value
+13998,11,1,56.42999999999999,5,1,2,512,Recent Customers,3,Developing
+13999,60,1,16.11,4,1,1,411,Recent Customers,0,Low Value
+14000,306,4,575.88,2,4,4,244,Can't Lose Them,1,High Value
+14001,619,1,93.60000000000001,1,1,2,112,Lost,0,Low Value
+14002,11,6,1107.13,5,5,5,555,Champions,2,VIP
+14003,414,1,0.95,1,1,1,111,Lost,0,Low Value
+14004,258,2,77.61999999999999,2,3,2,232,At Risk,1,High Value
+14005,218,2,222.28,2,3,3,233,At Risk,1,High Value
+14006,25,3,343.82,4,3,4,434,Loyal Customers,3,Developing
+14007,138,1,50.8,3,1,2,312,Promising,0,Low Value
+14008,69,2,63.64,4,3,2,432,Loyal Customers,3,Developing
+14009,198,2,438.54,2,3,4,234,At Risk,1,High Value
+14010,147,3,407.3,3,3,4,334,Loyal Customers,1,High Value
+14011,104,7,967.29,3,5,5,355,Loyal Customers,2,VIP
+14012,514,1,3.35,1,1,1,111,Lost,0,Low Value
+14013,411,1,352.64,1,1,4,114,Lost,1,High Value
+14014,525,1,12.32,1,1,1,111,Lost,0,Low Value
+14015,273,2,5.3,2,3,1,231,At Risk,0,Low Value
+14016,66,7,1126.28,4,5,5,455,Champions,2,VIP
+14017,561,2,360.69,1,3,4,134,At Risk,1,High Value
+14018,44,4,782.95,4,4,4,444,Champions,2,VIP
+14019,548,1,50.18000000000001,1,1,2,112,Lost,0,Low Value
+14020,388,3,178.14,1,3,3,133,At Risk,1,High Value
+14021,59,1,46.589999999999996,4,1,2,412,Recent Customers,0,Low Value
+14022,196,5,933.91,2,4,5,245,Can't Lose Them,1,High Value
+14023,375,1,81.78999999999999,1,1,2,112,Lost,0,Low Value
+14024,441,1,276.36,1,1,3,113,Lost,1,High Value
+14025,153,1,51.769999999999996,3,1,2,312,Promising,0,Low Value
+14026,76,1,745.97,3,1,4,314,Promising,1,High Value
+14027,383,5,365.57,1,4,4,144,Can't Lose Them,1,High Value
+14028,19,3,561.85,5,3,4,534,Loyal Customers,3,Developing
+14029,117,4,654.87,3,4,4,344,Loyal Customers,1,High Value
+14030,180,4,125.02000000000001,3,4,2,342,Loyal Customers,1,High Value
+14031,357,6,490.67,1,5,4,154,Can't Lose Them,1,High Value
+14032,14,3,221.52,5,3,3,533,Loyal Customers,3,Developing
+14033,121,5,2495.38,3,4,5,345,Loyal Customers,2,VIP
+14034,425,2,128.78,1,3,2,132,At Risk,1,High Value
+14035,565,1,3.0300000000000002,1,1,1,111,Lost,0,Low Value
+14036,550,1,9.44,1,1,1,111,Lost,0,Low Value
+14037,166,1,96.32000000000001,3,1,2,312,Promising,0,Low Value
+14038,364,1,75.66,1,1,2,112,Lost,0,Low Value
+14039,26,2,303.77,4,3,3,433,Loyal Customers,3,Developing
+14040,334,1,431.14,2,1,4,214,Hibernating,1,High Value
+14041,135,1,53.82000000000001,3,1,2,312,Promising,0,Low Value
+14042,26,5,549.45,4,4,4,444,Champions,2,VIP
+14043,377,1,119.63999999999999,1,1,2,112,Lost,0,Low Value
+14044,85,18,6468.9,3,5,5,355,Loyal Customers,2,VIP
+14045,3,5,338.31,5,4,3,543,Champions,2,VIP
+14046,5,4,457.20000000000005,5,4,4,544,Champions,3,Developing
+14047,6,9,1207.03,5,5,5,555,Champions,2,VIP
+14048,83,13,1279.68,3,5,5,355,Loyal Customers,2,VIP
+14049,78,1,236.51999999999998,3,1,3,313,Promising,1,High Value
+14050,212,1,257.79,2,1,3,213,Hibernating,1,High Value
+14051,201,1,65.16000000000001,2,1,2,212,Hibernating,0,Low Value
+14052,234,3,78.16,2,4,2,242,Can't Lose Them,1,High Value
+14053,1,1,12.05,5,1,1,511,Recent Customers,3,Developing
+14054,124,3,25.98,3,4,1,341,Loyal Customers,0,Low Value
+14055,202,1,22.05,2,1,1,211,Hibernating,0,Low Value
+14056,22,2,197.0,5,3,3,533,Loyal Customers,3,Developing
+14057,220,2,140.22,2,3,2,232,At Risk,1,High Value
+14058,514,2,71.47,1,3,2,132,At Risk,0,Low Value
+14059,102,1,39.25,3,1,1,311,Promising,0,Low Value
+14060,196,4,688.67,2,4,4,244,Can't Lose Them,1,High Value
+14061,463,1,38.57,1,1,1,111,Lost,0,Low Value
+14062,34,2,88.6,4,3,2,432,Loyal Customers,3,Developing
+14063,61,2,67.59,4,3,2,432,Loyal Customers,3,Developing
+14064,29,3,114.50999999999999,4,4,2,442,Champions,3,Developing
+14065,584,1,1.24,1,1,1,111,Lost,0,Low Value
+14066,97,1,49.019999999999996,3,1,2,312,Promising,0,Low Value
+14067,382,3,274.57,1,4,3,143,Can't Lose Them,1,High Value
+14068,45,5,929.94,4,4,5,445,Champions,2,VIP
+14069,75,2,197.5,3,3,3,333,Loyal Customers,1,High Value
+14070,347,1,2.68,2,1,1,211,Hibernating,0,Low Value
+14071,267,1,0.8,2,1,1,211,Hibernating,0,Low Value
+14072,28,1,10.2,4,1,1,411,Recent Customers,0,Low Value
+14073,347,4,305.47,2,4,3,243,Can't Lose Them,1,High Value
+14074,27,8,1759.6100000000001,4,5,5,455,Champions,2,VIP
+14075,330,3,1162.46,2,4,5,245,Can't Lose Them,1,High Value
+14076,5,10,2731.55,5,5,5,555,Champions,2,VIP
+14077,364,3,125.26,1,4,2,142,Can't Lose Them,1,High Value
+14078,167,1,42.08,3,1,1,311,Promising,0,Low Value
+14079,190,1,305.06,2,1,3,213,Hibernating,1,High Value
+14080,26,15,4371.09,4,5,5,455,Champions,2,VIP
+14081,337,5,164.69,2,4,3,243,Can't Lose Them,1,High Value
+14082,75,5,553.5,3,4,4,344,Loyal Customers,2,VIP
+14083,270,5,1349.26,2,4,5,245,Can't Lose Them,1,High Value
+14084,610,2,227.21,1,3,3,133,At Risk,1,High Value
+14085,266,1,47.67,2,1,2,212,Hibernating,0,Low Value
+14086,322,1,120.53,2,1,2,212,Hibernating,0,Low Value
+14087,253,3,603.58,2,4,4,244,Can't Lose Them,1,High Value
+14088,280,2,144.16,2,3,3,233,At Risk,1,High Value
+14089,1,4,1214.84,5,4,5,545,Champions,2,VIP
+14090,5,7,558.31,5,5,4,554,Champions,2,VIP
+14091,6,4,643.28,5,4,4,544,Champions,2,VIP
+14092,15,6,165.23000000000002,5,5,3,553,Champions,2,VIP
+14093,70,8,798.28,4,5,4,454,Champions,2,VIP
+14094,5,7,3576.11,5,5,5,555,Champions,2,VIP
+14095,4,1,116.7,5,1,2,512,Recent Customers,3,Developing
+14096,42,1,291.03,4,1,3,413,Recent Customers,3,Developing
+14097,489,4,251.98,1,4,3,143,Can't Lose Them,1,High Value
+14098,50,10,2097.92,4,5,5,455,Champions,2,VIP
+14099,410,2,987.12,1,3,5,135,At Risk,1,High Value
+14100,267,1,31.580000000000002,2,1,1,211,Hibernating,0,Low Value
+14101,264,1,41.82,2,1,1,211,Hibernating,0,Low Value
+14102,355,2,204.27,1,3,3,133,At Risk,1,High Value
+14103,8,9,1057.28,5,5,5,555,Champions,2,VIP
+14104,207,1,6.7,2,1,1,211,Hibernating,0,Low Value
+14105,136,3,186.92,3,4,3,343,Loyal Customers,1,High Value
+14106,242,6,854.58,2,5,4,254,Can't Lose Them,1,High Value
+14107,694,1,167.35,1,1,3,113,Lost,1,High Value
+14108,91,1,68.34,3,1,2,312,Promising,0,Low Value
+14109,50,1,140.2,4,1,2,412,Recent Customers,3,Developing
+14110,374,1,1.18,1,1,1,111,Lost,0,Low Value
+14111,81,3,156.61,3,4,3,343,Loyal Customers,1,High Value
+14112,32,5,481.36,4,4,4,444,Champions,2,VIP
+14113,278,4,836.51,2,4,4,244,Can't Lose Them,1,High Value
+14114,412,1,125.26,1,1,2,112,Lost,0,Low Value
+14115,60,4,1000.07,4,4,5,445,Champions,2,VIP
+14116,431,1,14.16,1,1,1,111,Lost,0,Low Value
+14117,161,1,177.73000000000002,3,1,3,313,Promising,1,High Value
+14118,7,9,3600.9,5,5,5,555,Champions,2,VIP
+14119,172,1,75.96000000000001,3,1,2,312,Promising,0,Low Value
+14120,77,4,392.28,3,4,4,344,Loyal Customers,1,High Value
+14121,24,1,2.55,4,1,1,411,Recent Customers,0,Low Value
+14122,173,1,263.64,3,1,3,313,Promising,1,High Value
+14123,74,3,399.37,4,4,4,444,Champions,1,High Value
+14124,4,16,6066.69,5,5,5,555,Champions,2,VIP
+14125,397,3,95.61999999999999,1,4,2,142,Can't Lose Them,1,High Value
+14126,342,2,86.47000000000001,2,3,2,232,At Risk,1,High Value
+14127,140,1,154.97,3,1,3,313,Promising,1,High Value
+14128,322,1,164.64,2,1,3,213,Hibernating,1,High Value
+14129,4,16,3473.89,5,5,5,555,Champions,2,VIP
+14130,17,4,41.37,5,4,1,541,Champions,3,Developing
+14131,12,14,4271.41,5,5,5,555,Champions,2,VIP
+14132,38,3,201.4,4,4,3,443,Champions,3,Developing
+14133,606,1,378.46,1,1,4,114,Lost,1,High Value
+14134,367,1,7.050000000000001,1,1,1,111,Lost,0,Low Value
+14135,8,10,1069.84,5,5,5,555,Champions,2,VIP
+14136,93,5,325.3,3,4,3,343,Loyal Customers,1,High Value
+14137,20,5,1756.4,5,4,5,545,Champions,2,VIP
+14138,98,1,80.08000000000001,3,1,2,312,Promising,0,Low Value
+14139,662,1,3.33,1,1,1,111,Lost,0,Low Value
+14140,33,3,676.39,4,4,4,444,Champions,3,Developing
+14141,60,1,227.14,4,1,3,413,Recent Customers,3,Developing
+14142,179,1,15.4,3,1,1,311,Promising,0,Low Value
+14143,27,21,8859.9,4,5,5,455,Champions,2,VIP
+14144,33,7,1359.0,4,5,5,455,Champions,2,VIP
+14145,200,5,1209.6499999999999,2,4,5,245,Can't Lose Them,1,High Value
+14146,20,2,16.93,5,3,1,531,Loyal Customers,3,Developing
+14147,381,1,56.49000000000001,1,1,2,112,Lost,0,Low Value
+14148,74,2,61.4,4,3,2,432,Loyal Customers,3,Developing
+14149,227,1,68.51,2,1,2,212,Hibernating,0,Low Value
+14150,621,1,85.26,1,1,2,112,Lost,0,Low Value
+14151,651,2,265.77,1,3,3,133,At Risk,1,High Value
+14152,388,1,425.68,1,1,4,114,Lost,1,High Value
+14153,266,3,157.93,2,4,3,243,Can't Lose Them,1,High Value
+14154,451,3,300.13,1,4,3,143,Can't Lose Them,1,High Value
+14155,11,1,74.28,5,1,2,512,Recent Customers,3,Developing
+14156,668,1,93.2,1,1,2,112,Lost,0,Low Value
+14157,613,1,63.65,1,1,2,112,Lost,0,Low Value
+14158,421,1,256.33,1,1,3,113,Lost,1,High Value
+14159,274,1,76.26,2,1,2,212,Hibernating,0,Low Value
+14160,60,2,32.480000000000004,4,3,1,431,Loyal Customers,0,Low Value
+14161,218,1,34.21,2,1,1,211,Hibernating,0,Low Value
+14162,22,2,79.02,5,3,2,532,Loyal Customers,3,Developing
+14163,421,3,586.03,1,4,4,144,Can't Lose Them,1,High Value
+14164,679,1,263.94,1,1,3,113,Lost,1,High Value
+14165,659,1,50.839999999999996,1,1,2,112,Lost,0,Low Value
+14166,108,5,589.25,3,4,4,344,Loyal Customers,1,High Value
+14167,367,1,92.72,1,1,2,112,Lost,0,Low Value
+14168,20,2,332.03000000000003,5,3,3,533,Loyal Customers,3,Developing
+14169,414,1,5.05,1,1,1,111,Lost,0,Low Value
+14170,383,2,169.63,1,3,3,133,At Risk,1,High Value
+14171,149,1,161.98000000000002,3,1,3,313,Promising,1,High Value
+14172,79,1,205.45000000000002,3,1,3,313,Promising,1,High Value
+14173,186,6,553.86,3,5,4,354,Loyal Customers,1,High Value
+14174,568,2,65.38,1,3,2,132,At Risk,0,Low Value
+14175,262,2,472.57,2,3,4,234,At Risk,1,High Value
+14176,360,1,83.83,1,1,2,112,Lost,0,Low Value
+14177,481,4,994.87,1,4,5,145,Can't Lose Them,1,High Value
+14178,412,1,24.64,1,1,1,111,Lost,0,Low Value
+14179,11,7,718.69,5,5,4,554,Champions,2,VIP
+14180,3,7,2072.37,5,5,5,555,Champions,2,VIP
+14181,323,1,58.8,2,1,2,212,Hibernating,0,Low Value
+14182,326,1,57.0,2,1,2,212,Hibernating,0,Low Value
+14183,5,4,1109.54,5,4,5,545,Champions,2,VIP
+14184,53,3,343.59,4,4,4,444,Champions,1,High Value
+14185,62,1,15.4,4,1,1,411,Recent Customers,0,Low Value
+14186,532,1,82.84,1,1,2,112,Lost,0,Low Value
+14187,209,4,692.2,2,4,4,244,Can't Lose Them,1,High Value
+14188,6,5,251.15,5,4,3,543,Champions,3,Developing
+14189,28,14,3985.54,4,5,5,455,Champions,2,VIP
+14190,5,1,4.699999999999999,5,1,1,511,Recent Customers,3,Developing
+14191,252,2,545.86,2,3,4,234,At Risk,1,High Value
+14192,396,3,237.42,1,4,3,143,Can't Lose Them,1,High Value
+14193,17,1,82.29,5,1,2,512,Recent Customers,3,Developing
+14194,190,3,388.5,2,4,4,244,Can't Lose Them,1,High Value
+14195,4,4,1836.47,5,4,5,545,Champions,2,VIP
+14196,11,1,2.68,5,1,1,511,Recent Customers,3,Developing
+14197,297,1,65.14999999999999,2,1,2,212,Hibernating,0,Low Value
+14198,35,2,861.94,4,3,4,434,Loyal Customers,3,Developing
+14199,384,1,16.38,1,1,1,111,Lost,0,Low Value
+14200,0,7,871.76,5,5,5,555,Champions,2,VIP
+14201,7,11,3850.18,5,5,5,555,Champions,2,VIP
+14202,49,4,709.9399999999999,4,4,4,444,Champions,2,VIP
+14203,15,12,2833.02,5,5,5,555,Champions,2,VIP
+14204,397,2,195.4,1,3,3,133,At Risk,1,High Value
+14205,172,1,23.39,3,1,1,311,Promising,0,Low Value
+14206,20,6,901.87,5,5,5,555,Champions,2,VIP
+14207,14,2,74.23,5,3,2,532,Loyal Customers,3,Developing
+14208,91,2,144.63,3,3,3,333,Loyal Customers,1,High Value
+14209,369,1,41.95,1,1,1,111,Lost,0,Low Value
+14210,582,1,62.05,1,1,2,112,Lost,0,Low Value
+14211,178,1,84.99,3,1,2,312,Promising,0,Low Value
+14212,53,4,289.26,4,4,3,443,Champions,1,High Value
+14213,427,3,362.26,1,4,4,144,Can't Lose Them,1,High Value
+14214,256,1,494.06,2,1,4,214,Hibernating,1,High Value
+14215,427,1,162.67,1,1,3,113,Lost,1,High Value
+14216,25,11,3323.1,4,5,5,455,Champions,2,VIP
+14217,497,4,190.93,1,4,3,143,Can't Lose Them,1,High Value
+14218,525,1,3.52,1,1,1,111,Lost,0,Low Value
+14219,28,5,1884.67,4,4,5,445,Champions,2,VIP
+14220,528,1,25.5,1,1,1,111,Lost,0,Low Value
+14221,324,2,96.51,2,3,2,232,At Risk,1,High Value
+14222,43,10,790.27,4,5,4,454,Champions,2,VIP
+14223,409,1,7.0,1,1,1,111,Lost,0,Low Value
+14224,271,1,77.17,2,1,2,212,Hibernating,0,Low Value
+14225,447,1,21.96,1,1,1,111,Lost,0,Low Value
+14226,21,8,1022.75,5,5,5,555,Champions,2,VIP
+14227,21,2,10.86,5,3,1,531,Loyal Customers,3,Developing
+14228,73,1,2.9,4,1,1,411,Recent Customers,0,Low Value
+14229,9,3,250.98,5,4,3,543,Champions,3,Developing
+14230,138,4,866.87,3,4,4,344,Loyal Customers,1,High Value
+14231,61,12,2817.52,4,5,5,455,Champions,2,VIP
+14232,21,7,1753.79,5,5,5,555,Champions,2,VIP
+14233,112,1,13.200000000000001,3,1,1,311,Promising,0,Low Value
+14234,26,2,133.64,4,3,2,432,Loyal Customers,3,Developing
+14235,433,1,11.36,1,1,1,111,Lost,0,Low Value
+14236,256,1,36.85,2,1,1,211,Hibernating,0,Low Value
+14237,12,4,136.06,5,4,2,542,Champions,3,Developing
+14238,85,3,502.1,3,4,4,344,Loyal Customers,1,High Value
+14239,18,9,2668.56,5,5,5,555,Champions,2,VIP
+14240,160,3,572.24,3,4,4,344,Loyal Customers,1,High Value
+14241,19,8,841.56,5,5,4,554,Champions,2,VIP
+14242,102,3,1002.7,3,4,5,345,Loyal Customers,1,High Value
+14243,174,1,209.82,3,1,3,313,Promising,1,High Value
+14244,75,5,35806.28,3,4,5,345,Loyal Customers,2,VIP
+14245,85,1,69.11,3,1,2,312,Promising,0,Low Value
+14246,95,1,9.27,3,2,1,321,Promising,0,Low Value
+14247,383,1,96.84,1,2,2,122,Lost,0,Low Value
+14248,172,1,131.99,3,2,2,322,Promising,0,Low Value
+14249,94,3,69.22,3,4,2,342,Loyal Customers,1,High Value
+14250,120,7,1296.44,3,5,5,355,Loyal Customers,2,VIP
+14251,25,2,185.04,4,3,3,433,Loyal Customers,3,Developing
+14252,74,9,2937.42,4,5,5,455,Champions,2,VIP
+14253,92,1,84.84,3,2,2,322,Promising,0,Low Value
+14254,364,1,3.67,1,2,1,121,Lost,0,Low Value
+14255,300,1,4.31,2,2,1,221,Hibernating,0,Low Value
+14256,411,1,25.9,1,2,1,121,Lost,0,Low Value
+14257,0,1,45.89,5,2,2,522,Recent Customers,3,Developing
+14258,396,1,51.25,1,2,2,122,Lost,0,Low Value
+14259,227,2,89.49000000000001,2,3,2,232,At Risk,1,High Value
+14260,38,1,4.61,4,2,1,421,Recent Customers,0,Low Value
+14261,385,1,141.84,1,2,2,122,Lost,0,Low Value
+14262,27,18,7256.06,4,5,5,455,Champions,2,VIP
+14263,129,2,86.06,3,3,2,332,Loyal Customers,1,High Value
+14264,167,2,296.95000000000005,3,3,3,333,Loyal Customers,1,High Value
+14265,1,10,3071.22,5,5,5,555,Champions,2,VIP
+14266,22,3,115.78,5,4,2,542,Champions,3,Developing
+14267,561,2,49.79,1,3,2,132,At Risk,0,Low Value
+14268,64,1,514.61,4,2,4,424,Recent Customers,1,High Value
+14269,487,1,51.8,1,2,2,122,Lost,0,Low Value
+14270,308,1,77.25,2,2,2,222,Hibernating,0,Low Value
+14271,196,4,391.84,2,4,4,244,Can't Lose Them,1,High Value
+14272,352,1,82.58,2,2,2,222,Hibernating,0,Low Value
+14273,1,3,451.92,5,4,4,544,Champions,3,Developing
+14274,5,1,31.970000000000002,5,2,1,521,Recent Customers,3,Developing
+14275,47,2,91.09,4,3,2,432,Loyal Customers,3,Developing
+14276,67,15,4717.27,4,5,5,455,Champions,2,VIP
+14277,238,3,442.14,2,4,4,244,Can't Lose Them,1,High Value
+14278,39,5,1123.73,4,4,5,445,Champions,2,VIP
+14279,79,1,31.84,3,2,1,321,Promising,0,Low Value
+14280,373,1,251.27,1,2,3,123,Lost,1,High Value
+14281,59,2,186.57,4,3,3,433,Loyal Customers,3,Developing
+14282,354,1,1.03,2,2,1,221,Hibernating,0,Low Value
+14283,542,1,156.69,1,2,3,123,Lost,1,High Value
+14284,43,4,200.41,4,4,3,443,Champions,3,Developing
+14285,363,1,123.83,1,2,2,122,Lost,0,Low Value
+14286,304,3,331.93,2,4,3,243,Can't Lose Them,1,High Value
+14287,190,3,507.02,2,4,4,244,Can't Lose Them,1,High Value
+14288,29,4,737.2,4,4,4,444,Champions,2,VIP
+14289,75,1,129.31,3,2,2,322,Promising,0,Low Value
+14290,31,6,1082.0,4,5,5,455,Champions,2,VIP
+14291,236,2,300.13,2,3,3,233,At Risk,1,High Value
+14292,73,1,284.61,4,2,3,423,Recent Customers,1,High Value
+14293,64,1,34.300000000000004,4,2,1,421,Recent Customers,0,Low Value
+14294,12,7,347.01,5,5,4,554,Champions,2,VIP
+14295,54,2,129.12,4,3,2,432,Loyal Customers,3,Developing
+14296,20,2,126.07,5,3,2,532,Loyal Customers,3,Developing
+14297,460,4,159.15,1,4,3,143,Can't Lose Them,1,High Value
+14298,24,12,4474.39,4,5,5,455,Champions,2,VIP
+14299,301,1,53.44,2,2,2,222,Hibernating,0,Low Value
+14300,3,7,2825.89,5,5,5,555,Champions,2,VIP
+14301,297,3,158.70000000000002,2,4,3,243,Can't Lose Them,1,High Value
+14302,24,3,594.77,4,4,4,444,Champions,3,Developing
+14303,608,1,26.9,1,2,1,121,Lost,0,Low Value
+14304,15,5,711.71,5,4,4,544,Champions,2,VIP
+14305,406,3,240.88,1,4,3,143,Can't Lose Them,1,High Value
+14306,26,5,790.78,4,4,4,444,Champions,2,VIP
+14307,117,2,225.60999999999999,3,3,3,333,Loyal Customers,1,High Value
+14308,49,2,253.53,4,3,3,433,Loyal Customers,3,Developing
+14309,154,2,6.4,3,3,1,331,Loyal Customers,0,Low Value
+14310,1,4,681.57,5,4,4,544,Champions,3,Developing
+14311,7,7,1685.21,5,5,5,555,Champions,2,VIP
+14312,76,3,29.57,3,4,1,341,Loyal Customers,0,Low Value
+14313,418,2,14.249999999999998,1,3,1,131,At Risk,0,Low Value
+14314,526,2,306.11,1,3,3,133,At Risk,1,High Value
+14315,3,5,1130.35,5,4,5,545,Champions,2,VIP
+14316,586,1,1.98,1,2,1,121,Lost,0,Low Value
+14317,18,5,866.81,5,4,4,544,Champions,2,VIP
+14318,144,2,138.89,3,3,2,332,Loyal Customers,1,High Value
+14319,446,4,856.0600000000001,1,4,4,144,Can't Lose Them,1,High Value
+14320,181,1,66.7,3,2,2,322,Promising,0,Low Value
+14321,337,4,186.32,2,4,3,243,Can't Lose Them,1,High Value
+14322,152,1,213.43,3,2,3,323,Promising,1,High Value
+14323,302,1,1.96,2,2,1,221,Hibernating,0,Low Value
+14324,1,15,7601.58,5,5,5,555,Champions,2,VIP
+14325,304,1,42.32,2,2,1,221,Hibernating,0,Low Value
+14326,414,2,179.92,1,3,3,133,At Risk,1,High Value
+14327,364,2,167.32000000000002,1,3,3,133,At Risk,1,High Value
+14328,0,4,99.03,5,4,2,542,Champions,3,Developing
+14329,68,9,960.54,4,5,5,455,Champions,2,VIP
+14330,106,1,2.55,3,2,1,321,Promising,0,Low Value
+14331,56,2,146.38,4,3,3,433,Loyal Customers,3,Developing
+14332,101,3,75.28999999999999,3,4,2,342,Loyal Customers,1,High Value
+14333,626,1,13.7,1,2,1,121,Lost,0,Low Value
+14334,166,1,93.9,3,2,2,322,Promising,0,Low Value
+14335,68,5,922.82,4,4,5,445,Champions,2,VIP
+14336,217,1,20.669999999999998,2,2,1,221,Hibernating,0,Low Value
+14337,15,4,550.81,5,4,4,544,Champions,2,VIP
+14338,186,6,1494.01,3,5,5,355,Loyal Customers,2,VIP
+14339,33,6,612.51,4,5,4,454,Champions,2,VIP
+14340,384,3,583.51,1,4,4,144,Can't Lose Them,1,High Value
+14341,223,5,508.45,2,4,4,244,Can't Lose Them,1,High Value
+14342,202,1,49.870000000000005,2,2,2,222,Hibernating,0,Low Value
+14343,297,1,95.92,2,2,2,222,Hibernating,0,Low Value
+14344,27,2,261.04,4,3,3,433,Loyal Customers,3,Developing
+14345,265,1,339.18,2,2,4,224,Hibernating,1,High Value
+14346,286,1,46.14,2,2,2,222,Hibernating,0,Low Value
+14347,47,1,97.81000000000002,4,2,2,422,Recent Customers,3,Developing
+14348,24,5,422.99999999999994,4,4,4,444,Champions,2,VIP
+14349,140,3,357.19,3,4,4,344,Loyal Customers,1,High Value
+14350,13,1,4.41,5,2,1,521,Recent Customers,3,Developing
+14351,353,2,538.27,2,3,4,234,At Risk,1,High Value
+14352,15,2,147.34000000000003,5,3,3,533,Loyal Customers,3,Developing
+14353,373,2,65.28,1,3,2,132,At Risk,0,Low Value
+14354,191,5,546.96,2,4,4,244,Can't Lose Them,1,High Value
+14355,459,1,62.730000000000004,1,2,2,122,Lost,0,Low Value
+14356,43,7,1368.24,4,5,5,455,Champions,2,VIP
+14357,386,1,22.82,1,2,1,121,Lost,0,Low Value
+14358,336,1,1.99,2,2,1,221,Hibernating,0,Low Value
+14359,39,7,355.08,4,5,4,454,Champions,2,VIP
+14360,400,1,3.99,1,2,1,121,Lost,0,Low Value
+14361,68,4,674.55,4,4,4,444,Champions,1,High Value
+14362,170,2,199.8,3,3,3,333,Loyal Customers,1,High Value
+14363,20,7,233.58,5,5,3,553,Champions,2,VIP
+14364,354,3,333.87,2,4,3,243,Can't Lose Them,1,High Value
+14365,138,2,95.54,3,3,2,332,Loyal Customers,1,High Value
+14366,0,5,827.1,5,4,4,544,Champions,2,VIP
+14367,87,8,894.5400000000001,3,5,5,355,Loyal Customers,2,VIP
+14368,374,1,115.53,1,2,2,122,Lost,0,Low Value
+14369,80,1,35.32,3,2,1,321,Promising,0,Low Value
+14370,224,1,10.75,2,2,1,221,Hibernating,0,Low Value
+14371,82,2,108.39,3,3,2,332,Loyal Customers,1,High Value
+14372,24,7,1701.37,4,5,5,455,Champions,2,VIP
+14373,52,1,6.6000000000000005,4,2,1,421,Recent Customers,0,Low Value
+14374,1,10,1113.39,5,5,5,555,Champions,2,VIP
+14375,87,5,552.77,3,4,4,344,Loyal Customers,1,High Value
+14376,0,1,55.8,5,2,2,522,Recent Customers,3,Developing
+14377,50,2,172.67000000000002,4,3,3,433,Loyal Customers,3,Developing
+14378,24,7,4773.6,4,5,5,455,Champions,2,VIP
+14379,15,6,413.47,5,5,4,554,Champions,2,VIP
+14380,3,4,328.13,5,4,3,543,Champions,3,Developing
+14381,230,6,1435.4199999999998,2,5,5,255,Can't Lose Them,1,High Value
+14382,6,3,152.58,5,4,3,543,Champions,3,Developing
+14383,59,2,341.61,4,3,4,434,Loyal Customers,1,High Value
+14384,159,1,6.24,3,2,1,321,Promising,0,Low Value
+14385,47,6,1205.84,4,5,5,455,Champions,2,VIP
+14386,5,13,4201.48,5,5,5,555,Champions,2,VIP
+14387,469,2,266.7,1,3,3,133,At Risk,1,High Value
+14388,80,6,413.44,3,5,4,354,Loyal Customers,2,VIP
+14389,341,4,376.25,2,4,4,244,Can't Lose Them,1,High Value
+14390,213,1,50.419999999999995,2,2,2,222,Hibernating,0,Low Value
+14391,334,1,14.91,2,2,1,221,Hibernating,0,Low Value
+14392,553,1,15.61,1,2,1,121,Lost,0,Low Value
+14393,5,13,4762.72,5,5,5,555,Champions,2,VIP
+14394,106,1,2.55,3,2,1,321,Promising,0,Low Value
+14395,545,1,38.480000000000004,1,2,1,121,Lost,0,Low Value
+14396,514,1,62.339999999999996,1,2,2,122,Lost,0,Low Value
+14397,25,3,282.02,4,4,3,443,Champions,3,Developing
+14398,1,2,409.09,5,3,4,534,Loyal Customers,3,Developing
+14399,20,3,571.85,5,4,4,544,Champions,3,Developing
+14400,99,5,520.65,3,4,4,344,Loyal Customers,1,High Value
+14401,98,2,4.9799999999999995,3,3,1,331,Loyal Customers,0,Low Value
+14402,62,3,1004.94,4,4,5,445,Champions,1,High Value
+14403,157,5,18396.420000000002,3,4,5,345,Loyal Customers,2,VIP
+14404,21,3,1474.97,5,4,5,545,Champions,2,VIP
+14405,288,1,109.51,2,2,2,222,Hibernating,0,Low Value
+14406,179,5,657.7,3,4,4,344,Loyal Customers,1,High Value
+14407,206,1,4.19,2,2,1,221,Hibernating,0,Low Value
+14408,10,8,858.5500000000001,5,5,4,554,Champions,2,VIP
+14409,642,1,3.42,1,2,1,121,Lost,0,Low Value
+14410,184,9,755.68,3,5,4,354,Loyal Customers,2,VIP
+14411,78,1,2.55,3,2,1,321,Promising,0,Low Value
+14412,5,5,943.63,5,4,5,545,Champions,2,VIP
+14413,69,5,2446.45,4,4,5,445,Champions,2,VIP
+14414,164,2,527.64,3,3,4,334,Loyal Customers,1,High Value
+14415,34,5,1915.54,4,4,5,445,Champions,2,VIP
+14416,27,4,1155.9,4,4,5,445,Champions,2,VIP
+14417,112,3,582.45,3,4,4,344,Loyal Customers,1,High Value
+14418,257,2,436.58000000000004,2,3,4,234,At Risk,1,High Value
+14419,25,5,2239.96,4,4,5,445,Champions,2,VIP
+14420,235,2,236.55,2,3,3,233,At Risk,1,High Value
+14421,278,1,454.58,2,2,4,224,Hibernating,1,High Value
+14422,41,2,140.54,4,3,2,432,Loyal Customers,3,Developing
+14423,285,1,3.84,2,2,1,221,Hibernating,0,Low Value
+14424,48,12,4658.28,4,5,5,455,Champions,2,VIP
+14425,13,3,1421.78,5,4,5,545,Champions,2,VIP
+14426,22,2,102.01,5,3,2,532,Loyal Customers,3,Developing
+14427,509,1,17.799999999999997,1,2,1,121,Lost,0,Low Value
+14428,397,1,31.619999999999997,1,2,1,121,Lost,0,Low Value
+14429,621,1,3.08,1,2,1,121,Lost,0,Low Value
+14430,71,2,499.4,4,3,4,434,Loyal Customers,1,High Value
+14431,5,14,4809.55,5,5,5,555,Champions,2,VIP
+14432,61,2,331.68,4,3,3,433,Loyal Customers,1,High Value
+14433,0,9,519.68,5,5,4,554,Champions,2,VIP
+14434,7,11,4892.09,5,5,5,555,Champions,2,VIP
+14435,132,10,5346.39,3,5,5,355,Loyal Customers,2,VIP
+14436,83,3,43.92,3,4,1,341,Loyal Customers,1,High Value
+14437,10,8,1016.83,5,5,5,555,Champions,2,VIP
+14438,94,2,107.71,3,3,2,332,Loyal Customers,1,High Value
+14439,150,3,746.54,3,4,4,344,Loyal Customers,1,High Value
+14440,130,4,622.81,3,4,4,344,Loyal Customers,1,High Value
+14441,695,1,208.08,1,2,3,123,Lost,1,High Value
+14442,10,7,2196.35,5,5,5,555,Champions,2,VIP
+14443,235,1,245.97000000000003,2,2,3,223,Hibernating,1,High Value
+14444,34,1,114.08999999999999,4,2,2,422,Recent Customers,3,Developing
+14445,196,2,740.37,2,3,4,234,At Risk,1,High Value
+14446,17,6,1473.95,5,5,5,555,Champions,2,VIP
+14447,8,5,1182.62,5,4,5,545,Champions,2,VIP
+14448,83,7,517.15,3,5,4,354,Loyal Customers,2,VIP
+14449,18,4,1373.77,5,4,5,545,Champions,2,VIP
+14450,151,3,681.3100000000001,3,4,4,344,Loyal Customers,1,High Value
+14451,128,1,136.83,3,2,2,322,Promising,0,Low Value
+14452,8,7,1933.92,5,5,5,555,Champions,2,VIP
+14453,227,2,166.65,2,3,3,233,At Risk,1,High Value
+14454,118,1,22.1,3,2,1,321,Promising,0,Low Value
+14455,29,4,905.35,4,4,5,445,Champions,2,VIP
+14456,466,1,32.88,1,2,1,121,Lost,0,Low Value
+14457,10,8,4463.09,5,5,5,555,Champions,2,VIP
+14458,451,1,201.39,1,2,3,123,Lost,1,High Value
+14459,71,8,655.3199999999999,4,5,4,454,Champions,2,VIP
+14460,29,7,968.48,4,5,5,455,Champions,2,VIP
+14461,45,4,667.91,4,4,4,444,Champions,2,VIP
+14462,417,1,4.22,1,2,1,121,Lost,0,Low Value
+14463,92,2,196.2,3,3,3,333,Loyal Customers,1,High Value
+14464,417,1,121.85,1,2,2,122,Lost,0,Low Value
+14465,100,3,159.35999999999999,3,4,3,343,Loyal Customers,1,High Value
+14466,32,3,158.59,4,4,3,443,Champions,3,Developing
+14467,89,2,209.63,3,3,3,333,Loyal Customers,1,High Value
+14468,189,1,20.4,2,2,1,221,Hibernating,0,Low Value
+14469,601,1,26.75,1,2,1,121,Lost,0,Low Value
+14470,137,2,146.31,3,3,3,333,Loyal Customers,1,High Value
+14471,113,3,87.06,3,4,2,342,Loyal Customers,1,High Value
+14472,132,1,1.5,3,2,1,321,Promising,0,Low Value
+14473,180,6,1680.1,3,5,5,355,Loyal Customers,2,VIP
+14474,20,1,101.35000000000001,5,2,2,522,Recent Customers,3,Developing
+14475,28,5,417.95000000000005,4,4,4,444,Champions,2,VIP
+14476,272,3,266.74,2,4,3,243,Can't Lose Them,1,High Value
+14477,195,1,58.63,2,2,2,222,Hibernating,0,Low Value
+14478,131,2,120.27,3,3,2,332,Loyal Customers,1,High Value
+14479,147,2,195.88,3,3,3,333,Loyal Customers,1,High Value
+14480,45,5,402.45,4,4,4,444,Champions,2,VIP
+14481,1,7,955.76,5,5,5,555,Champions,2,VIP
+14482,519,2,329.31,1,3,3,133,At Risk,1,High Value
+14483,266,1,8.52,2,2,1,221,Hibernating,0,Low Value
+14484,29,3,349.22,4,4,4,444,Champions,3,Developing
+14485,71,11,1146.19,4,5,5,455,Champions,2,VIP
+14486,15,8,658.9399999999999,5,5,4,554,Champions,2,VIP
+14487,410,1,26.4,1,2,1,121,Lost,0,Low Value
+14488,379,2,193.49,1,3,3,133,At Risk,1,High Value
+14489,254,1,377.12,2,2,4,224,Hibernating,1,High Value
+14490,144,1,10.37,3,2,1,321,Promising,0,Low Value
+14491,239,1,46.86,2,2,2,222,Hibernating,0,Low Value
+14492,83,2,81.86,3,3,2,332,Loyal Customers,1,High Value
+14493,436,1,51.66,1,2,2,122,Lost,0,Low Value
+14494,398,1,28.28,1,2,1,121,Lost,0,Low Value
+14495,1,6,408.81,5,5,4,554,Champions,2,VIP
+14496,293,2,26.47,2,3,1,231,At Risk,0,Low Value
+14497,81,1,6.77,3,2,1,321,Promising,0,Low Value
+14498,189,1,215.01000000000002,2,2,3,223,Hibernating,1,High Value
+14499,433,1,32.22,1,2,1,121,Lost,0,Low Value
+14500,454,4,210.8,1,4,3,143,Can't Lose Them,1,High Value
+14501,88,4,767.1,3,4,4,344,Loyal Customers,1,High Value
+14502,108,1,1.9,3,2,1,321,Promising,0,Low Value
+14503,14,4,411.76,5,4,4,544,Champions,3,Developing
+14504,136,1,198.65,3,2,3,323,Promising,1,High Value
+14505,28,5,497.21999999999997,4,4,4,444,Champions,2,VIP
+14506,61,1,66.73,4,2,2,422,Recent Customers,0,Low Value
+14507,158,2,57.15,3,3,2,332,Loyal Customers,0,Low Value
+14508,10,4,1537.86,5,4,5,545,Champions,2,VIP
+14509,167,2,484.01000000000005,3,3,4,334,Loyal Customers,1,High Value
+14510,14,1,229.04999999999998,5,2,3,523,Recent Customers,3,Developing
+14511,89,3,362.37,3,4,4,344,Loyal Customers,1,High Value
+14512,3,7,934.01,5,5,5,555,Champions,2,VIP
+14513,122,4,1198.04,3,4,5,345,Loyal Customers,1,High Value
+14514,368,1,1.74,1,2,1,121,Lost,0,Low Value
+14515,47,3,503.52,4,4,4,444,Champions,3,Developing
+14516,253,1,164.49,2,2,3,223,Hibernating,1,High Value
+14517,49,2,446.41,4,3,4,434,Loyal Customers,3,Developing
+14518,305,1,61.620000000000005,2,2,2,222,Hibernating,0,Low Value
+14519,202,1,36.379999999999995,2,2,1,221,Hibernating,0,Low Value
+14520,44,11,1962.6100000000001,4,5,5,455,Champions,2,VIP
+14521,497,4,183.9,1,4,3,143,Can't Lose Them,1,High Value
+14522,208,4,738.1400000000001,2,4,4,244,Can't Lose Them,1,High Value
+14523,14,1,256.86,5,2,3,523,Recent Customers,3,Developing
+14524,656,1,57.97,1,2,2,122,Lost,0,Low Value
+14525,153,3,129.42999999999998,3,4,2,342,Loyal Customers,1,High Value
+14526,104,3,158.78,3,4,3,343,Loyal Customers,1,High Value
+14527,41,10,4028.0,4,5,5,455,Champions,2,VIP
+14528,28,7,66.86,4,5,2,452,Champions,3,Developing
+14529,127,3,427.97,3,4,4,344,Loyal Customers,1,High Value
+14530,336,4,775.4699999999999,2,4,4,244,Can't Lose Them,1,High Value
+14531,549,4,435.11,1,4,4,144,Can't Lose Them,1,High Value
+14532,88,3,445.18,3,4,4,344,Loyal Customers,1,High Value
+14533,77,1,97.89,3,2,2,322,Promising,0,Low Value
+14534,29,8,1205.6,4,5,5,455,Champions,2,VIP
+14535,95,1,192.15999999999997,3,2,3,323,Promising,1,High Value
+14536,165,3,388.79,3,4,4,344,Loyal Customers,1,High Value
+14537,243,1,149.49,2,2,3,223,Hibernating,1,High Value
+14538,325,1,107.44000000000001,2,2,2,222,Hibernating,0,Low Value
+14539,122,6,413.98,3,5,4,354,Loyal Customers,1,High Value
+14540,15,3,250.45,5,4,3,543,Champions,3,Developing
+14541,161,1,128.1,3,2,2,322,Promising,0,Low Value
+14542,47,2,174.28,4,3,3,433,Loyal Customers,3,Developing
+14543,473,2,44.01,1,3,1,131,At Risk,0,Low Value
+14544,31,7,2597.44,4,5,5,455,Champions,2,VIP
+14545,260,3,356.41999999999996,2,4,4,244,Can't Lose Them,1,High Value
+14546,419,3,264.13,1,4,3,143,Can't Lose Them,1,High Value
+14547,369,1,137.8,1,2,2,122,Lost,0,Low Value
+14548,391,1,15.99,1,2,1,121,Lost,0,Low Value
+14549,99,1,424.34999999999997,3,2,4,324,Promising,1,High Value
+14550,135,3,188.86,3,4,3,343,Loyal Customers,1,High Value
+14551,368,1,83.15,1,2,2,122,Lost,0,Low Value
+14552,260,1,275.26,2,2,3,223,Hibernating,1,High Value
+14553,250,3,380.29,2,4,4,244,Can't Lose Them,1,High Value
+14554,95,4,985.99,3,4,5,345,Loyal Customers,1,High Value
+14555,297,1,175.5,2,2,3,223,Hibernating,1,High Value
+14556,492,3,312.78,1,4,3,143,Can't Lose Them,1,High Value
+14557,59,8,781.77,4,5,4,454,Champions,2,VIP
+14558,84,1,88.07,3,2,2,322,Promising,0,Low Value
+14559,369,3,207.5,1,4,3,143,Can't Lose Them,1,High Value
+14560,113,1,6.56,3,2,1,321,Promising,0,Low Value
+14561,661,2,42.75,1,3,1,131,At Risk,0,Low Value
+14562,374,2,140.24,1,3,2,132,At Risk,1,High Value
+14563,448,1,53.6,1,2,2,122,Lost,0,Low Value
+14564,55,4,871.45,4,4,5,445,Champions,2,VIP
+14565,269,4,112.47,2,4,2,242,Can't Lose Them,1,High Value
+14566,48,3,223.54,4,4,3,443,Champions,3,Developing
+14567,432,5,152.54,1,4,3,143,Can't Lose Them,1,High Value
+14568,299,1,47.5,2,2,2,222,Hibernating,0,Low Value
+14569,242,3,582.23,2,4,4,244,Can't Lose Them,1,High Value
+14570,66,3,197.61,4,4,3,443,Champions,1,High Value
+14571,141,1,17.299999999999997,3,2,1,321,Promising,0,Low Value
+14572,10,1,16.82,5,2,1,521,Recent Customers,3,Developing
+14573,18,3,119.71000000000001,5,4,2,542,Champions,3,Developing
+14574,182,1,29.54,3,2,1,321,Promising,0,Low Value
+14575,65,1,184.48000000000002,4,2,3,423,Recent Customers,3,Developing
+14576,314,1,11.01,2,2,1,221,Hibernating,0,Low Value
+14577,264,2,86.45,2,3,2,232,At Risk,1,High Value
+14578,28,2,259.23,4,3,3,433,Loyal Customers,3,Developing
+14579,3,1,133.93,5,2,2,522,Recent Customers,3,Developing
+14580,256,1,72.41,2,2,2,222,Hibernating,0,Low Value
+14581,50,8,4738.610000000001,4,5,5,455,Champions,2,VIP
+14582,177,1,60.14,3,2,2,322,Promising,0,Low Value
+14583,22,1,112.29,5,2,2,522,Recent Customers,3,Developing
+14584,71,7,1274.93,4,5,5,455,Champions,2,VIP
+14585,10,21,43546.100000000006,5,5,5,555,Champions,2,VIP
+14586,28,4,228.60999999999999,4,4,3,443,Champions,3,Developing
+14587,159,3,39.589999999999996,3,4,1,341,Loyal Customers,1,High Value
+14588,187,1,218.85999999999999,2,2,3,223,Hibernating,1,High Value
+14589,0,3,476.61,5,4,4,544,Champions,3,Developing
+14590,88,5,45.06,3,4,1,341,Loyal Customers,1,High Value
+14591,237,2,60.0,2,3,2,232,At Risk,0,Low Value
+14592,598,2,236.8,1,3,3,133,At Risk,1,High Value
+14593,69,5,45.910000000000004,4,4,2,442,Champions,1,High Value
+14594,1,18,5239.09,5,5,5,555,Champions,2,VIP
+14595,177,3,108.05,3,4,2,342,Loyal Customers,1,High Value
+14596,1,12,1928.03,5,5,5,555,Champions,2,VIP
+14597,302,2,140.94,2,3,2,232,At Risk,1,High Value
+14598,15,6,1096.98,5,5,5,555,Champions,2,VIP
+14599,247,2,60.14,2,3,2,232,At Risk,0,Low Value
+14600,41,4,1560.15,4,4,5,445,Champions,2,VIP
+14601,514,1,3.3000000000000003,1,2,1,121,Lost,0,Low Value
+14602,3,2,186.88,5,3,3,533,Loyal Customers,3,Developing
+14603,35,2,47.379999999999995,4,3,2,432,Loyal Customers,3,Developing
+14604,0,5,809.39,5,4,4,544,Champions,2,VIP
+14605,15,15,4930.1,5,5,5,555,Champions,2,VIP
+14606,30,1,17.44,4,2,1,421,Recent Customers,0,Low Value
+14607,32,4,254.44000000000003,4,4,3,443,Champions,3,Developing
+14608,92,1,12.440000000000001,3,2,1,321,Promising,0,Low Value
+14609,213,2,57.57,2,3,2,232,At Risk,0,Low Value
+14610,228,4,545.38,2,4,4,244,Can't Lose Them,1,High Value
+14611,504,2,623.67,1,3,4,134,At Risk,1,High Value
+14612,101,7,764.25,3,5,4,354,Loyal Customers,2,VIP
+14613,416,5,553.69,1,4,4,144,Can't Lose Them,1,High Value
+14614,21,1,370.32,5,2,4,524,Recent Customers,3,Developing
+14615,118,3,241.49,3,4,3,343,Loyal Customers,1,High Value
+14616,360,3,278.76,1,4,3,143,Can't Lose Them,1,High Value
+14617,446,1,4.050000000000001,1,2,1,121,Lost,0,Low Value
+14618,517,2,64.37,1,3,2,132,At Risk,0,Low Value
+14619,681,1,101.17,1,2,2,122,Lost,0,Low Value
+14620,67,5,664.85,4,4,4,444,Champions,2,VIP
+14621,277,3,399.17,2,4,4,244,Can't Lose Them,1,High Value
+14622,349,1,187.18,2,2,3,223,Hibernating,1,High Value
+14623,596,1,118.46000000000001,1,2,2,122,Lost,0,Low Value
+14624,122,3,629.81,3,4,4,344,Loyal Customers,1,High Value
+14625,11,9,982.69,5,5,5,555,Champions,2,VIP
+14626,40,10,1489.83,4,5,5,455,Champions,2,VIP
+14627,5,4,2286.5,5,4,5,545,Champions,2,VIP
+14628,67,2,569.58,4,3,4,434,Loyal Customers,1,High Value
+14629,19,6,1698.21,5,5,5,555,Champions,2,VIP
+14630,141,5,747.8,3,4,4,344,Loyal Customers,1,High Value
+14631,377,1,47.0,1,2,2,122,Lost,0,Low Value
+14632,184,3,479.7,3,4,4,344,Loyal Customers,1,High Value
+14633,10,7,1315.07,5,5,5,555,Champions,2,VIP
+14634,43,1,134.24,4,2,2,422,Recent Customers,3,Developing
+14635,129,1,18.150000000000002,3,2,1,321,Promising,0,Low Value
+14636,585,1,10.8,1,2,1,121,Lost,0,Low Value
+14637,39,8,431.2,4,5,4,454,Champions,2,VIP
+14638,21,3,516.59,5,4,4,544,Champions,3,Developing
+14639,360,5,701.93,1,4,4,144,Can't Lose Them,1,High Value
+14640,359,6,733.64,1,5,4,154,Can't Lose Them,1,High Value
+14641,33,6,807.28,4,5,4,454,Champions,2,VIP
+14642,42,1,20.4,4,2,1,421,Recent Customers,0,Low Value
+14643,251,2,389.78000000000003,2,3,4,234,At Risk,1,High Value
+14644,514,1,113.03999999999999,1,2,2,122,Lost,0,Low Value
+14645,12,10,1712.07,5,5,5,555,Champions,2,VIP
+14646,61,5,1091.46,4,4,5,445,Champions,2,VIP
+14647,21,4,997.27,5,4,5,545,Champions,2,VIP
+14648,161,6,638.9399999999999,3,5,4,354,Loyal Customers,1,High Value
+14649,389,1,11.55,1,2,1,121,Lost,0,Low Value
+14650,36,1,16.65,4,2,1,421,Recent Customers,0,Low Value
+14651,49,3,317.82,4,4,3,443,Champions,3,Developing
+14652,10,8,1353.06,5,5,5,555,Champions,2,VIP
+14653,7,1,19.2,5,2,1,521,Recent Customers,3,Developing
+14654,41,5,904.63,4,4,5,445,Champions,2,VIP
+14655,353,1,22.68,2,2,1,221,Hibernating,0,Low Value
+14656,96,1,252.15,3,2,3,323,Promising,1,High Value
+14657,166,2,45.67,3,3,2,332,Loyal Customers,0,Low Value
+14658,45,4,331.95000000000005,4,4,3,443,Champions,3,Developing
+14659,96,1,879.25,3,2,5,325,Promising,1,High Value
+14660,48,5,1228.78,4,4,5,445,Champions,2,VIP
+14661,45,4,908.07,4,4,5,445,Champions,2,VIP
+14662,339,2,1107.65,2,3,5,235,At Risk,1,High Value
+14663,233,6,879.68,2,5,5,255,Can't Lose Them,1,High Value
+14664,335,2,137.95,2,3,2,232,At Risk,1,High Value
+14665,365,3,692.53,1,4,4,144,Can't Lose Them,1,High Value
+14666,17,5,744.47,5,4,4,544,Champions,2,VIP
+14667,17,3,366.57,5,4,4,544,Champions,3,Developing
+14668,12,4,991.12,5,4,5,545,Champions,2,VIP
+14669,576,2,734.76,1,3,4,134,At Risk,1,High Value
+14670,24,4,1551.52,4,4,5,445,Champions,2,VIP
+14671,32,2,108.99999999999999,4,3,2,432,Loyal Customers,3,Developing
+14672,346,1,226.09,2,2,3,223,Hibernating,1,High Value
+14673,223,1,220.13,2,2,3,223,Hibernating,1,High Value
+14674,9,9,1255.59,5,5,5,555,Champions,2,VIP
+14675,329,4,206.92000000000002,2,4,3,243,Can't Lose Them,1,High Value
+14676,384,1,22.56,1,2,1,121,Lost,0,Low Value
+14677,204,1,78.86,2,2,2,222,Hibernating,0,Low Value
+14678,463,1,18.799999999999997,1,2,1,121,Lost,0,Low Value
+14679,639,1,60.21,1,2,2,122,Lost,0,Low Value
+14680,367,3,324.52,1,4,3,143,Can't Lose Them,1,High Value
+14681,92,1,34.02,3,2,1,321,Promising,0,Low Value
+14682,17,4,240.65,5,4,3,543,Champions,3,Developing
+14683,312,2,529.0,2,3,4,234,At Risk,1,High Value
+14684,8,4,629.1899999999999,5,4,4,544,Champions,2,VIP
+14685,396,4,727.07,1,4,4,144,Can't Lose Them,1,High Value
+14686,258,5,1047.41,2,4,5,245,Can't Lose Them,1,High Value
+14687,280,2,235.29,2,3,3,233,At Risk,1,High Value
+14688,3,3,272.01,5,4,3,543,Champions,3,Developing
+14689,26,10,1110.82,4,5,5,455,Champions,2,VIP
+14690,117,4,1284.71,3,4,5,345,Loyal Customers,1,High Value
+14691,34,4,700.02,4,4,4,444,Champions,2,VIP
+14692,617,1,2.7,1,2,1,121,Lost,0,Low Value
+14693,487,2,334.29,1,3,3,133,At Risk,1,High Value
+14694,24,6,2096.41,4,5,5,455,Champions,2,VIP
+14695,1,19,7126.41,5,5,5,555,Champions,2,VIP
+14696,169,2,80.88000000000001,3,3,2,332,Loyal Customers,1,High Value
+14697,353,1,3.8899999999999997,2,2,1,221,Hibernating,0,Low Value
+14698,24,8,1480.47,4,5,5,455,Champions,2,VIP
+14699,491,2,67.28999999999999,1,3,2,132,At Risk,0,Low Value
+14700,654,1,230.76000000000002,1,2,3,123,Lost,1,High Value
+14701,40,7,1249.53,4,5,5,455,Champions,2,VIP
+14702,318,3,97.91000000000001,2,4,2,242,Can't Lose Them,1,High Value
+14703,43,2,68.82000000000001,4,3,2,432,Loyal Customers,3,Developing
+14704,95,1,151.37,3,2,3,323,Promising,1,High Value
+14705,26,3,439.94,4,4,4,444,Champions,3,Developing
+14706,608,4,368.34,1,4,4,144,Can't Lose Them,1,High Value
+14707,145,5,486.72,3,4,4,344,Loyal Customers,1,High Value
+14708,131,2,166.26,3,3,3,333,Loyal Customers,1,High Value
+14709,374,1,22.479999999999997,1,2,1,121,Lost,0,Low Value
+14710,478,2,391.04,1,3,4,134,At Risk,1,High Value
+14711,357,3,399.49,1,4,4,144,Can't Lose Them,1,High Value
+14712,311,2,172.07999999999998,2,3,3,233,At Risk,1,High Value
+14713,15,6,411.06,5,5,4,554,Champions,2,VIP
+14714,9,13,7195.0,5,5,5,555,Champions,2,VIP
+14715,28,2,384.59000000000003,4,3,4,434,Loyal Customers,3,Developing
+14716,192,1,56.64,2,2,2,222,Hibernating,0,Low Value
+14717,64,8,1397.65,4,5,5,455,Champions,2,VIP
+14718,388,3,423.5,1,4,4,144,Can't Lose Them,1,High Value
+14719,33,13,6032.86,4,5,5,455,Champions,2,VIP
+14720,279,1,136.86,2,2,2,222,Hibernating,0,Low Value
+14721,61,2,264.05,4,3,3,433,Loyal Customers,1,High Value
+14722,334,3,262.32,2,4,3,243,Can't Lose Them,1,High Value
+14723,335,2,75.5,2,3,2,232,At Risk,1,High Value
+14724,8,3,367.64,5,4,4,544,Champions,3,Developing
+14725,460,1,9.41,1,2,1,121,Lost,0,Low Value
+14726,21,6,599.7,5,5,4,554,Champions,2,VIP
+14727,237,1,25.939999999999998,2,2,1,221,Hibernating,0,Low Value
+14728,25,2,320.01,4,3,3,433,Loyal Customers,3,Developing
+14729,15,13,4900.0,5,5,5,555,Champions,2,VIP
+14730,3,9,703.4,5,5,4,554,Champions,2,VIP
+14731,35,7,1208.21,4,5,5,455,Champions,2,VIP
+14732,320,1,4.74,2,2,1,221,Hibernating,0,Low Value
+14733,75,3,484.81,3,4,4,344,Loyal Customers,1,High Value
+14734,253,1,0.95,2,2,1,221,Hibernating,0,Low Value
+14735,405,2,236.65,1,3,3,133,At Risk,1,High Value
+14736,10,2,42.34,5,3,1,531,Loyal Customers,3,Developing
+14737,14,7,152.29,5,5,3,553,Champions,2,VIP
+14738,75,1,174.42,3,2,3,323,Promising,1,High Value
+14739,647,1,4.69,1,2,1,121,Lost,0,Low Value
+14740,146,1,34.349999999999994,3,2,1,321,Promising,0,Low Value
+14741,505,1,52.12,1,2,2,122,Lost,0,Low Value
+14742,6,1,131.01,5,2,2,522,Recent Customers,3,Developing
+14743,15,23,12247.13,5,5,5,555,Champions,2,VIP
+14744,40,2,277.52,4,3,3,433,Loyal Customers,3,Developing
+14745,3,3,286.04,5,4,3,543,Champions,3,Developing
+14746,39,5,817.79,4,4,4,444,Champions,2,VIP
+14747,579,1,20.61,1,2,1,121,Lost,0,Low Value
+14748,261,2,32.59,2,3,1,231,At Risk,0,Low Value
+14749,19,2,126.78,5,3,2,532,Loyal Customers,3,Developing
+14750,54,2,433.31,4,3,4,434,Loyal Customers,1,High Value
+14751,23,5,1187.36,4,4,5,445,Champions,2,VIP
+14752,382,2,332.6,1,3,3,133,At Risk,1,High Value
+14753,10,4,482.99,5,4,4,544,Champions,3,Developing
+14754,4,1,61.34,5,2,2,522,Recent Customers,3,Developing
+14755,203,1,21.900000000000002,2,2,1,221,Hibernating,0,Low Value
+14756,412,3,412.95,1,4,4,144,Can't Lose Them,1,High Value
+14757,437,1,107.95,1,2,2,122,Lost,0,Low Value
+14758,113,2,435.36,3,3,4,334,Loyal Customers,1,High Value
+14759,253,4,584.89,2,4,4,244,Can't Lose Them,1,High Value
+14760,14,1,4.74,5,2,1,521,Recent Customers,3,Developing
+14761,19,1,8.26,5,2,1,521,Recent Customers,3,Developing
+14762,3,21,6827.23,5,5,5,555,Champions,2,VIP
+14763,20,4,1146.8899999999999,5,4,5,545,Champions,2,VIP
+14764,177,1,4.32,3,2,1,321,Promising,0,Low Value
+14765,4,14,3051.2,5,5,5,555,Champions,2,VIP
+14766,250,3,408.76,2,4,4,244,Can't Lose Them,1,High Value
+14767,148,1,310.08,3,2,3,323,Promising,1,High Value
+14768,221,1,76.07000000000001,2,2,2,222,Hibernating,0,Low Value
+14769,11,9,883.89,5,5,5,555,Champions,2,VIP
+14770,589,1,4.41,1,2,1,121,Lost,0,Low Value
+14771,6,9,4874.26,5,5,5,555,Champions,2,VIP
+14772,368,1,9.75,1,2,1,121,Lost,0,Low Value
+14773,481,1,361.4,1,2,4,124,Lost,1,High Value
+14774,14,14,3026.78,5,5,5,555,Champions,2,VIP
+14775,55,9,2372.54,4,5,5,455,Champions,2,VIP
+14776,89,6,2703.71,3,5,5,355,Loyal Customers,2,VIP
+14777,76,1,46.67,3,2,2,322,Promising,0,Low Value
+14778,126,4,544.08,3,4,4,344,Loyal Customers,1,High Value
+14779,16,8,1224.79,5,5,5,555,Champions,2,VIP
+14780,10,3,113.64,5,4,2,542,Champions,3,Developing
+14781,6,1,6.889999999999999,5,2,1,521,Recent Customers,3,Developing
+14782,6,7,711.68,5,5,4,554,Champions,2,VIP
+14783,428,1,31.85,1,2,1,121,Lost,0,Low Value
+14784,706,1,18.96,1,2,1,121,Lost,0,Low Value
+14785,164,4,406.72,3,4,4,344,Loyal Customers,1,High Value
+14786,676,1,199.22,1,2,3,123,Lost,1,High Value
+14787,241,2,223.03,2,3,3,233,At Risk,1,High Value
+14788,147,2,115.53,3,3,2,332,Loyal Customers,1,High Value
+14789,5,2,204.07,5,3,3,533,Loyal Customers,3,Developing
+14790,160,9,6479.21,3,5,5,355,Loyal Customers,2,VIP
+14791,26,3,414.7,4,4,4,444,Champions,3,Developing
+14792,74,11,3579.04,4,5,5,455,Champions,2,VIP
+14793,297,2,93.44,2,3,2,232,At Risk,1,High Value
+14794,19,2,101.05,5,3,2,532,Loyal Customers,3,Developing
+14795,500,1,64.83,1,2,2,122,Lost,0,Low Value
+14796,27,5,1215.42,4,4,5,445,Champions,2,VIP
+14797,0,3,163.65,5,4,3,543,Champions,3,Developing
+14798,629,1,73.84,1,2,2,122,Lost,0,Low Value
+14799,6,7,641.38,5,5,4,554,Champions,2,VIP
+14800,87,3,171.39,3,4,3,343,Loyal Customers,1,High Value
+14801,90,3,225.29,3,4,3,343,Loyal Customers,1,High Value
+14802,178,2,207.82000000000002,3,3,3,333,Loyal Customers,1,High Value
+14803,523,3,87.64,1,4,2,142,Can't Lose Them,1,High Value
+14804,381,1,82.8,1,2,2,122,Lost,0,Low Value
+14805,38,2,145.85999999999999,4,3,3,433,Loyal Customers,3,Developing
+14806,222,1,232.75,2,2,3,223,Hibernating,1,High Value
+14807,32,7,652.0600000000001,4,5,4,454,Champions,2,VIP
+14808,10,1,0.4,5,2,1,521,Recent Customers,0,Low Value
+14809,29,7,1385.53,4,5,5,455,Champions,2,VIP
+14810,64,4,994.78,4,4,5,445,Champions,2,VIP
+14811,129,1,47.699999999999996,3,2,2,322,Promising,0,Low Value
+14812,17,6,1605.73,5,5,5,555,Champions,2,VIP
+14813,15,5,422.85,5,4,4,544,Champions,2,VIP
+14814,57,6,1372.18,4,5,5,455,Champions,2,VIP
+14815,577,3,1184.49,1,4,5,145,Can't Lose Them,1,High Value
+14816,136,8,1033.79,3,5,5,355,Loyal Customers,2,VIP
+14817,273,1,60.839999999999996,2,2,2,222,Hibernating,0,Low Value
+14818,0,7,2634.7599999999998,5,5,5,555,Champions,2,VIP
+14819,28,1,45.510000000000005,4,2,1,421,Recent Customers,3,Developing
+14820,87,4,829.74,3,4,4,344,Loyal Customers,1,High Value
+14821,107,3,626.26,3,4,4,344,Loyal Customers,1,High Value
+14822,165,3,103.98,3,4,2,342,Loyal Customers,1,High Value
+14823,351,3,484.09000000000003,2,4,4,244,Can't Lose Them,1,High Value
+14824,344,1,16.52,2,2,1,221,Hibernating,0,Low Value
+14825,82,5,508.12,3,4,4,344,Loyal Customers,1,High Value
+14826,1,4,255.07000000000002,5,4,3,543,Champions,3,Developing
+14827,199,2,323.59000000000003,2,3,3,233,At Risk,1,High Value
+14828,246,1,4.97,2,2,1,221,Hibernating,0,Low Value
+14829,37,3,237.77999999999997,4,4,3,443,Champions,3,Developing
+14830,379,2,185.12,1,3,3,133,At Risk,1,High Value
+14831,144,1,230.43,3,2,3,323,Promising,1,High Value
+14832,287,3,402.84999999999997,2,4,4,244,Can't Lose Them,1,High Value
+14833,27,1,48.26,4,2,2,422,Recent Customers,3,Developing
+14834,266,1,25.5,2,2,1,221,Hibernating,0,Low Value
+14835,9,5,217.88,5,4,3,543,Champions,3,Developing
+14836,223,4,503.52,2,4,4,244,Can't Lose Them,1,High Value
+14837,54,4,664.75,4,4,4,444,Champions,2,VIP
+14838,326,2,53.68,2,3,2,232,At Risk,0,Low Value
+14839,5,3,159.8,5,4,3,543,Champions,3,Developing
+14840,221,5,249.36,2,4,3,243,Can't Lose Them,1,High Value
+14841,1,18,6028.6,5,5,5,555,Champions,2,VIP
+14842,36,8,717.9100000000001,4,5,4,454,Champions,2,VIP
+14843,74,2,312.35,4,3,3,433,Loyal Customers,1,High Value
+14844,83,2,121.58000000000001,3,3,2,332,Loyal Customers,1,High Value
+14845,212,2,226.6,2,3,3,233,At Risk,1,High Value
+14846,337,2,186.99999999999997,2,3,3,233,At Risk,1,High Value
+14847,546,1,53.95,1,2,2,122,Lost,0,Low Value
+14848,15,5,1246.6699999999998,5,4,5,545,Champions,2,VIP
+14849,208,1,9.49,2,2,1,221,Hibernating,0,Low Value
+14850,19,5,1463.82,5,4,5,545,Champions,2,VIP
+14851,396,7,551.74,1,5,4,154,Can't Lose Them,1,High Value
+14852,293,5,1031.56,2,4,5,245,Can't Lose Them,1,High Value
+14853,8,14,2070.41,5,5,5,555,Champions,2,VIP
+14854,237,2,170.64000000000001,2,3,3,233,At Risk,1,High Value
+14855,50,2,80.13,4,3,2,432,Loyal Customers,3,Developing
+14856,48,5,2207.78,4,4,5,445,Champions,2,VIP
+14857,2,9,1585.73,5,5,5,555,Champions,2,VIP
+14858,154,1,5.24,3,2,1,321,Promising,0,Low Value
+14859,7,6,1265.59,5,5,5,555,Champions,2,VIP
+14860,32,8,742.27,4,5,4,454,Champions,2,VIP
+14861,53,1,153.23,4,2,3,423,Recent Customers,3,Developing
+14862,129,9,1080.6299999999999,3,5,5,355,Loyal Customers,2,VIP
+14863,35,1,180.69,4,2,3,423,Recent Customers,3,Developing
+14864,49,1,41.72,4,2,1,421,Recent Customers,0,Low Value
+14865,24,4,138.33,4,4,2,442,Champions,3,Developing
+14866,315,2,701.17,2,3,4,234,At Risk,1,High Value
+14867,97,6,828.89,3,5,4,354,Loyal Customers,2,VIP
+14868,42,13,3094.13,4,5,5,455,Champions,2,VIP
+14869,24,7,869.0600000000001,4,5,5,455,Champions,2,VIP
+14870,157,1,34.099999999999994,3,2,1,321,Promising,0,Low Value
+14871,96,2,241.09,3,3,3,333,Loyal Customers,1,High Value
+14872,275,1,155.56,2,2,3,223,Hibernating,1,High Value
+14873,302,2,177.95,2,3,3,233,At Risk,1,High Value
+14874,435,2,158.26,1,3,3,133,At Risk,1,High Value
+14875,262,1,46.39,2,2,2,222,Hibernating,0,Low Value
+14876,52,4,619.8100000000001,4,4,4,444,Champions,2,VIP
+14877,132,5,486.08,3,4,4,344,Loyal Customers,1,High Value
+14878,90,4,548.25,3,4,4,344,Loyal Customers,1,High Value
+14879,22,13,2799.93,5,5,5,555,Champions,2,VIP
+14880,11,7,2161.56,5,5,5,555,Champions,2,VIP
+14881,564,1,22.77,1,2,1,121,Lost,0,Low Value
+14882,376,1,59.0,1,2,2,122,Lost,0,Low Value
+14883,50,5,866.62,4,4,4,444,Champions,2,VIP
+14884,57,2,96.09,4,3,2,432,Loyal Customers,3,Developing
+14885,12,1,58.620000000000005,5,2,2,522,Recent Customers,3,Developing
+14886,455,1,231.32999999999998,1,2,3,123,Lost,1,High Value
+14887,15,2,85.78,5,3,2,532,Loyal Customers,3,Developing
+14888,89,5,1465.65,3,4,5,345,Loyal Customers,2,VIP
+14889,383,1,237.92999999999998,1,2,3,123,Lost,1,High Value
+14890,651,1,69.69,1,2,2,122,Lost,0,Low Value
+14891,57,3,406.11,4,4,4,444,Champions,1,High Value
+14892,11,1,115.02000000000001,5,2,2,522,Recent Customers,3,Developing
+14893,110,1,119.03000000000002,3,2,2,322,Promising,0,Low Value
+14894,12,3,149.49,5,4,3,543,Champions,3,Developing
+14895,26,4,1010.5799999999999,4,4,5,445,Champions,2,VIP
+14896,31,3,313.46999999999997,4,4,3,443,Champions,3,Developing
+14897,124,6,1182.83,3,5,5,355,Loyal Customers,2,VIP
+14898,511,3,342.61,1,4,4,144,Can't Lose Them,1,High Value
+14899,362,2,449.11,1,3,4,134,At Risk,1,High Value
+14900,29,3,268.16,4,4,3,443,Champions,3,Developing
+14901,6,5,1068.59,5,4,5,545,Champions,2,VIP
+14902,189,2,330.59,2,3,3,233,At Risk,1,High Value
+14903,30,2,156.03,4,3,3,433,Loyal Customers,3,Developing
+14904,70,2,157.62,4,3,3,433,Loyal Customers,1,High Value
+14905,220,1,60.92,2,2,2,222,Hibernating,0,Low Value
+14906,132,2,325.49,3,3,3,333,Loyal Customers,1,High Value
+14907,614,1,9.4,1,2,1,121,Lost,0,Low Value
+14908,90,6,1311.33,3,5,5,355,Loyal Customers,2,VIP
+14909,380,1,299.25,1,2,3,123,Lost,1,High Value
+14910,59,7,1281.99,4,5,5,455,Champions,2,VIP
+14911,52,1,71.3,4,2,2,422,Recent Customers,3,Developing
+14912,33,6,1019.8100000000001,4,5,5,455,Champions,2,VIP
+14913,12,2,84.67000000000002,5,3,2,532,Loyal Customers,3,Developing
+14914,131,3,57.080000000000005,3,4,2,342,Loyal Customers,1,High Value
+14915,29,2,15.74,4,3,1,431,Loyal Customers,3,Developing
+14916,12,9,1568.75,5,5,5,555,Champions,2,VIP
+14917,374,1,107.64,1,2,2,122,Lost,0,Low Value
+14918,185,1,0.77,3,2,1,321,Promising,0,Low Value
+14919,75,2,5.51,3,3,1,331,Loyal Customers,0,Low Value
+14920,79,7,51390.12,3,5,5,355,Loyal Customers,2,VIP
+14921,350,1,141.83,2,2,2,222,Hibernating,0,Low Value
+14922,294,2,313.05,2,3,3,233,At Risk,1,High Value
+14923,382,1,363.88,1,2,4,124,Lost,1,High Value
+14924,25,5,679.54,4,4,4,444,Champions,2,VIP
+14925,196,2,61.410000000000004,2,3,2,232,At Risk,0,Low Value
+14926,24,6,1479.47,4,5,5,455,Champions,2,VIP
+14927,77,6,1093.2,3,5,5,355,Loyal Customers,2,VIP
+14928,416,1,11.58,1,2,1,121,Lost,0,Low Value
+14929,81,2,168.04,3,3,3,333,Loyal Customers,1,High Value
+14930,160,1,190.48,3,2,3,323,Promising,1,High Value
+14931,581,1,40.769999999999996,1,2,1,121,Lost,0,Low Value
+14932,4,4,92.96000000000001,5,4,2,542,Champions,3,Developing
+14933,21,2,130.33,5,3,2,532,Loyal Customers,3,Developing
+14934,196,2,75.04,2,3,2,232,At Risk,1,High Value
+14935,16,4,361.55,5,4,4,544,Champions,3,Developing
+14936,18,2,184.01,5,3,3,533,Loyal Customers,3,Developing
+14937,518,2,26.79,1,3,1,131,At Risk,0,Low Value
+14938,480,4,410.69,1,4,4,144,Can't Lose Them,1,High Value
+14939,4,16,7652.73,5,5,5,555,Champions,2,VIP
+14940,36,1,66.03,4,2,2,422,Recent Customers,3,Developing
+14941,71,2,165.8,4,3,3,433,Loyal Customers,1,High Value
+14942,90,2,424.02,3,3,4,334,Loyal Customers,1,High Value
+14943,99,2,166.38,3,3,3,333,Loyal Customers,1,High Value
+14944,340,2,18.759999999999998,2,3,1,231,At Risk,0,Low Value
+14945,162,5,339.01,3,4,4,344,Loyal Customers,1,High Value
+14946,34,7,1851.49,4,5,5,455,Champions,2,VIP
+14947,341,1,10.68,2,2,1,221,Hibernating,0,Low Value
+14948,168,6,798.76,3,5,4,354,Loyal Customers,1,High Value
+14949,368,1,266.44,1,2,3,123,Lost,1,High Value
+14950,68,1,1.07,4,2,1,421,Recent Customers,0,Low Value
+14951,586,2,31.64,1,3,1,131,At Risk,0,Low Value
+14952,53,2,21.21,4,3,1,431,Loyal Customers,0,Low Value
+14953,14,6,859.52,5,5,4,554,Champions,2,VIP
+14954,21,4,401.86,5,4,4,544,Champions,3,Developing
+14955,339,1,233.37999999999997,2,2,3,223,Hibernating,1,High Value
+14956,335,3,143.38,2,4,3,243,Can't Lose Them,1,High Value
+14957,388,2,141.76,1,3,2,132,At Risk,1,High Value
+14958,20,7,1072.33,5,5,5,555,Champions,2,VIP
+14959,18,9,3056.98,5,5,5,555,Champions,2,VIP
+14960,177,1,15.350000000000001,3,2,1,321,Promising,0,Low Value
+14961,258,6,547.6,2,5,4,254,Can't Lose Them,1,High Value
+14962,169,1,49.160000000000004,3,2,2,322,Promising,0,Low Value
+14963,6,2,129.07,5,3,2,532,Loyal Customers,3,Developing
+14964,63,2,156.09,4,3,3,433,Loyal Customers,3,Developing
+14965,403,1,228.25,1,2,3,123,Lost,1,High Value
+14966,75,2,282.63,3,3,3,333,Loyal Customers,1,High Value
+14967,33,3,1032.76,4,4,5,445,Champions,3,Developing
+14968,27,3,450.90999999999997,4,4,4,444,Champions,3,Developing
+14969,160,4,694.07,3,4,4,344,Loyal Customers,1,High Value
+14970,8,7,1384.66,5,5,5,555,Champions,2,VIP
+14971,369,1,44.36,1,2,1,121,Lost,0,Low Value
+14972,389,1,8.51,1,2,1,121,Lost,0,Low Value
+14973,28,3,72.18,4,4,2,442,Champions,3,Developing
+14974,38,14,4513.63,4,5,5,455,Champions,2,VIP
+14975,160,1,190.44,3,2,3,323,Promising,1,High Value
+14976,174,1,50.31,3,2,2,322,Promising,0,Low Value
+14977,20,3,390.41,5,4,4,544,Champions,3,Developing
+14978,332,1,89.6,2,2,2,222,Hibernating,0,Low Value
+14979,13,4,1172.2,5,4,5,545,Champions,2,VIP
+14980,3,8,4970.67,5,5,5,555,Champions,2,VIP
+14981,236,1,26.08,2,2,1,221,Hibernating,0,Low Value
+14982,250,1,17.25,2,2,1,221,Hibernating,0,Low Value
+14983,21,3,187.62,5,4,3,543,Champions,3,Developing
+14984,96,6,718.69,3,5,4,354,Loyal Customers,2,VIP
+14985,469,1,13.16,1,2,1,121,Lost,0,Low Value
+14986,26,2,234.23000000000002,4,3,3,433,Loyal Customers,3,Developing
+14987,12,2,455.08,5,3,4,534,Loyal Customers,3,Developing
+14988,0,3,304.76,5,4,3,543,Champions,3,Developing
+14989,18,9,5762.9800000000005,5,5,5,555,Champions,2,VIP
+14990,100,1,8.94,3,2,1,321,Promising,0,Low Value
+14991,8,7,5233.29,5,5,5,555,Champions,2,VIP
+14992,555,1,56.43,1,2,2,122,Lost,0,Low Value
+14993,43,3,693.14,4,4,4,444,Champions,3,Developing
+14994,470,3,79.79,1,4,2,142,Can't Lose Them,1,High Value
+14995,186,2,636.3000000000001,3,3,4,334,Loyal Customers,1,High Value
+14996,70,2,616.75,4,3,4,434,Loyal Customers,1,High Value
+14997,19,9,3856.08,5,5,5,555,Champions,2,VIP
+14998,48,2,353.53,4,3,4,434,Loyal Customers,3,Developing
+14999,712,1,82.22,1,2,2,122,Lost,0,Low Value
+15000,61,6,711.74,4,5,4,454,Champions,2,VIP
+15001,118,6,1595.84,3,5,5,355,Loyal Customers,2,VIP
+15002,246,5,565.15,2,4,4,244,Can't Lose Them,1,High Value
+15003,29,4,164.99,4,4,3,443,Champions,3,Developing
+15004,130,1,162.89999999999998,3,2,3,323,Promising,1,High Value
+15005,462,3,42.35,1,4,1,141,Can't Lose Them,0,Low Value
+15006,5,11,2941.99,5,5,5,555,Champions,2,VIP
+15007,130,6,158.13,3,5,3,353,Loyal Customers,1,High Value
+15008,382,1,44.77,1,2,1,121,Lost,0,Low Value
+15009,29,11,2234.48,4,5,5,455,Champions,2,VIP
+15010,385,2,190.35999999999999,1,3,3,133,At Risk,1,High Value
+15011,137,3,1133.14,3,4,5,345,Loyal Customers,1,High Value
+15012,296,3,158.01,2,4,3,243,Can't Lose Them,1,High Value
+15013,288,3,648.99,2,4,4,244,Can't Lose Them,1,High Value
+15014,26,6,1447.21,4,5,5,455,Champions,2,VIP
+15015,664,1,67.83,1,2,2,122,Lost,0,Low Value
+15016,26,7,1595.17,4,5,5,455,Champions,2,VIP
+15017,100,1,29.259999999999998,3,2,1,321,Promising,0,Low Value
+15018,31,1,80.19,4,2,2,422,Recent Customers,3,Developing
+15019,648,1,6.93,1,2,1,121,Lost,0,Low Value
+15020,153,1,30.32,3,2,1,321,Promising,0,Low Value
+15021,323,2,32.11,2,3,1,231,At Risk,0,Low Value
+15022,421,1,58.67,1,2,2,122,Lost,0,Low Value
+15023,110,1,47.33,3,2,2,322,Promising,0,Low Value
+15024,318,2,211.07999999999998,2,3,3,233,At Risk,1,High Value
+15025,97,1,85.31,3,2,2,322,Promising,0,Low Value
+15026,592,1,288.76,1,2,3,123,Lost,1,High Value
+15027,5,1,289.81,5,2,3,523,Recent Customers,3,Developing
+15028,542,1,2.55,1,2,1,121,Lost,0,Low Value
+15029,20,6,1609.99,5,5,5,555,Champions,2,VIP
+15030,413,1,18.76,1,2,1,121,Lost,0,Low Value
+15031,454,4,263.42,1,4,3,143,Can't Lose Them,1,High Value
+15032,66,8,1701.41,4,5,5,455,Champions,2,VIP
+15033,17,3,79.63,5,4,2,542,Champions,3,Developing
+15034,291,1,7.37,2,2,1,221,Hibernating,0,Low Value
+15035,225,2,59.26,2,3,2,232,At Risk,0,Low Value
+15036,16,8,1829.94,5,5,5,555,Champions,2,VIP
+15037,64,6,621.99,4,5,4,454,Champions,2,VIP
+15038,41,1,3.0300000000000002,4,2,1,421,Recent Customers,0,Low Value
+15039,32,2,198.1,4,3,3,433,Loyal Customers,3,Developing
+15040,206,6,501.29,2,5,4,254,Can't Lose Them,1,High Value
+15041,389,1,9.57,1,2,1,121,Lost,0,Low Value
+15042,370,1,240.26999999999998,1,2,3,123,Lost,1,High Value
+15043,31,1,53.13,4,2,2,422,Recent Customers,3,Developing
+15044,19,4,848.21,5,4,4,544,Champions,2,VIP
+15045,161,1,54.5,3,2,2,322,Promising,0,Low Value
+15046,12,6,1037.2,5,5,5,555,Champions,2,VIP
+15047,60,2,127.35,4,3,2,432,Loyal Customers,3,Developing
+15048,462,2,116.87,1,3,2,132,At Risk,1,High Value
+15049,169,2,135.66,3,3,2,332,Loyal Customers,1,High Value
+15050,20,3,696.72,5,4,4,544,Champions,3,Developing
+15051,203,2,49.71999999999999,2,3,2,232,At Risk,0,Low Value
+15052,15,2,116.74000000000001,5,3,2,532,Loyal Customers,3,Developing
+15053,26,5,893.58,4,4,5,445,Champions,2,VIP
+15054,8,7,1919.22,5,5,5,555,Champions,2,VIP
+15055,12,4,141.99,5,4,2,542,Champions,3,Developing
+15056,75,2,171.73999999999998,3,3,3,333,Loyal Customers,1,High Value
+15057,182,4,577.6500000000001,3,4,4,344,Loyal Customers,1,High Value
+15058,189,1,25.869999999999997,2,2,1,221,Hibernating,0,Low Value
+15059,92,6,278.66,3,5,3,353,Loyal Customers,1,High Value
+15060,470,2,64.0,1,3,2,132,At Risk,0,Low Value
+15061,24,1,27.660000000000004,4,2,1,421,Recent Customers,3,Developing
+15062,498,1,156.59,1,2,3,123,Lost,1,High Value
+15063,55,3,317.59999999999997,4,4,3,443,Champions,1,High Value
+15064,169,3,139.31,3,4,2,342,Loyal Customers,1,High Value
+15065,71,3,96.05000000000001,4,4,2,442,Champions,1,High Value
+15066,96,1,42.01,3,2,1,321,Promising,0,Low Value
+15067,65,5,640.11,4,4,4,444,Champions,2,VIP
+15068,88,5,860.5400000000001,3,4,4,344,Loyal Customers,2,VIP
+15069,77,5,624.13,3,4,4,344,Loyal Customers,2,VIP
+15070,141,2,17.759999999999998,3,3,1,331,Loyal Customers,0,Low Value
+15071,0,5,575.85,5,4,4,544,Champions,2,VIP
+15072,29,5,708.72,4,4,4,444,Champions,2,VIP
+15073,325,1,7.08,2,2,1,221,Hibernating,0,Low Value
+15074,20,6,647.87,5,5,4,554,Champions,2,VIP
+15075,18,3,550.94,5,4,4,544,Champions,3,Developing
+15076,582,1,47.39,1,2,2,122,Lost,0,Low Value
+15077,8,9,2142.63,5,5,5,555,Champions,2,VIP
+15078,43,6,874.9,4,5,5,455,Champions,2,VIP
+15079,42,5,531.95,4,4,4,444,Champions,2,VIP
+15080,36,11,5099.98,4,5,5,455,Champions,2,VIP
+15081,60,1,68.41,4,2,2,422,Recent Customers,0,Low Value
+15082,13,5,523.77,5,4,4,544,Champions,2,VIP
+15083,1,3,494.58000000000004,5,4,4,544,Champions,3,Developing
+15084,669,1,444.31,1,2,4,124,Lost,1,High Value
+15085,292,1,1.82,2,2,1,221,Hibernating,0,Low Value
+15086,7,6,911.72,5,5,5,555,Champions,2,VIP
+15087,274,3,409.65999999999997,2,4,4,244,Can't Lose Them,1,High Value
+15088,459,1,29.160000000000004,1,2,1,121,Lost,0,Low Value
+15089,384,3,383.98,1,4,4,144,Can't Lose Them,1,High Value
+15090,343,5,718.53,2,4,4,244,Can't Lose Them,1,High Value
+15091,83,6,489.76,3,5,4,354,Loyal Customers,2,VIP
+15092,11,3,124.69,5,4,2,542,Champions,3,Developing
+15093,356,1,12.629999999999999,1,2,1,121,Lost,0,Low Value
+15094,237,2,218.28,2,3,3,233,At Risk,1,High Value
+15095,129,1,49.82,3,2,2,322,Promising,0,Low Value
+15096,67,12,1172.16,4,5,5,455,Champions,2,VIP
+15097,86,1,14.97,3,2,1,321,Promising,0,Low Value
+15098,5,4,479.85999999999996,5,4,4,544,Champions,3,Developing
+15099,103,1,103.13,3,2,2,322,Promising,0,Low Value
+15100,476,1,164.44,1,2,3,123,Lost,1,High Value
+15101,388,1,254.12,1,2,3,123,Lost,1,High Value
+15102,118,10,2717.65,3,5,5,355,Loyal Customers,2,VIP
+15103,209,1,28.360000000000003,2,2,1,221,Hibernating,0,Low Value
+15104,205,2,27.11,2,3,1,231,At Risk,0,Low Value
+15105,203,3,249.34,2,4,3,243,Can't Lose Them,1,High Value
+15106,55,9,1239.99,4,5,5,455,Champions,2,VIP
+15107,404,1,406.01,1,2,4,124,Lost,1,High Value
+15108,4,7,802.2,5,5,4,554,Champions,2,VIP
+15109,48,10,998.32,4,5,5,455,Champions,2,VIP
+15110,0,10,1398.58,5,5,5,555,Champions,2,VIP
+15111,2,13,6695.15,5,5,5,555,Champions,2,VIP
+15112,139,8,533.74,3,5,4,354,Loyal Customers,2,VIP
+15113,19,1,31.759999999999998,5,2,1,521,Recent Customers,3,Developing
+15114,39,4,1477.9,4,4,5,445,Champions,2,VIP
+15115,56,5,227.31,4,4,3,443,Champions,1,High Value
+15116,25,7,1079.09,4,5,5,455,Champions,2,VIP
+15117,14,4,2272.4,5,4,5,545,Champions,2,VIP
+15118,162,1,257.88,3,2,3,323,Promising,1,High Value
+15119,518,1,1.56,1,2,1,121,Lost,0,Low Value
+15120,6,14,3577.85,5,5,5,555,Champions,2,VIP
+15121,522,3,462.21000000000004,1,4,4,144,Can't Lose Them,1,High Value
+15122,225,4,305.59,2,4,3,243,Can't Lose Them,1,High Value
+15123,165,1,27.16,3,2,1,321,Promising,0,Low Value
+15124,179,7,710.85,3,5,4,354,Loyal Customers,2,VIP
+15125,85,3,286.21000000000004,3,4,3,343,Loyal Customers,1,High Value
+15126,53,1,582.39,4,2,4,424,Recent Customers,3,Developing
+15127,117,1,78.02,3,2,2,322,Promising,0,Low Value
+15128,40,5,205.61,4,4,3,443,Champions,3,Developing
+15129,193,2,295.84,2,3,3,233,At Risk,1,High Value
+15130,14,7,1013.51,5,5,5,555,Champions,2,VIP
+15131,331,2,188.05,2,3,3,233,At Risk,1,High Value
+15132,439,1,338.55,1,2,3,123,Lost,1,High Value
+15133,189,1,82.41,2,2,2,222,Hibernating,0,Low Value
+15134,155,1,5.0,3,2,1,321,Promising,0,Low Value
+15135,524,1,128.53,1,2,2,122,Lost,0,Low Value
+15136,268,1,3.85,2,2,1,221,Hibernating,0,Low Value
+15137,143,1,15.709999999999999,3,2,1,321,Promising,0,Low Value
+15138,269,3,165.70000000000002,2,4,3,243,Can't Lose Them,1,High Value
+15139,479,1,12.610000000000001,1,2,1,121,Lost,0,Low Value
+15140,213,2,34.24,2,3,1,231,At Risk,0,Low Value
+15141,15,7,1045.58,5,5,5,555,Champions,2,VIP
+15142,48,4,443.15999999999997,4,4,4,444,Champions,1,High Value
+15143,83,5,340.08,3,4,4,344,Loyal Customers,1,High Value
+15144,202,8,1280.6299999999999,2,5,5,255,Can't Lose Them,2,VIP
+15145,5,11,2987.87,5,5,5,555,Champions,2,VIP
+15146,250,1,64.73,2,2,2,222,Hibernating,0,Low Value
+15147,5,2,472.0,5,3,4,534,Loyal Customers,3,Developing
+15148,38,3,785.75,4,4,4,444,Champions,3,Developing
+15149,7,5,1159.59,5,4,5,545,Champions,2,VIP
+15150,346,1,255.55,2,2,3,223,Hibernating,1,High Value
+15151,147,1,11.799999999999999,3,2,1,321,Promising,0,Low Value
+15152,256,3,179.71,2,4,3,243,Can't Lose Them,1,High Value
+15153,122,1,128.63,3,2,2,322,Promising,0,Low Value
+15154,35,4,546.86,4,4,4,444,Champions,2,VIP
+15155,60,4,47.57,4,4,2,442,Champions,3,Developing
+15156,102,2,126.86,3,3,2,332,Loyal Customers,1,High Value
+15157,22,2,19.38,5,3,1,531,Loyal Customers,3,Developing
+15158,113,7,1119.5900000000001,3,5,5,355,Loyal Customers,2,VIP
+15159,82,1,118.42999999999999,3,2,2,322,Promising,0,Low Value
+15160,118,2,140.43,3,3,2,332,Loyal Customers,1,High Value
+15161,26,3,223.58,4,4,3,443,Champions,3,Developing
+15162,307,1,28.02,2,2,1,221,Hibernating,0,Low Value
+15163,7,10,4134.77,5,5,5,555,Champions,2,VIP
+15164,80,7,1211.81,3,5,5,355,Loyal Customers,2,VIP
+15165,545,2,194.24999999999997,1,3,3,133,At Risk,1,High Value
+15166,21,7,2568.94,5,5,5,555,Champions,2,VIP
+15167,187,2,89.32,2,3,2,232,At Risk,1,High Value
+15168,341,2,68.78,2,3,2,232,At Risk,0,Low Value
+15169,31,5,1131.3,4,5,5,455,Champions,2,VIP
+15170,185,1,153.84,3,2,3,323,Promising,1,High Value
+15171,12,11,1395.38,5,5,5,555,Champions,2,VIP
+15172,32,6,833.72,4,5,4,454,Champions,2,VIP
+15173,139,2,53.019999999999996,3,3,2,332,Loyal Customers,0,Low Value
+15174,322,2,595.61,2,3,4,234,At Risk,1,High Value
+15175,32,3,265.35,4,4,3,443,Champions,3,Developing
+15176,6,7,2243.28,5,5,5,555,Champions,2,VIP
+15177,3,9,1913.91,5,5,5,555,Champions,2,VIP
+15178,1,2,15.41,5,3,1,531,Loyal Customers,3,Developing
+15179,5,2,972.6700000000001,5,3,5,535,Loyal Customers,3,Developing
+15180,6,6,735.39,5,5,4,554,Champions,2,VIP
+15181,81,1,57.410000000000004,3,2,2,322,Promising,0,Low Value
+15182,277,1,119.16,2,2,2,222,Hibernating,0,Low Value
+15183,46,5,883.31,4,5,5,455,Champions,2,VIP
+15184,46,6,1737.7,4,5,5,455,Champions,2,VIP
+15185,243,2,13.57,2,3,1,231,At Risk,0,Low Value
+15186,85,3,67.63,3,4,2,342,Loyal Customers,1,High Value
+15187,465,1,22.72,1,2,1,121,Lost,0,Low Value
+15188,31,3,964.59,4,4,5,445,Champions,3,Developing
+15189,25,5,678.38,4,5,4,454,Champions,2,VIP
+15190,91,2,430.34000000000003,3,3,4,334,Loyal Customers,1,High Value
+15191,5,3,194.9,5,4,3,543,Champions,3,Developing
+15192,259,1,20.34,2,2,1,221,Hibernating,0,Low Value
+15193,566,1,7.050000000000001,1,2,1,121,Lost,0,Low Value
+15194,23,3,494.76,4,4,4,444,Champions,3,Developing
+15195,405,1,154.93,1,2,3,123,Lost,1,High Value
+15196,222,1,37.8,2,2,1,221,Hibernating,0,Low Value
+15197,12,10,3522.96,5,5,5,555,Champions,2,VIP
+15198,538,1,14.92,1,2,1,121,Lost,0,Low Value
+15199,108,2,24.89,3,3,1,331,Loyal Customers,0,Low Value
+15200,176,1,21.150000000000002,3,2,1,321,Promising,0,Low Value
+15201,576,1,8.83,1,2,1,121,Lost,0,Low Value
+15202,24,1,73.79,4,2,2,422,Recent Customers,3,Developing
+15203,168,1,316.40000000000003,3,2,3,323,Promising,1,High Value
+15204,47,1,34.47,4,2,1,421,Recent Customers,0,Low Value
+15205,36,1,10.709999999999999,4,2,1,421,Recent Customers,0,Low Value
+15206,152,1,1.0,3,2,1,321,Promising,0,Low Value
+15207,61,4,777.25,4,4,4,444,Champions,2,VIP
+15208,447,2,290.21999999999997,1,3,3,133,At Risk,1,High Value
+15209,284,2,187.09000000000003,2,3,3,233,At Risk,1,High Value
+15210,13,1,38.8,5,2,1,521,Recent Customers,3,Developing
+15211,4,7,2223.81,5,5,5,555,Champions,2,VIP
+15212,197,1,4.49,2,2,1,221,Hibernating,0,Low Value
+15213,173,11,3244.51,3,5,5,355,Loyal Customers,2,VIP
+15214,15,18,5247.22,5,5,5,555,Champions,2,VIP
+15215,207,2,39.51,2,3,1,231,At Risk,0,Low Value
+15216,19,4,1592.1899999999998,5,4,5,545,Champions,2,VIP
+15217,118,8,701.29,3,5,4,354,Loyal Customers,2,VIP
+15218,270,1,36.08,2,2,1,221,Hibernating,0,Low Value
+15219,73,8,988.4,4,5,5,455,Champions,2,VIP
+15220,339,2,123.35,2,3,2,232,At Risk,1,High Value
+15221,318,1,78.98,2,2,2,222,Hibernating,0,Low Value
+15222,97,2,352.33,3,3,4,334,Loyal Customers,1,High Value
+15223,293,1,20.24,2,2,1,221,Hibernating,0,Low Value
+15224,434,2,260.43,1,3,3,133,At Risk,1,High Value
+15225,158,3,438.64000000000004,3,4,4,344,Loyal Customers,1,High Value
+15226,554,1,25.55,1,2,1,121,Lost,0,Low Value
+15227,22,2,453.69,5,3,4,534,Loyal Customers,3,Developing
+15228,211,2,383.25,2,3,4,234,At Risk,1,High Value
+15229,10,3,160.73,5,4,3,543,Champions,3,Developing
+15230,30,8,1431.91,4,5,5,455,Champions,2,VIP
+15231,19,7,662.65,5,5,4,554,Champions,2,VIP
+15232,601,2,154.76,1,3,3,133,At Risk,1,High Value
+15233,11,11,1296.89,5,5,5,555,Champions,2,VIP
+15234,42,3,138.25,4,4,2,442,Champions,3,Developing
+15235,56,7,1005.73,4,5,5,455,Champions,2,VIP
+15236,222,1,268.5,2,2,3,223,Hibernating,1,High Value
+15237,465,1,342.23,1,2,4,124,Lost,1,High Value
+15238,358,1,5.96,1,2,1,121,Lost,0,Low Value
+15239,218,1,12.940000000000001,2,2,1,221,Hibernating,0,Low Value
+15240,83,1,332.82,3,2,3,323,Promising,1,High Value
+15241,7,4,1072.8799999999999,5,4,5,545,Champions,2,VIP
+15242,224,1,104.86,2,2,2,222,Hibernating,0,Low Value
+15243,73,4,203.0,4,4,3,443,Champions,1,High Value
+15244,353,3,292.57000000000005,2,4,3,243,Can't Lose Them,1,High Value
+15245,103,1,3.44,3,2,1,321,Promising,0,Low Value
+15246,34,1,37.11,4,2,1,421,Recent Customers,3,Developing
+15247,203,1,44.06,2,2,1,221,Hibernating,0,Low Value
+15248,210,1,41.34,2,2,1,221,Hibernating,0,Low Value
+15249,445,1,36.49,1,2,1,121,Lost,0,Low Value
+15250,181,1,50.36000000000001,3,2,2,322,Promising,0,Low Value
+15251,56,2,255.03,4,3,3,433,Loyal Customers,3,Developing
+15252,693,1,18.09,1,2,1,121,Lost,0,Low Value
+15253,398,2,1179.2,1,3,5,135,At Risk,1,High Value
+15254,155,9,1807.22,3,5,5,355,Loyal Customers,2,VIP
+15255,5,3,576.79,5,4,4,544,Champions,3,Developing
+15256,223,1,260.85,2,2,3,223,Hibernating,1,High Value
+15257,265,1,208.38,2,2,3,223,Hibernating,1,High Value
+15258,63,3,89.89,4,4,2,442,Champions,3,Developing
+15259,500,2,463.56,1,3,4,134,At Risk,1,High Value
+15260,96,5,851.77,3,5,4,354,Loyal Customers,2,VIP
+15261,336,3,177.17000000000002,2,4,3,243,Can't Lose Them,1,High Value
+15262,273,3,186.98,2,4,3,243,Can't Lose Them,1,High Value
+15263,25,2,333.53,4,3,3,433,Loyal Customers,3,Developing
+15264,472,4,114.65,1,4,2,142,Can't Lose Them,1,High Value
+15265,3,2,35.1,5,3,1,531,Loyal Customers,3,Developing
+15266,297,1,26.65,2,2,1,221,Hibernating,0,Low Value
+15267,391,4,342.37,1,4,4,144,Can't Lose Them,1,High Value
+15268,340,2,32.75,2,3,1,231,At Risk,0,Low Value
+15269,510,1,55.78,1,2,2,122,Lost,0,Low Value
+15270,337,5,1482.23,2,5,5,255,Can't Lose Them,1,High Value
+15271,46,3,479.54,4,4,4,444,Champions,3,Developing
+15272,231,1,51.04,2,2,2,222,Hibernating,0,Low Value
+15273,45,4,204.92,4,4,3,443,Champions,3,Developing
+15274,388,3,198.67,1,4,3,143,Can't Lose Them,1,High Value
+15275,21,9,2598.12,5,5,5,555,Champions,2,VIP
+15276,12,5,2136.2000000000003,5,5,5,555,Champions,2,VIP
+15277,93,9,1082.39,3,5,5,355,Loyal Customers,2,VIP
+15278,75,4,296.43,3,4,3,343,Loyal Customers,1,High Value
+15279,229,1,16.38,2,2,1,221,Hibernating,0,Low Value
+15280,80,2,122.16999999999999,3,3,2,332,Loyal Customers,1,High Value
+15281,211,2,499.56,2,3,4,234,At Risk,1,High Value
+15282,3,1,18.84,5,2,1,521,Recent Customers,3,Developing
+15283,221,1,3.53,2,2,1,221,Hibernating,0,Low Value
+15284,18,8,1090.38,5,5,5,555,Champions,2,VIP
+15285,86,8,824.5400000000001,3,5,4,354,Loyal Customers,2,VIP
+15286,43,2,87.68,4,3,2,432,Loyal Customers,3,Developing
+15287,68,5,300.46999999999997,4,5,3,453,Champions,1,High Value
+15288,564,3,274.16,1,4,3,143,Can't Lose Them,1,High Value
+15289,110,3,105.89,3,4,2,342,Loyal Customers,1,High Value
+15290,475,3,470.41,1,4,4,144,Can't Lose Them,1,High Value
+15291,335,4,325.4,2,4,3,243,Can't Lose Them,1,High Value
+15292,155,9,1322.94,3,5,5,355,Loyal Customers,2,VIP
+15293,3,4,1527.86,5,4,5,545,Champions,2,VIP
+15294,363,3,27.66,1,4,1,141,Can't Lose Them,0,Low Value
+15295,34,1,159.5,4,2,3,423,Recent Customers,3,Developing
+15296,131,2,301.89,3,3,3,333,Loyal Customers,1,High Value
+15297,132,13,5531.21,3,5,5,355,Loyal Customers,2,VIP
+15298,2,5,773.37,5,5,4,554,Champions,2,VIP
+15299,105,4,703.38,3,4,4,344,Loyal Customers,1,High Value
+15300,227,1,24.62,2,2,1,221,Hibernating,0,Low Value
+15301,400,2,633.25,1,3,4,134,At Risk,1,High Value
+15302,371,1,47.64,1,2,2,122,Lost,0,Low Value
+15303,475,1,128.88,1,2,2,122,Lost,0,Low Value
+15304,211,7,1420.05,2,5,5,255,Can't Lose Them,2,VIP
+15305,88,5,788.63,3,5,4,354,Loyal Customers,2,VIP
+15306,38,1,121.81,4,2,2,422,Recent Customers,3,Developing
+15307,128,2,71.21000000000001,3,3,2,332,Loyal Customers,1,High Value
+15308,150,2,426.94,3,3,4,334,Loyal Customers,1,High Value
+15309,4,4,254.45000000000002,5,4,3,543,Champions,3,Developing
+15310,71,3,238.82,4,4,3,443,Champions,1,High Value
+15311,276,3,454.25,2,4,4,244,Can't Lose Them,1,High Value
+15312,195,1,57.470000000000006,2,2,2,222,Hibernating,0,Low Value
+15313,38,2,78.77,4,3,2,432,Loyal Customers,3,Developing
+15314,29,5,501.65,4,5,4,454,Champions,2,VIP
+15315,6,2,243.68,5,3,3,533,Loyal Customers,3,Developing
+15316,137,1,116.69,3,2,2,322,Promising,0,Low Value
+15317,200,1,81.82000000000001,2,2,2,222,Hibernating,0,Low Value
+15318,218,1,26.54,2,2,1,221,Hibernating,0,Low Value
+15319,67,3,700.76,4,4,4,444,Champions,1,High Value
+15320,250,2,259.74,2,3,3,233,At Risk,1,High Value
+15321,252,1,39.14,2,2,1,221,Hibernating,0,Low Value
+15322,273,4,564.36,2,4,4,244,Can't Lose Them,1,High Value
+15323,364,1,20.150000000000002,1,2,1,121,Lost,0,Low Value
+15324,467,1,450.72,1,2,4,124,Lost,1,High Value
+15325,21,11,1517.3899999999999,5,5,5,555,Champions,2,VIP
+15326,310,1,31.73,2,2,1,221,Hibernating,0,Low Value
+15327,12,2,22.23,5,3,1,531,Loyal Customers,3,Developing
+15328,360,1,48.489999999999995,1,2,2,122,Lost,0,Low Value
+15329,29,3,575.04,4,4,4,444,Champions,3,Developing
+15330,38,3,330.03000000000003,4,4,3,443,Champions,3,Developing
+15331,19,2,66.64,5,3,2,532,Loyal Customers,3,Developing
+15332,15,9,1357.77,5,5,5,555,Champions,2,VIP
+15333,243,1,32.13,2,2,1,221,Hibernating,0,Low Value
+15334,354,1,11.72,1,2,1,121,Lost,0,Low Value
+15335,49,2,951.9699999999999,4,3,5,435,Loyal Customers,1,High Value
+15336,98,2,10.71,3,3,1,331,Loyal Customers,0,Low Value
+15337,332,1,9.83,2,2,1,221,Hibernating,0,Low Value
+15338,316,2,151.7,2,3,3,233,At Risk,1,High Value
+15339,22,1,78.25,5,2,2,522,Recent Customers,3,Developing
+15340,35,7,893.14,4,5,5,455,Champions,2,VIP
+15341,4,7,1500.16,5,5,5,555,Champions,2,VIP
+15342,236,3,352.09,2,4,4,244,Can't Lose Them,1,High Value
+15343,425,3,573.75,1,4,4,144,Can't Lose Them,1,High Value
+15344,264,2,281.05,2,3,3,233,At Risk,1,High Value
+15345,267,1,4.05,2,2,1,221,Hibernating,0,Low Value
+15346,34,5,965.77,4,5,5,455,Champions,2,VIP
+15347,81,1,1.18,3,2,1,321,Promising,0,Low Value
+15348,109,3,1193.92,3,4,5,345,Loyal Customers,1,High Value
+15349,8,6,512.75,5,5,4,554,Champions,2,VIP
+15350,245,1,14.57,2,2,1,221,Hibernating,0,Low Value
+15351,56,3,248.07,4,4,3,443,Champions,1,High Value
+15352,474,3,164.04999999999998,1,4,3,143,Can't Lose Them,1,High Value
+15353,16,8,1278.26,5,5,5,555,Champions,2,VIP
+15354,461,2,684.74,1,3,4,134,At Risk,1,High Value
+15355,389,6,687.51,1,5,4,154,Can't Lose Them,1,High Value
+15356,213,1,7.109999999999999,2,2,1,221,Hibernating,0,Low Value
+15357,294,1,60.52,2,2,2,222,Hibernating,0,Low Value
+15358,66,2,385.95,4,3,4,434,Loyal Customers,1,High Value
+15359,245,3,142.53,2,4,2,242,Can't Lose Them,1,High Value
+15360,124,2,336.89,3,3,3,333,Loyal Customers,1,High Value
+15361,10,6,705.01,5,5,4,554,Champions,2,VIP
+15362,389,1,22.42,1,2,1,121,Lost,0,Low Value
+15363,204,1,1.6,2,2,1,221,Hibernating,0,Low Value
+15364,47,5,1247.92,4,5,5,455,Champions,2,VIP
+15365,15,6,1364.03,5,5,5,555,Champions,2,VIP
+15366,127,1,35.699999999999996,3,2,1,321,Promising,0,Low Value
+15367,363,3,758.96,1,4,4,144,Can't Lose Them,1,High Value
+15368,81,9,1258.57,3,5,5,355,Loyal Customers,2,VIP
+15369,91,4,207.83999999999997,3,4,3,343,Loyal Customers,1,High Value
+15370,43,2,129.48,4,3,2,432,Loyal Customers,3,Developing
+15371,357,1,162.32999999999998,1,2,3,123,Lost,1,High Value
+15372,204,2,167.67000000000002,2,3,3,233,At Risk,1,High Value
+15373,174,2,50.81,3,3,2,332,Loyal Customers,0,Low Value
+15374,85,2,393.01,3,3,4,334,Loyal Customers,1,High Value
+15375,14,1,13.85,5,2,1,521,Recent Customers,3,Developing
+15376,498,1,27.5,1,2,1,121,Lost,0,Low Value
+15377,186,1,7.55,3,2,1,321,Promising,0,Low Value
+15378,56,4,970.28,4,4,5,445,Champions,2,VIP
+15379,601,2,68.28999999999999,1,3,2,132,At Risk,0,Low Value
+15380,24,13,4323.48,4,5,5,455,Champions,2,VIP
+15381,185,2,59.04,3,3,2,332,Loyal Customers,0,Low Value
+15382,524,1,246.42,1,2,3,123,Lost,1,High Value
+15383,22,2,57.07,5,3,2,532,Loyal Customers,3,Developing
+15384,343,3,378.92,2,4,4,244,Can't Lose Them,1,High Value
+15385,256,3,171.35,2,4,3,243,Can't Lose Them,1,High Value
+15386,94,1,404.78,3,2,4,324,Promising,1,High Value
+15387,8,1,56.87,5,2,2,522,Recent Customers,3,Developing
+15388,185,2,12.34,3,3,1,331,Loyal Customers,0,Low Value
+15389,1,2,319.05,5,3,3,533,Loyal Customers,3,Developing
+15390,648,1,251.61999999999998,1,2,3,123,Lost,1,High Value
+15391,41,8,700.4200000000001,4,5,4,454,Champions,2,VIP
+15392,493,1,1.5,1,2,1,121,Lost,0,Low Value
+15393,24,2,556.78,4,3,4,434,Loyal Customers,3,Developing
+15394,28,4,825.19,4,4,4,444,Champions,2,VIP
+15395,257,1,80.5,2,2,2,222,Hibernating,0,Low Value
+15396,329,1,163.98000000000002,2,2,3,223,Hibernating,1,High Value
+15397,235,1,261.43,2,2,3,223,Hibernating,1,High Value
+15398,239,3,252.41,2,4,3,243,Can't Lose Them,1,High Value
+15399,154,1,13.42,3,2,1,321,Promising,0,Low Value
+15400,16,7,1004.53,5,5,5,555,Champions,2,VIP
+15401,284,1,36.57,2,2,1,221,Hibernating,0,Low Value
+15402,132,8,1094.32,3,5,5,355,Loyal Customers,2,VIP
+15403,77,3,472.36,3,4,4,344,Loyal Customers,1,High Value
+15404,66,5,1551.61,4,5,5,455,Champions,2,VIP
+15405,285,1,84.83999999999999,2,2,2,222,Hibernating,0,Low Value
+15406,28,2,266.67999999999995,4,3,3,433,Loyal Customers,3,Developing
+15407,87,3,1180.31,3,4,5,345,Loyal Customers,1,High Value
+15408,31,2,67.64,4,3,2,432,Loyal Customers,3,Developing
+15409,172,4,405.53,3,4,4,344,Loyal Customers,1,High Value
+15410,4,5,622.04,5,5,4,554,Champions,2,VIP
+15411,24,4,807.5,4,4,4,444,Champions,2,VIP
+15412,320,1,10.44,2,2,1,221,Hibernating,0,Low Value
+15413,298,2,113.29,2,3,2,232,At Risk,1,High Value
+15414,362,5,265.67,1,5,3,153,Can't Lose Them,1,High Value
+15415,178,1,59.72,3,2,2,322,Promising,0,Low Value
+15416,52,3,167.58,4,4,3,443,Champions,3,Developing
+15417,369,4,148.98000000000002,1,4,3,143,Can't Lose Them,1,High Value
+15418,578,1,282.57,1,2,3,123,Lost,1,High Value
+15419,627,1,89.94,1,2,2,122,Lost,0,Low Value
+15420,1,3,981.4699999999999,5,4,5,545,Champions,3,Developing
+15421,34,4,206.69,4,4,3,443,Champions,3,Developing
+15422,388,5,894.8199999999999,1,5,5,155,Can't Lose Them,1,High Value
+15423,40,4,135.10999999999999,4,4,2,442,Champions,3,Developing
+15424,100,2,539.22,3,3,4,334,Loyal Customers,1,High Value
+15425,110,1,139.32,3,2,2,322,Promising,1,High Value
+15426,127,5,361.45,3,5,4,354,Loyal Customers,1,High Value
+15427,449,1,36.510000000000005,1,2,1,121,Lost,0,Low Value
+15428,3,8,2471.81,5,5,5,555,Champions,2,VIP
+15429,113,2,44.78,3,3,1,331,Loyal Customers,0,Low Value
+15430,412,1,91.18,1,2,2,122,Lost,0,Low Value
+15431,121,1,215.51000000000002,3,2,3,323,Promising,1,High Value
+15432,47,4,183.46,4,4,3,443,Champions,3,Developing
+15433,96,1,44.28,3,2,1,321,Promising,0,Low Value
+15434,55,2,358.65999999999997,4,3,4,434,Loyal Customers,3,Developing
+15435,154,3,220.54000000000002,3,4,3,343,Loyal Customers,1,High Value
+15436,74,1,261.41,4,2,3,423,Recent Customers,1,High Value
+15437,243,1,24.11,2,2,1,221,Hibernating,0,Low Value
+15438,94,1,1.82,3,2,1,321,Promising,0,Low Value
+15439,15,4,19.509999999999998,5,4,1,541,Champions,3,Developing
+15440,243,1,2.18,2,2,1,221,Hibernating,0,Low Value
+15441,517,3,417.51,1,4,4,144,Can't Lose Them,1,High Value
+15442,130,6,1420.5,3,5,5,355,Loyal Customers,2,VIP
+15443,9,10,4015.31,5,5,5,555,Champions,2,VIP
+15444,342,1,204.92,2,2,3,223,Hibernating,1,High Value
+15445,53,4,318.65000000000003,4,4,3,443,Champions,1,High Value
+15446,344,2,79.91999999999999,2,3,2,232,At Risk,1,High Value
+15447,248,2,523.88,2,3,4,234,At Risk,1,High Value
+15448,428,1,234.87,1,2,3,123,Lost,1,High Value
+15449,5,5,409.22,5,5,4,554,Champions,2,VIP
+15450,120,2,192.86,3,3,3,333,Loyal Customers,1,High Value
+15451,0,4,854.26,5,4,4,544,Champions,2,VIP
+15452,517,1,480.34000000000003,1,2,4,124,Lost,1,High Value
+15453,117,1,9.18,3,2,1,321,Promising,0,Low Value
+15454,160,5,193.25,3,5,3,353,Loyal Customers,1,High Value
+15455,272,2,104.47000000000001,2,3,2,232,At Risk,1,High Value
+15456,140,1,3.54,3,2,1,321,Promising,0,Low Value
+15457,274,2,145.73,2,3,3,233,At Risk,1,High Value
+15458,81,4,183.06,3,4,3,343,Loyal Customers,1,High Value
+15459,655,1,7.66,1,2,1,121,Lost,0,Low Value
+15460,635,2,362.58,1,3,4,134,At Risk,1,High Value
+15461,384,2,75.42,1,3,2,132,At Risk,1,High Value
+15462,6,2,70.61,5,3,2,532,Loyal Customers,3,Developing
+15463,208,2,77.03,2,3,2,232,At Risk,1,High Value
+15464,174,1,19.43,3,2,1,321,Promising,0,Low Value
+15465,31,2,60.269999999999996,4,3,2,432,Loyal Customers,3,Developing
+15466,237,2,134.4,2,3,2,232,At Risk,1,High Value
+15467,210,1,247.1,2,2,3,223,Hibernating,1,High Value
+15468,7,22,6171.07,5,5,5,555,Champions,2,VIP
+15469,7,12,4032.59,5,5,5,555,Champions,2,VIP
+15470,310,1,78.47999999999999,2,2,2,222,Hibernating,0,Low Value
+15471,5,7,3460.66,5,5,5,555,Champions,2,VIP
+15472,43,1,4.9399999999999995,4,2,1,421,Recent Customers,0,Low Value
+15473,1,1,0.7,5,2,1,521,Recent Customers,3,Developing
+15474,22,6,1215.94,5,5,5,555,Champions,2,VIP
+15475,652,1,167.70000000000002,1,2,3,123,Lost,1,High Value
+15476,8,9,1654.64,5,5,5,555,Champions,2,VIP
+15477,316,1,60.98,2,2,2,222,Hibernating,0,Low Value
+15478,28,6,425.14,4,5,4,454,Champions,2,VIP
+15479,5,4,513.05,5,4,4,544,Champions,3,Developing
+15480,130,6,912.93,3,5,5,355,Loyal Customers,2,VIP
+15481,153,5,524.37,3,5,4,354,Loyal Customers,1,High Value
+15482,175,1,185.55999999999997,3,2,3,323,Promising,1,High Value
+15483,8,6,1169.01,5,5,5,555,Champions,2,VIP
+15484,254,1,3.8,2,2,1,221,Hibernating,0,Low Value
+15485,12,6,430.19,5,5,4,554,Champions,2,VIP
+15486,361,1,95.96000000000001,1,2,2,122,Lost,0,Low Value
+15487,6,2,77.22,5,3,2,532,Loyal Customers,3,Developing
+15488,540,2,4.59,1,3,1,131,At Risk,0,Low Value
+15489,77,5,79.4,3,5,2,352,Loyal Customers,1,High Value
+15490,103,1,30.68,3,2,1,321,Promising,0,Low Value
+15491,121,2,92.92999999999999,3,3,2,332,Loyal Customers,1,High Value
+15492,164,4,629.77,3,4,4,344,Loyal Customers,1,High Value
+15493,308,3,198.53,2,4,3,243,Can't Lose Them,1,High Value
+15494,5,3,379.48,5,4,4,544,Champions,3,Developing
+15495,192,4,274.95,2,4,3,243,Can't Lose Them,1,High Value
+15496,281,1,5.5200000000000005,2,2,1,221,Hibernating,0,Low Value
+15497,258,2,33.230000000000004,2,3,1,231,At Risk,0,Low Value
+15498,19,11,4950.62,5,5,5,555,Champions,2,VIP
+15499,244,1,27.220000000000002,2,2,1,221,Hibernating,0,Low Value
+15500,97,7,1623.35,3,5,5,355,Loyal Customers,2,VIP
+15501,11,4,316.1,5,4,3,543,Champions,3,Developing
+15502,141,3,732.21,3,4,4,344,Loyal Customers,1,High Value
+15503,369,1,0.95,1,2,1,121,Lost,0,Low Value
+15504,52,1,10.620000000000001,4,2,1,421,Recent Customers,0,Low Value
+15505,186,1,36.39,2,2,1,221,Hibernating,0,Low Value
+15506,74,2,94.61,4,3,2,432,Loyal Customers,1,High Value
+15507,24,7,1189.51,4,5,5,455,Champions,2,VIP
+15508,164,1,26.759999999999998,3,2,1,321,Promising,0,Low Value
+15509,12,8,756.43,5,5,4,554,Champions,2,VIP
+15510,82,3,281.73,3,4,3,343,Loyal Customers,1,High Value
+15511,80,1,40.5,3,2,1,321,Promising,0,Low Value
+15512,111,2,87.46,3,3,2,332,Loyal Customers,1,High Value
+15513,300,1,16.16,2,2,1,221,Hibernating,0,Low Value
+15514,62,8,1423.81,4,5,5,455,Champions,2,VIP
+15515,63,2,61.42,4,3,2,432,Loyal Customers,3,Developing
+15516,73,4,822.3199999999999,4,4,4,444,Champions,1,High Value
+15517,182,6,524.4100000000001,3,5,4,354,Loyal Customers,1,High Value
+15518,71,2,51.03,4,3,2,432,Loyal Customers,0,Low Value
+15519,285,1,48.62,2,2,2,222,Hibernating,0,Low Value
+15520,85,3,564.79,3,4,4,344,Loyal Customers,1,High Value
+15521,54,1,2.08,4,2,1,421,Recent Customers,0,Low Value
+15522,6,5,1114.8500000000001,5,5,5,555,Champions,2,VIP
+15523,240,1,13.85,2,2,1,221,Hibernating,0,Low Value
+15524,49,1,204.46,4,2,3,423,Recent Customers,3,Developing
+15525,195,1,238.22,2,2,3,223,Hibernating,1,High Value
+15526,229,1,5.15,2,2,1,221,Hibernating,0,Low Value
+15527,329,1,38.88,2,2,1,221,Hibernating,0,Low Value
+15528,17,6,817.53,5,5,4,554,Champions,2,VIP
+15529,40,1,53.88,4,2,2,422,Recent Customers,3,Developing
+15530,297,3,335.65,2,4,3,243,Can't Lose Them,1,High Value
+15531,211,8,516.0699999999999,2,5,4,254,Can't Lose Them,2,VIP
+15532,76,1,80.43,3,2,2,322,Promising,0,Low Value
+15533,378,1,54.4,1,2,2,122,Lost,0,Low Value
+15534,347,1,6.11,2,2,1,221,Hibernating,0,Low Value
+15535,13,1,31.94,5,2,1,521,Recent Customers,3,Developing
+15536,57,1,394.60999999999996,4,2,4,424,Recent Customers,3,Developing
+15537,333,3,236.32,2,4,3,243,Can't Lose Them,1,High Value
+15538,340,1,93.99000000000001,2,2,2,222,Hibernating,0,Low Value
+15539,197,1,207.9,2,2,3,223,Hibernating,1,High Value
+15540,35,6,2035.26,4,5,5,455,Champions,2,VIP
+15541,204,6,1627.18,2,5,5,255,Can't Lose Them,2,VIP
+15542,89,1,92.77999999999999,3,2,2,322,Promising,0,Low Value
+15543,419,1,99.1,1,2,2,122,Lost,0,Low Value
+15544,8,1,59.489999999999995,5,2,2,522,Recent Customers,3,Developing
+15545,174,1,238.85,3,2,3,323,Promising,1,High Value
+15546,25,2,147.12,4,3,3,433,Loyal Customers,3,Developing
+15547,134,1,225.44,3,2,3,323,Promising,1,High Value
+15548,214,3,354.9,2,4,4,244,Can't Lose Them,1,High Value
+15549,41,9,1378.3700000000001,4,5,5,455,Champions,2,VIP
+15550,367,1,259.45,1,2,3,123,Lost,1,High Value
+15551,368,4,546.5500000000001,1,4,4,144,Can't Lose Them,1,High Value
+15552,508,1,92.97,1,2,2,122,Lost,0,Low Value
+15553,22,6,625.27,5,5,4,554,Champions,2,VIP
+15554,496,1,46.22,1,2,2,122,Lost,0,Low Value
+15555,19,5,348.05,5,5,4,554,Champions,2,VIP
+15556,325,4,533.83,2,4,4,244,Can't Lose Them,1,High Value
+15557,15,19,5765.5,5,5,5,555,Champions,2,VIP
+15558,25,3,209.82,4,4,3,443,Champions,3,Developing
+15559,25,1,112.81,4,2,2,422,Recent Customers,3,Developing
+15560,20,2,322.85,5,3,3,533,Loyal Customers,3,Developing
+15561,5,3,120.72,5,4,2,542,Champions,3,Developing
+15562,55,1,4.18,4,2,1,421,Recent Customers,0,Low Value
+15563,413,1,43.61,1,2,1,121,Lost,0,Low Value
+15564,19,5,1887.72,5,5,5,555,Champions,2,VIP
+15565,147,1,301.72,3,2,3,323,Promising,1,High Value
+15566,82,5,192.51000000000002,3,5,3,353,Loyal Customers,1,High Value
+15567,392,1,4.96,1,2,1,121,Lost,0,Low Value
+15568,155,1,80.18,3,2,2,322,Promising,0,Low Value
+15569,28,5,308.85,4,5,3,453,Champions,2,VIP
+15570,87,7,1193.2,3,5,5,355,Loyal Customers,2,VIP
+15571,26,9,817.77,4,5,4,454,Champions,2,VIP
+15572,204,1,122.33999999999999,2,2,2,222,Hibernating,0,Low Value
+15573,578,1,282.62,1,2,3,123,Lost,1,High Value
+15574,155,1,344.94,3,2,4,324,Promising,1,High Value
+15575,4,3,1041.68,5,4,5,545,Champions,3,Developing
+15576,29,6,1298.85,4,5,5,455,Champions,2,VIP
+15577,74,11,787.74,4,5,4,454,Champions,2,VIP
+15578,229,1,142.85000000000002,2,2,2,222,Hibernating,0,Low Value
+15579,96,1,128.45,3,2,2,322,Promising,0,Low Value
+15580,42,2,24.47,4,3,1,431,Loyal Customers,3,Developing
+15581,60,1,47.57,4,2,2,422,Recent Customers,0,Low Value
+15582,248,1,26.54,2,2,1,221,Hibernating,0,Low Value
+15583,39,5,576.86,4,5,4,454,Champions,2,VIP
+15584,341,1,81.8,2,2,2,222,Hibernating,0,Low Value
+15585,213,5,273.87,2,5,3,253,Can't Lose Them,1,High Value
+15586,152,1,42.08,3,2,1,321,Promising,0,Low Value
+15587,378,1,9.4,1,2,1,121,Lost,0,Low Value
+15588,27,10,2730.18,4,5,5,455,Champions,2,VIP
+15589,186,1,87.03999999999999,2,2,2,222,Hibernating,0,Low Value
+15590,29,9,2970.8,4,5,5,455,Champions,2,VIP
+15591,40,1,3.8,4,2,1,421,Recent Customers,0,Low Value
+15592,27,4,1166.3799999999999,4,4,5,445,Champions,2,VIP
+15593,15,9,1601.22,5,5,5,555,Champions,2,VIP
+15594,11,8,4075.44,5,5,5,555,Champions,2,VIP
+15595,35,5,738.41,4,5,4,454,Champions,2,VIP
+15596,531,1,330.65000000000003,1,2,3,123,Lost,1,High Value
+15597,201,2,9.82,2,3,1,231,At Risk,0,Low Value
+15598,57,3,391.94,4,4,4,444,Champions,1,High Value
+15599,426,1,9.12,1,2,1,121,Lost,0,Low Value
+15600,456,1,231.43,1,2,3,123,Lost,1,High Value
+15601,60,6,738.46,4,5,4,454,Champions,2,VIP
+15602,368,3,441.58,1,4,4,144,Can't Lose Them,1,High Value
+15603,5,1,209.41,5,2,3,523,Recent Customers,3,Developing
+15604,465,1,74.73,1,2,2,122,Lost,0,Low Value
+15605,407,1,102.77,1,2,2,122,Lost,0,Low Value
+15606,268,3,263.15999999999997,2,4,3,243,Can't Lose Them,1,High Value
+15607,13,1,436.02,5,2,4,524,Recent Customers,3,Developing
+15608,74,3,528.2,4,4,4,444,Champions,1,High Value
+15609,575,1,81.98,1,2,2,122,Lost,0,Low Value
+15610,296,1,44.45,2,2,1,221,Hibernating,0,Low Value
+15611,253,2,158.57,2,3,3,233,At Risk,1,High Value
+15612,13,17,5151.75,5,5,5,555,Champions,2,VIP
+15613,3,7,1010.72,5,5,5,555,Champions,2,VIP
+15614,4,9,5110.18,5,5,5,555,Champions,2,VIP
+15615,24,9,1347.46,4,5,5,455,Champions,2,VIP
+15616,9,14,3602.89,5,5,5,555,Champions,2,VIP
+15617,123,1,2.49,3,2,1,321,Promising,0,Low Value
+15618,220,1,0.83,2,2,1,221,Hibernating,0,Low Value
+15619,335,1,446.3,2,2,4,224,Hibernating,1,High Value
+15620,213,1,3.35,2,2,1,221,Hibernating,0,Low Value
+15621,18,14,7094.84,5,5,5,555,Champions,2,VIP
+15622,216,1,55.06,2,2,2,222,Hibernating,0,Low Value
+15623,81,9,3672.79,3,5,5,355,Loyal Customers,2,VIP
+15624,336,1,8.19,2,2,1,221,Hibernating,0,Low Value
+15625,4,9,2342.52,5,5,5,555,Champions,2,VIP
+15626,323,1,3.57,2,2,1,221,Hibernating,0,Low Value
+15627,636,1,34.08,1,2,1,121,Lost,0,Low Value
+15628,7,4,274.93,5,4,3,543,Champions,3,Developing
+15629,18,3,248.78,5,4,3,543,Champions,3,Developing
+15630,46,3,215.62,4,4,3,443,Champions,3,Developing
+15631,176,8,640.11,3,5,4,354,Loyal Customers,2,VIP
+15632,66,2,110.12,4,3,2,432,Loyal Customers,3,Developing
+15633,486,5,166.91,1,5,3,153,Can't Lose Them,1,High Value
+15634,210,3,32.980000000000004,2,4,1,241,Can't Lose Them,0,Low Value
+15635,359,2,30.05,1,3,1,131,At Risk,0,Low Value
+15636,170,3,203.38,3,4,3,343,Loyal Customers,1,High Value
+15637,287,1,74.5,2,2,2,222,Hibernating,0,Low Value
+15638,82,3,350.06,3,4,4,344,Loyal Customers,1,High Value
+15639,78,3,559.3299999999999,3,4,4,344,Loyal Customers,1,High Value
+15640,196,5,983.0500000000001,2,5,5,255,Can't Lose Them,1,High Value
+15641,5,5,1641.5900000000001,5,5,5,555,Champions,2,VIP
+15642,7,4,237.64000000000001,5,4,3,543,Champions,3,Developing
+15643,120,5,719.24,3,5,4,354,Loyal Customers,1,High Value
+15644,26,9,4107.17,4,5,5,455,Champions,2,VIP
+15645,6,13,5299.53,5,5,5,555,Champions,2,VIP
+15646,470,1,19.48,1,2,1,121,Lost,0,Low Value
+15647,88,11,3934.1,3,5,5,355,Loyal Customers,2,VIP
+15648,61,3,1221.62,4,4,5,445,Champions,1,High Value
+15649,160,5,471.63,3,5,4,354,Loyal Customers,1,High Value
+15650,4,8,2189.86,5,5,5,555,Champions,2,VIP
+15651,496,1,199.1,1,2,3,123,Lost,1,High Value
+15652,383,1,35.6,1,2,1,121,Lost,0,Low Value
+15653,128,2,21.1,3,3,1,331,Loyal Customers,0,Low Value
+15654,377,1,0.95,1,2,1,121,Lost,0,Low Value
+15655,154,2,21.06,3,3,1,331,Loyal Customers,0,Low Value
+15656,98,9,3343.04,3,5,5,355,Loyal Customers,2,VIP
+15657,127,9,1909.76,3,5,5,355,Loyal Customers,2,VIP
+15658,13,5,1349.63,5,5,5,555,Champions,2,VIP
+15659,1,2,145.51,5,3,3,533,Loyal Customers,3,Developing
+15660,162,3,293.81,3,4,3,343,Loyal Customers,1,High Value
+15661,13,3,1660.57,5,4,5,545,Champions,2,VIP
+15662,7,6,400.77,5,5,4,554,Champions,2,VIP
+15663,187,1,159.04,2,2,3,223,Hibernating,1,High Value
+15664,4,3,207.83,5,4,3,543,Champions,3,Developing
+15665,7,9,2172.93,5,5,5,555,Champions,2,VIP
+15666,3,11,3051.33,5,5,5,555,Champions,2,VIP
+15667,23,4,236.07,4,4,3,443,Champions,3,Developing
+15668,6,6,862.74,5,5,4,554,Champions,2,VIP
+15669,561,1,52.260000000000005,1,2,2,122,Lost,0,Low Value
+15670,551,1,78.83,1,2,2,122,Lost,0,Low Value
+15671,209,3,493.96,2,4,4,244,Can't Lose Them,1,High Value
+15672,83,3,174.01,3,4,3,343,Loyal Customers,1,High Value
+15673,93,1,100.46,3,2,2,322,Promising,0,Low Value
+15674,143,4,277.46,3,4,3,343,Loyal Customers,1,High Value
+15675,299,8,1201.71,2,5,5,255,Can't Lose Them,2,VIP
+15676,19,7,1613.0,5,5,5,555,Champions,2,VIP
+15677,126,3,185.31,3,4,3,343,Loyal Customers,1,High Value
+15678,341,1,12.93,2,2,1,221,Hibernating,0,Low Value
+15679,62,4,522.55,4,4,4,444,Champions,1,High Value
+15680,5,5,1410.84,5,5,5,555,Champions,2,VIP
+15681,214,3,657.0899999999999,2,4,4,244,Can't Lose Them,1,High Value
+15682,66,9,515.25,4,5,4,454,Champions,2,VIP
+15683,88,1,22.0,3,2,1,321,Promising,0,Low Value
+15684,24,1,4.36,4,2,1,421,Recent Customers,0,Low Value
+15685,98,1,609.74,3,2,4,324,Promising,1,High Value
+15686,105,3,383.66999999999996,3,4,4,344,Loyal Customers,1,High Value
+15687,5,4,794.88,5,4,4,544,Champions,2,VIP
+15688,511,5,790.36,1,5,4,154,Can't Lose Them,1,High Value
+15689,444,3,399.65,1,4,4,144,Can't Lose Them,1,High Value
+15690,24,4,718.13,4,4,4,444,Champions,2,VIP
+15691,159,3,409.81,3,4,4,344,Loyal Customers,1,High Value
+15692,196,3,104.55,2,4,2,242,Can't Lose Them,1,High Value
+15693,628,1,122.44,1,2,2,122,Lost,0,Low Value
+15694,403,3,64.36,1,4,2,142,Can't Lose Them,1,High Value
+15695,298,1,5.8999999999999995,2,2,1,221,Hibernating,0,Low Value
+15696,246,3,529.63,2,4,4,244,Can't Lose Them,1,High Value
+15697,16,2,130.03,5,3,2,532,Loyal Customers,3,Developing
+15698,232,2,110.06,2,3,2,232,At Risk,1,High Value
+15699,21,2,69.86,5,3,2,532,Loyal Customers,3,Developing
+15700,31,1,2.93,4,2,1,421,Recent Customers,0,Low Value
+15701,73,3,257.75,4,4,3,443,Champions,1,High Value
+15702,195,1,14.56,2,2,1,221,Hibernating,0,Low Value
+15703,25,4,394.41999999999996,4,4,4,444,Champions,3,Developing
+15704,14,13,4195.44,5,5,5,555,Champions,2,VIP
+15705,64,5,1018.77,4,5,5,455,Champions,2,VIP
+15706,574,1,119.46000000000001,1,2,2,122,Lost,0,Low Value
+15707,205,2,57.67,2,3,2,232,At Risk,0,Low Value
+15708,363,1,2.65,1,2,1,121,Lost,0,Low Value
+15709,263,1,329.91999999999996,2,2,3,223,Hibernating,1,High Value
+15710,529,3,901.0699999999999,1,4,5,145,Can't Lose Them,1,High Value
+15711,126,1,146.91,3,2,3,323,Promising,1,High Value
+15712,278,1,34.18,2,2,1,221,Hibernating,0,Low Value
+15713,8,2,37.67,5,3,1,531,Loyal Customers,3,Developing
+15714,223,5,634.6800000000001,2,5,4,254,Can't Lose Them,1,High Value
+15715,266,1,142.82,2,2,2,222,Hibernating,0,Low Value
+15716,338,2,571.47,2,3,4,234,At Risk,1,High Value
+15717,8,8,574.72,5,5,4,554,Champions,2,VIP
+15718,477,3,228.39000000000001,1,4,3,143,Can't Lose Them,1,High Value
+15719,518,1,64.33,1,2,2,122,Lost,0,Low Value
+15720,71,6,871.77,4,5,5,455,Champions,2,VIP
+15721,192,1,18.0,2,2,1,221,Hibernating,0,Low Value
+15722,13,1,189.69,5,2,3,523,Recent Customers,3,Developing
+15723,18,4,120.56,5,4,2,542,Champions,3,Developing
+15724,21,4,336.2,5,4,3,543,Champions,3,Developing
+15725,510,1,71.83,1,2,2,122,Lost,0,Low Value
+15726,21,2,81.7,5,3,2,532,Loyal Customers,3,Developing
+15727,19,6,1516.31,5,5,5,555,Champions,2,VIP
+15728,310,1,18.07,2,2,1,221,Hibernating,0,Low Value
+15729,33,3,104.23,4,4,2,442,Champions,3,Developing
+15730,29,1,2.4000000000000004,4,2,1,421,Recent Customers,0,Low Value
+15731,222,1,48.52,2,2,2,222,Hibernating,0,Low Value
+15732,101,1,39.42,3,2,1,321,Promising,0,Low Value
+15733,312,5,902.73,2,5,5,255,Can't Lose Them,1,High Value
+15734,43,2,116.6,4,3,2,432,Loyal Customers,3,Developing
+15735,667,1,25.73,1,2,1,121,Lost,0,Low Value
+15736,3,10,1815.05,5,5,5,555,Champions,2,VIP
+15737,5,2,343.01,5,3,4,534,Loyal Customers,3,Developing
+15738,5,12,4302.45,5,5,5,555,Champions,2,VIP
+15739,98,1,11.219999999999999,3,2,1,321,Promising,0,Low Value
+15740,329,1,3.89,2,2,1,221,Hibernating,0,Low Value
+15741,110,1,45.09,3,2,1,321,Promising,0,Low Value
+15742,158,3,172.27,3,4,3,343,Loyal Customers,1,High Value
+15743,3,8,2223.65,5,5,5,555,Champions,2,VIP
+15744,267,1,81.75,2,2,2,222,Hibernating,0,Low Value
+15745,512,2,20.259999999999998,1,3,1,131,At Risk,0,Low Value
+15746,60,3,1435.25,4,4,5,445,Champions,1,High Value
+15747,38,8,1090.44,4,5,5,455,Champions,2,VIP
+15748,55,2,120.83,4,3,2,432,Loyal Customers,3,Developing
+15749,268,1,47.65,2,2,2,222,Hibernating,0,Low Value
+15750,37,2,189.97,4,3,3,433,Loyal Customers,3,Developing
+15751,41,10,2583.39,4,5,5,455,Champions,2,VIP
+15752,15,1,163.9,5,2,3,523,Recent Customers,3,Developing
+15753,8,3,333.48,5,4,3,543,Champions,3,Developing
+15754,235,3,256.46,2,4,3,243,Can't Lose Them,1,High Value
+15755,87,4,2024.82,3,4,5,345,Loyal Customers,2,VIP
+15756,241,1,20.7,2,2,1,221,Hibernating,0,Low Value
+15757,174,1,234.11,3,2,3,323,Promising,1,High Value
+15758,17,7,958.4300000000001,5,5,5,555,Champions,2,VIP
+15759,14,5,2026.76,5,5,5,555,Champions,2,VIP
+15760,145,3,183.95,3,4,3,343,Loyal Customers,1,High Value
+15761,132,1,81.03,3,2,2,322,Promising,0,Low Value
+15762,11,18,6109.54,5,5,5,555,Champions,2,VIP
+15763,73,2,419.46999999999997,4,3,4,434,Loyal Customers,1,High Value
+15764,0,9,2527.12,5,5,5,555,Champions,2,VIP
+15765,61,1,266.41,4,2,3,423,Recent Customers,3,Developing
+15766,524,1,1.18,1,2,1,121,Lost,0,Low Value
+15767,236,2,204.75,2,3,3,233,At Risk,1,High Value
+15768,42,8,1061.5,4,5,5,455,Champions,2,VIP
+15769,373,2,113.55000000000001,1,3,2,132,At Risk,1,High Value
+15770,718,1,9.36,1,2,1,121,Lost,0,Low Value
+15771,53,5,431.3,4,5,4,454,Champions,2,VIP
+15772,18,6,1691.36,5,5,5,555,Champions,2,VIP
+15773,24,1,93.84,4,2,2,422,Recent Customers,3,Developing
+15774,435,2,432.11,1,3,4,134,At Risk,1,High Value
+15775,182,1,79.99,3,2,2,322,Promising,0,Low Value
+15776,433,2,103.0,1,3,2,132,At Risk,1,High Value
+15777,60,1,7.02,4,2,1,421,Recent Customers,0,Low Value
+15778,14,9,2747.19,5,5,5,555,Champions,2,VIP
+15779,2,4,1237.06,5,4,5,545,Champions,2,VIP
+15780,0,5,1131.06,5,5,5,555,Champions,2,VIP
+15781,145,1,4.31,3,2,1,321,Promising,0,Low Value
+15782,76,3,609.53,3,4,4,344,Loyal Customers,1,High Value
+15783,28,4,631.68,4,4,4,444,Champions,2,VIP
+15784,7,3,1552.42,5,4,5,545,Champions,2,VIP
+15785,382,6,699.35,1,5,4,154,Can't Lose Them,1,High Value
+15786,378,3,616.22,1,4,4,144,Can't Lose Them,1,High Value
+15787,392,3,183.62,1,4,3,143,Can't Lose Them,1,High Value
+15788,41,4,831.6,4,4,4,444,Champions,2,VIP
+15789,654,1,62.64,1,2,2,122,Lost,0,Low Value
+15790,421,1,28.08,1,2,1,121,Lost,0,Low Value
+15791,90,4,217.18,3,4,3,343,Loyal Customers,1,High Value
+15792,484,1,47.05,1,2,2,122,Lost,0,Low Value
+15793,299,1,20.28,2,2,1,221,Hibernating,0,Low Value
+15794,274,1,159.36,2,2,3,223,Hibernating,1,High Value
+15795,312,1,41.519999999999996,2,2,1,221,Hibernating,0,Low Value
+15796,64,2,287.33,4,3,3,433,Loyal Customers,1,High Value
+15797,84,1,17.04,3,2,1,321,Promising,0,Low Value
+15798,376,1,267.45,1,2,3,123,Lost,1,High Value
+15799,63,3,80.34,4,4,2,442,Champions,3,Developing
+15800,7,11,5507.89,5,5,5,555,Champions,2,VIP
+15801,23,3,730.77,4,4,4,444,Champions,3,Developing
+15802,260,1,134.75,2,2,2,222,Hibernating,0,Low Value
+15803,424,1,297.90000000000003,1,2,3,123,Lost,1,High Value
+15804,381,1,12.46,1,2,1,121,Lost,0,Low Value
+15805,20,1,84.92999999999999,5,2,2,522,Recent Customers,3,Developing
+15806,200,1,120.99,2,2,2,222,Hibernating,0,Low Value
+15807,226,1,138.92999999999998,2,2,2,222,Hibernating,0,Low Value
+15808,41,7,1423.06,4,5,5,455,Champions,2,VIP
+15809,15,6,1663.25,5,5,5,555,Champions,2,VIP
+15810,451,1,18.85,1,2,1,121,Lost,0,Low Value
+15811,39,18,7412.1,4,5,5,455,Champions,2,VIP
+15812,182,3,172.45,3,4,3,343,Loyal Customers,1,High Value
+15813,419,1,9.64,1,2,1,121,Lost,0,Low Value
+15814,143,1,219.1,3,2,3,323,Promising,1,High Value
+15815,64,5,1297.79,4,5,5,455,Champions,2,VIP
+15816,46,4,193.97,4,4,3,443,Champions,3,Developing
+15817,124,7,1412.71,3,5,5,355,Loyal Customers,2,VIP
+15818,465,5,265.95,1,5,3,153,Can't Lose Them,1,High Value
+15819,3,4,598.71,5,4,4,544,Champions,3,Developing
+15820,180,1,2.46,3,2,1,321,Promising,0,Low Value
+15821,111,2,48.38,3,3,2,332,Loyal Customers,0,Low Value
+15822,50,1,33.32,4,2,1,421,Recent Customers,0,Low Value
+15823,30,3,315.94,4,4,3,443,Champions,3,Developing
+15824,454,2,119.93,1,3,2,132,At Risk,1,High Value
+15825,48,4,1239.71,4,4,5,445,Champions,2,VIP
+15826,17,2,100.41,5,3,2,532,Loyal Customers,3,Developing
+15827,84,1,9.16,3,2,1,321,Promising,0,Low Value
+15828,550,1,23.73,1,2,1,121,Lost,0,Low Value
+15829,158,1,23.07,3,2,1,321,Promising,0,Low Value
+15830,116,2,219.94,3,3,3,333,Loyal Customers,1,High Value
+15831,612,1,2.72,1,2,1,121,Lost,0,Low Value
+15832,232,1,9.1,2,2,1,221,Hibernating,0,Low Value
+15833,78,3,52.72,3,4,2,342,Loyal Customers,1,High Value
+15834,36,3,335.55,4,4,3,443,Champions,3,Developing
+15835,37,7,1023.76,4,5,5,455,Champions,2,VIP
+15836,385,1,30.69,1,2,1,121,Lost,0,Low Value
+15837,151,2,229.07,3,3,3,333,Loyal Customers,1,High Value
+15838,2,7,2172.59,5,5,5,555,Champions,2,VIP
+15839,26,1,34.150000000000006,4,2,1,421,Recent Customers,3,Developing
+15840,0,5,827.28,5,5,4,554,Champions,2,VIP
+15841,73,2,68.3,4,3,2,432,Loyal Customers,3,Developing
+15842,53,8,1171.76,4,5,5,455,Champions,2,VIP
+15843,20,2,276.95000000000005,5,3,3,533,Loyal Customers,3,Developing
+15844,83,5,736.31,3,5,4,354,Loyal Customers,2,VIP
+15845,385,4,325.96,1,4,3,143,Can't Lose Them,1,High Value

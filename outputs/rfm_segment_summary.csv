@@ -1,0 +1,9 @@
+Segment,Customers,AvgRecency,AvgFrequency,AvgMonetary,TotalRevenue,PctCustomers,PctRevenue
+Champions,903,24.7,7.1,1838.1,1659789.4,25.8,66.7
+Loyal Customers,660,86.5,3.6,735.8,485606.3,18.9,19.5
+Can't Lose Them,237,327.2,4.2,514.2,121872.0,6.8,4.9
+At Risk,300,350.6,2.3,242.4,72723.2,8.6,2.9
+Lost,462,485.5,1.1,105.7,48856.2,13.2,2.0
+Hibernating,401,263.8,1.1,94.6,37936.9,11.5,1.5
+Promising,290,131.6,1.1,116.7,33851.4,8.3,1.4
+Recent Customers,247,31.7,1.1,118.5,29272.6,7.1,1.2
