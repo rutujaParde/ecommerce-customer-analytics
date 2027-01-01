@@ -3,8 +3,8 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
-T = Path(__file__).parent / "outputs" / "tables"
-F = Path(__file__).parent / "outputs" / "figures"
+T = Path(__file__).parent / "outputs"
+F = Path(__file__).parent / "outputs"
 
 st.set_page_config(page_title="E-Commerce Customer Analytics", layout="wide")
 st.title("E-Commerce Customer Segmentation & Sales Analytics")
