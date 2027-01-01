@@ -1,4 +1,3 @@
-:::writing{variant="document" id="63821"}
 # E-Commerce Customer Segmentation & Sales Analytics
 
 **Live Dashboard:** [Open E-Commerce Analytics Dashboard](https://ecommerce-customer-analytics-mv3rsjd3dufbxeldowwaja.streamlit.app)
@@ -58,4 +57,3 @@ streamlit run app.py
 ## Live Demo
 
 (https://ecommerce-customer-analytics-mv3rsjd3dufbxeldowwaja.streamlit.app)
-:::
