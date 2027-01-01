@@ -7,11 +7,11 @@
 
 This project analyses e-commerce customer purchasing behaviour using Python and data analytics techniques. It provides an interactive Streamlit dashboard to explore customer segmentation, sales performance, customer retention and revenue forecasting.
 
+**Note:** This project uses synthetic (generated) e-commerce data for demonstration and learning purposes. The findings do not represent actual business performance.
+
 ## Dashboard Preview
 
 ![E-Commerce Customer Analytics Dashboard](dashboard_screenshot.png)
-
-**Note:** This project uses synthetic (generated) e-commerce data for demonstration and learning purposes. The findings do not represent actual business performance.
 
 ## Objectives
 
